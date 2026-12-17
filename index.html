@@ -1358,7 +1358,16 @@
        화면 고르기 (아래 단추)
        ========================================================== */
     const tabs = Array.from(document.querySelectorAll(".tab"));
-    function showSection(sec) {
+    /* 고른 화면의 맨 위(제목)로 화면을 옮깁니다. */
+    function scrollToSection(sec) {
+      const el = document.getElementById("sec-" + sec);
+      if (!el) return;
+      const top = el.getBoundingClientRect().top + window.pageYOffset - 8;
+      window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+    }
+    /* fromTab: 아래 단추를 실제로 눌렀을 때만 그 화면으로 스크롤합니다.
+       새로 열 때 마지막 화면을 되살릴 때는 맨 위에 그대로 둡니다. */
+    function showSection(sec, fromTab) {
       tabs.forEach((t) => {
         const on = t.dataset.sec === sec;
         t.classList.toggle("active", on);
@@ -1368,10 +1377,11 @@
       document.querySelectorAll(".section").forEach((s) => {
         s.classList.toggle("active", s.id === "sec-" + sec);
       });
-      window.scrollTo({ top: 0, behavior: "auto" });
+      if (fromTab) scrollToSection(sec);
+      else window.scrollTo({ top: 0, behavior: "auto" });
       try { sessionStorage.setItem("pm-tab", sec); } catch (err) {}
     }
-    tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec)));
+    tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec, true)));
 
     document.getElementById("btnTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 

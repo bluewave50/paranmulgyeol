@@ -1286,7 +1286,16 @@
        Tabs
        ========================================================== */
     const tabs = Array.from(document.querySelectorAll(".tab"));
-    function showSection(sec) {
+    /* Move the screen to the top of the chosen section (its heading). */
+    function scrollToSection(sec) {
+      const el = document.getElementById("sec-" + sec);
+      if (!el) return;
+      const top = el.getBoundingClientRect().top + window.pageYOffset - 8;
+      window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+    }
+    /* fromTab: only a real tap on a bottom tab scrolls to the section.
+       Restoring the last tab on load keeps the screen where it was (top). */
+    function showSection(sec, fromTab) {
       tabs.forEach((t) => {
         const on = t.dataset.sec === sec;
         t.classList.toggle("active", on);
@@ -1296,10 +1305,11 @@
       document.querySelectorAll(".section").forEach((s) => {
         s.classList.toggle("active", s.id === "sec-" + sec);
       });
-      window.scrollTo({ top: 0, behavior: "auto" });
+      if (fromTab) scrollToSection(sec);
+      else window.scrollTo({ top: 0, behavior: "auto" });
       try { sessionStorage.setItem("bwk-tab", sec); } catch (err) {}
     }
-    tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec)));
+    tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec, true)));
 
     document.getElementById("btnTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
