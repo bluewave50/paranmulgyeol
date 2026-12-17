@@ -1389,7 +1389,7 @@
        ========================================================== */
     const tabs = Array.from(document.querySelectorAll(".tab"));
     /* 고른 화면의 맨 위(제목)로 화면을 옮깁니다. */
-    function scrollToSection(sec) {
+    function scrollToSection(sec, behavior) {
       const el = document.getElementById("sec-" + sec);
       if (!el) return;
       /* 화면이 나타나는 효과(살짝 내려오는 움직임)에 흔들리지 않도록 offsetTop으로 잽니다. */
