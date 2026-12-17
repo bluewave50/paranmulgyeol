@@ -474,6 +474,18 @@
     }
     @media (prefers-color-scheme: dark) { .check-note { color: #ffe2b0; } }
     .check-note b { color: var(--coral-deep); }
+    .photo-gallery { display: grid; gap: 14px; margin: 18px 0 6px; }
+    @media (min-width: 620px) { .photo-gallery { grid-template-columns: 1fr 1fr; } }
+    .photo-gallery figure { margin: 0; }
+    .photo-gallery img {
+      display: block; width: 100%; height: auto; border-radius: 16px;
+      background: var(--paper-2); box-shadow: var(--shadow);
+    }
+    .photo-gallery figcaption {
+      font-size: 13.5px; line-height: 1.6; color: var(--ink-2); margin: 7px 3px 0;
+    }
+    .photo-gallery .wide { grid-column: 1 / -1; }
+    .photo-gallery .wide img { max-height: 520px; object-fit: cover; }
     .reader-foot { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); text-align: center; }
     .reader-more { margin-top: 18px; }
     .reader-more h3 { font-size: 15px; margin: 0 0 8px; color: var(--ink-2); }
@@ -895,16 +907,25 @@
           "수영구 민락수변공원에서 '제3회 밀락 루체 페스타'가 2026년 11월 14일부터 2027년 1월 10일까지 열립니다.",
           "올해 주제는 '동백개화전'입니다. 광안대교가 가까이 보이는 공원 전체에 동백꽃을 본뜬 빛 조형물이 들어섰습니다.",
           "입장료는 없습니다. 공원이 24시간 열려 있어 아무 때나 걸어 들어갈 수 있지만, 불이 켜진 모습은 해가 진 뒤에 볼 수 있습니다.",
+          "입구 아치를 지나면 동백꽃을 본뜬 빛 터널이 이어지고, 크리스마스 트리 모양의 집과 동백꽃 캐릭터 조형물이 곳곳에 서 있습니다. 광안대교 쪽으로 난 산책로에는 부스가 늘어선 '밀락윈터마켓'도 있습니다.",
+          "부스는 매일 17시에 열어 23시 30분에 닫습니다. 월요일부터 목요일에는 온기쉼터로 열려 방문객 누구나 들어가 몸을 녹일 수 있고, 금요일부터 일요일에는 셀러 판매부스로 바뀝니다.",
           "광안리 백사장까지 이어 걸으면 10분쯤입니다. 두 곳을 함께 둘러보시면 좋습니다.",
+        ],
+        photos: [
+          { src: "assets/images/millak-2026-12/lucce-gate.jpg", alt: "'밀락루체페스타 - 동백개화전'이라고 밝혀진 공원 입구의 빛 아치", cap: "공원 입구의 '밀락루체페스타 - 동백개화전' 아치. 아치를 지나면 빛으로 된 길이 이어집니다." },
+          { src: "assets/images/millak-2026-12/camellia-tunnel.jpg", alt: "동백꽃과 잎 모양 빛 조형물이 덮인 산책로 터널", cap: "동백꽃과 잎을 본뜬 조형물이 터널처럼 덮인 산책로. 걸어가며 위를 올려다보시면 꽃이 가득합니다." },
+          { src: "assets/images/millak-2026-12/christmas-tree-house.jpg", alt: "빨간 문과 화환으로 꾸민 크리스마스 트리 하우스", cap: "크리스마스 트리 모양의 집. 빨간 문에 화환을 달고, 창에는 종 모양 스테인드글라스를 넣었습니다." },
+          { src: "assets/images/millak-2026-12/feel-the-light-gwangandaegyo.jpg", alt: "'2026 WINTER OF THE YEAR' 빛 조형물 너머로 보이는 광안대교 불빛", cap: "'2026 WINTER OF THE YEAR' 조형물 너머로 광안대교 불빛이 겹쳐 보입니다. 사진 찍기 좋은 자리입니다." },
         ],
         info: [
           { k: "기간", v: "2026.11.14 ~ 2027.1.10" },
           { k: "장소", v: "수영구 민락수변공원 일원" },
           { k: "요금", v: "입장료 없음" },
+          { k: "부스 운영", v: "매일 17:00~23:30 (월~목 온기쉼터 / 금~일 셀러 판매부스)" },
           { k: "가는 길", v: "2호선 광안역 3번 출구 도보 20분 / 버스 41·83-1·210번" },
         ],
-        tip: "저녁 6시 전에 도착하시면 사람이 덜할 때 천천히 둘러보실 수 있습니다.",
-        check: "점등 시간은 공식 안내에 따로 나와 있지 않습니다. 날마다 다를 수 있으니 현장 안내를 봐 주세요.",
+        tip: "저녁 6시 전에 도착하시면 사람이 덜할 때 천천히 둘러보실 수 있습니다. 추운 날에는 월~목요일에 열리는 온기쉼터에서 잠깐 몸을 녹이고 오세요.",
+        check: "부스 운영 시간(17:00~23:30)은 현장 안내판에서 확인한 내용입니다. 조명이 켜지는 시각은 따로 안내가 없어 날마다 다를 수 있으니 현장 안내를 봐 주세요.",
       },
       {
         id: "haeundae-light", cat: "festival", chip: "1월 10일까지",
@@ -1299,6 +1320,13 @@
       const check = a.check ? '<div class="check-note"><span aria-hidden="true">🔎</span><span><b>확인 필요</b> ' + a.check + "</span></div>" : "";
       const tip = a.tip ? '<div class="tip-box"><strong>한 가지 더</strong> ' + a.tip + "</div>" : "";
       const body = a.body.map((p, i) => '<p' + (i === 0 ? ' class="lead-p"' : "") + ">" + p + "</p>").join("");
+      const photos = a.photos && a.photos.length
+        ? '<div class="photo-gallery">' +
+          a.photos.map((p, i) => '<figure' + (a.photos.length % 2 && i === 0 ? ' class="wide"' : "") + '>' +
+            '<img src="' + p.src + '" alt="' + p.alt + '" loading="lazy" decoding="async">' +
+            '<figcaption>' + p.cap + "</figcaption></figure>").join("") +
+          "</div>"
+        : "";
       const moreList = ARTICLES.filter((x) => x.cat === a.cat && x.id !== a.id).slice(0, 3);
       const more = moreList.length
         ? '<div class="reader-more"><h3>같은 갈래의 다른 글</h3>' +
@@ -1318,7 +1346,7 @@
         '<p class="reader-kicker">' + CAT_LABEL[a.cat] + " · " + a.chip + "</p>" +
         '<h1 id="readerTitle">' + a.title + "</h1>" +
         '<div class="reader-meta"><span>발행처: 파란 물결 · 신실한소나무</span><span>' + a.date + "</span><span>읽는 데 약 " + a.minutes + "분</span></div>" +
-        '<div class="body">' + body + check + info + tip + "</div>" +
+        '<div class="body">' + body + photos + check + info + tip + "</div>" +
         more +
         '<div class="reader-foot">이 글은 2026년 12월 17일까지 확인한 안내를 바탕으로 썼습니다. 날짜·요금·운영 시간은 바뀔 수 있으니 나서기 전에 안내처에 한 번 더 확인해 주세요.</div>'
       );
