@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Blue Wave Korea · English Edition</title>
+  <meta name="description" content="A magazine in plain English for visitors to Korea: easy seaside walks in Busan, winter festivals around Busan and Gyeongnam, and practical Korea travel tips, with an introduction to the Korean bedtime folktale audio room." />
+  <meta name="theme-color" content="#2f9fd4" />
+  <style>
+    :root {
+      --paper: #fffdf6;
+      --paper-2: #fff7e6;
+      --card: #ffffff;
+      --ink: #1b2a33;
+      --ink-2: #41525d;
+      --line: #e8e0cc;
+      --sky: #2f9fd4;
+      --sky-deep: #13648c;
+      --sky-tint: #e7f5fc;
+      --coral: #ef7355;
+      --coral-deep: #b8402a;
+      --coral-tint: #fdeee9;
+      --sun: #ffc94d;
+      --sand: #f7e9c8;
+      --mint: #e9f6f1;
+      --shadow: 0 8px 20px rgba(28, 58, 76, 0.07);
+      --shadow-soft: 0 2px 6px rgba(28, 58, 76, 0.05);
+      --fs: 1.06rem;
+      --display: "Bodoni Moda", "Pretendard", Georgia, serif;
+      --label: "Barlow Condensed", "Pretendard", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0f1b22;
+        --paper-2: #13232b;
+        --card: #172a34;
+        --ink: #eef7fb;
+        --ink-2: #b9cbd6;
+        --line: #28414e;
+        --sky: #64c6ee;
+        --sky-deep: #9adcf7;
+        --sky-tint: #123441;
+        --coral: #ff9877;
+        --coral-tint: #3a221a;
+        --sand: #3b3324;
+        --mint: #13322c;
+        --shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        --shadow-soft: 0 2px 6px rgba(0, 0, 0, 0.2);
+      }
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { -webkit-text-size-adjust: 100%; }
+    html[data-font="b"] { --fs: 1.16rem; }
+    html[data-font="xl"] { --fs: 1.28rem; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 88% 4%, rgba(255, 214, 128, 0.28), rgba(255, 214, 128, 0) 34%),
+        linear-gradient(180deg, #f2fbff 0%, var(--paper) 260px, var(--paper) 100%);
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      padding-bottom: calc(104px + env(safe-area-inset-bottom));
+      overflow-wrap: break-word;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: var(--paper); }
+    }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 14px 16px 0; min-width: 0; }
+
+    /* ---------- top bar ---------- */
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 8px 10px; flex-wrap: wrap; padding: 6px 2px 12px;
+    }
+    .brand {
+      font-family: var(--display); font-weight: 700;
+      font-size: 28px; color: var(--sky-deep); letter-spacing: -0.2px;
+      display: flex; align-items: baseline; gap: 8px; line-height: 1.2;
+    }
+    .brand small {
+      font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2);
+    }
+
+    /* ---------- hero ---------- */
+    .hero {
+      position: relative; overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 12%, rgba(255, 226, 150, 0.95), rgba(255, 226, 150, 0) 42%),
+        linear-gradient(168deg, #e6f7ff 0%, #fdfaf0 58%, #fff2d9 100%);
+      border: 1px solid #f1e6c9;
+      border-radius: 26px;
+      padding: 24px 20px 0;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      margin: 0 0 8px; font-family: var(--label); font-size: 15px; font-weight: 700;
+      color: var(--coral-deep); letter-spacing: 0.1em; text-transform: uppercase;
+    }
+    .hero h1 {
+      font-family: var(--display); font-weight: 600;
+      font-size: 33px; line-height: 1.2; letter-spacing: -0.01em;
+      margin: 0 0 10px; color: #14384a;
+    }
+    .hero p.lead { margin: 0 0 16px; font-size: 16.5px; color: #35505e; max-width: 32em; }
+    .hero-art { display: block; width: 100%; height: 96px; margin-top: 2px; }
+    @media (prefers-color-scheme: dark) {
+      .hero { background: linear-gradient(168deg, #123241 0%, #16242c 60%, #2b2418 100%); border-color: var(--line); }
+      .hero h1 { color: #f3fbff; }
+      .hero p.lead { color: #c8dce6; }
+      .eyebrow { color: #ffb199; }
+    }
+
+    .fact-row {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+      margin: 0 0 18px;
+    }
+    @media (min-width: 620px) { .fact-row { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    .fact-row span {
+      display: block; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 9px 12px; font-size: 13.5px; color: var(--ink-2);
+      box-shadow: var(--shadow-soft);
+    }
+    .fact-row b {
+      display: block; font-family: var(--display); font-size: 22px; line-height: 1.2;
+      color: var(--sky-deep); font-weight: 700;
+    }
+
+    /* ---------- link to the Korean edition ---------- */
+    .live-link {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 58px; margin: 0 0 20px; padding: 14px 18px;
+      background: linear-gradient(135deg, var(--sky) 0%, var(--sky-deep) 100%);
+      color: #ffffff; text-decoration: none; text-align: center;
+      font-family: var(--display); font-weight: 700; font-size: 20px; line-height: 1.3;
+      border-radius: 18px; border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 10px 22px rgba(19, 100, 140, 0.26);
+    }
+    .live-link .globe { font-size: 22px; line-height: 1; }
+    .live-link .sub {
+      display: block; margin-top: 3px;
+      font-family: "Pretendard", sans-serif; font-size: 12.5px; font-weight: 700; opacity: 0.9;
+    }
+    .live-link:active { transform: translateY(1px); box-shadow: 0 4px 12px rgba(19, 100, 140, 0.24); }
+    @media (prefers-color-scheme: dark) {
+      .live-link {
+        background: linear-gradient(135deg, #2f87b3 0%, #1a4a62 100%); color: #f2fbff;
+        border-color: rgba(255, 255, 255, 0.18); box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    /* ---------- picks ---------- */
+    .pick-title {
+      font-family: var(--label); font-size: 15px; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2);
+      margin: 0 0 10px; display: flex; align-items: center; gap: 8px;
+    }
+    .pick-title span.line { flex: 1; height: 2px; background: linear-gradient(90deg, var(--sun), rgba(255, 201, 77, 0)); border-radius: 2px; }
+    .pick-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 24px; }
+    @media (min-width: 700px) { .pick-grid { grid-template-columns: 1fr 1fr; } }
+    .pick {
+      display: flex; gap: 12px; align-items: flex-start; text-align: left;
+      background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--coral);
+      border-radius: 16px; padding: 14px 15px; font-family: inherit; color: var(--ink);
+      box-shadow: var(--shadow-soft); cursor: pointer;
+    }
+    .pick.blue { border-left-color: var(--sky); }
+    .pick .p-emoji { font-size: 24px; line-height: 1.2; }
+    .pick .p-body { display: block; }
+    .pick .p-kicker {
+      display: block; font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase; color: var(--coral-deep); margin-bottom: 2px;
+    }
+    .pick.blue .p-kicker { color: var(--sky-deep); }
+    .pick .p-strong { display: block; font-size: 16.5px; font-weight: 800; line-height: 1.45; }
+
+    /* ---------- section ---------- */
+    .section { display: none; animation: fadein 0.22s ease; }
+    .section.active { display: block; }
+    @keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    .sec-head { margin: 6px 0 16px; }
+    .sec-head h2 {
+      font-family: var(--display); font-size: 28px; font-weight: 700; line-height: 1.25;
+      margin: 0 0 4px; display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
+    }
+    .sec-head h2 .ico { font-family: "Pretendard", sans-serif; font-size: 23px; }
+    .sec-head p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+    .sec-head .swash { width: 62px; height: 5px; border-radius: 4px; background: var(--sun); margin-top: 9px; }
+
+    .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } }
+
+    .card {
+      display: flex; gap: 13px; align-items: flex-start; text-align: left; width: 100%;
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 16px; font-family: inherit; font-size: inherit; color: var(--ink);
+      box-shadow: var(--shadow-soft); cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .card:active { transform: scale(0.99); }
+    @media (hover: hover) { .card:hover { box-shadow: var(--shadow); } }
+    .thumb {
+      flex: 0 0 54px; width: 54px; height: 54px; border-radius: 15px;
+      background: var(--sky-tint); display: grid; place-items: center;
+    }
+    .thumb.warm { background: var(--coral-tint); }
+    .thumb.mint { background: var(--mint); }
+    .thumb svg { width: 34px; height: 34px; }
+    .card-main { min-width: 0; flex: 1; }
+    .chip {
+      display: inline-block; background: var(--sky-tint); color: var(--sky-deep);
+      font-family: var(--label); font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; padding: 2px 9px; border-radius: 999px; margin-bottom: 6px;
+      line-height: 1.55;
+    }
+    .chip.warm { background: var(--coral-tint); color: var(--coral-deep); }
+    .chip.sun { background: var(--sand); color: #8a5a10; }
+    @media (prefers-color-scheme: dark) { .chip.sun { color: #ffd98a; } }
+    .card-title {
+      display: block; margin: 0 0 5px; font-family: var(--display);
+      font-size: calc(var(--fs) * 1.1); line-height: 1.3; font-weight: 700; color: var(--ink);
+    }
+    .card-sub { display: block; margin: 0 0 8px; font-size: calc(var(--fs) * 0.95); color: var(--ink-2); line-height: 1.6; }
+    .card:focus-visible, .pick:focus-visible, .tab:focus-visible, .more-btn:focus-visible,
+    .back-btn:focus-visible, .font-btn:focus-visible, .to-top:focus-visible, .live-link:focus-visible {
+      outline: 3px solid var(--sky); outline-offset: 2px;
+    }
+    .card .read {
+      font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--sky-deep);
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .card .read em { font-style: normal; }
+
+    /* ---------- calendar ---------- */
+    .cal-box {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 16px; margin-bottom: 16px; box-shadow: var(--shadow-soft);
+    }
+    .cal-box h3 { margin: 0 0 10px; font-family: var(--display); font-weight: 700; font-size: 22px; }
+    .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+    .cal .dow { font-family: var(--label); font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em; color: var(--ink-2); padding-bottom: 3px; }
+    .cal .dow.sun { color: var(--coral-deep); }
+    .cal .day {
+      font-size: 14.5px; font-weight: 700; padding: 7px 0; border-radius: 10px;
+      color: var(--ink); background: transparent;
+    }
+    .cal .day.empty { color: transparent; }
+    .cal .day.mark { background: var(--sun); color: #5c3b04; }
+    .cal .day.mark-soft { background: var(--sky-tint); color: var(--sky-deep); }
+    .cal .day.today { outline: 2px solid var(--coral); outline-offset: -2px; }
+    .cal-guide { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; font-size: 13.5px; color: var(--ink-2); }
+    .cal-guide span { display: inline-flex; align-items: flex-start; gap: 6px; }
+    .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; flex: 0 0 11px; margin-top: 5px; }
+    .dot.sun { background: var(--sun); }
+    .dot.sky { background: var(--sky); }
+
+    /* ---------- audio room ---------- */
+    .audio-card {
+      position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #6d7fc6 0%, #4a5a97 46%, #2f3a63 100%);
+      color: #f7fbff; border-radius: 24px; padding: 22px 18px 20px;
+      box-shadow: 0 10px 26px rgba(38, 50, 92, 0.22);
+    }
+    .audio-card::before {
+      content: ""; position: absolute; right: -30px; top: -40px; width: 150px; height: 150px;
+      border-radius: 50%; background: radial-gradient(circle, rgba(255, 231, 168, 0.6), rgba(255, 231, 168, 0) 68%);
+      pointer-events: none;
+    }
+    .audio-card h2 {
+      font-family: var(--display); font-weight: 700; font-size: 25px; line-height: 1.3;
+      margin: 0 0 9px; color: #ffe6a8; position: relative;
+    }
+    .audio-card h2 .ko { font-family: "Pretendard", sans-serif; font-size: 15px; font-weight: 700; display: block; color: #e2ebff; margin-top: 2px; }
+    .audio-theme {
+      display: inline-block; margin: 0 0 11px; position: relative;
+      background: rgba(255, 231, 168, 0.16); border: 1px solid rgba(255, 231, 168, 0.5);
+      color: #ffe6a8; font-size: calc(var(--fs) * 0.85); font-weight: 800;
+      padding: 5px 12px; border-radius: 999px; line-height: 1.45;
+    }
+    .audio-card > p.audio-lead { font-size: calc(var(--fs) * 0.97); line-height: 1.7; color: #e2ebff; margin: 0 0 14px; position: relative; }
+    .reset-guide {
+      position: relative; background: #fff8e3; color: #2c3157;
+      border: 2px solid #ffe6a8; border-radius: 18px;
+      padding: 14px 15px 13px; margin: 0 0 14px;
+      box-shadow: 0 5px 14px rgba(20, 28, 64, 0.22);
+      font-size: calc(var(--fs) * 0.94); line-height: 1.65;
+    }
+    .reset-guide-title {
+      display: inline-block; margin: 0 0 9px; padding: 5px 12px;
+      background: #ffe6a8; color: #2c3157; border-radius: 999px;
+      font-family: var(--display); font-weight: 700; font-size: calc(var(--fs) * 1.02); line-height: 1.45;
+    }
+    .reset-guide p { margin: 0 0 5px; }
+    .reset-guide p.reset-key { color: #a33a1c; font-weight: 800; }
+    .reset-guide p.reset-tip {
+      margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed #e3c98b;
+      color: #7a4a00; font-weight: 800;
+    }
+    .bundle-label {
+      display: block; margin: 4px 0 6px; font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase; color: #cfdcf5; position: relative;
+    }
+    .story-list { display: grid; gap: 8px; margin-bottom: 14px; position: relative; }
+    .story-slot {
+      display: flex; align-items: center; gap: 11px; width: 100%; text-align: left;
+      border: 1px solid rgba(255, 255, 255, 0.26); background: rgba(255, 255, 255, 0.1);
+      color: #f4f8ff; padding: 11px 12px; border-radius: 15px; min-width: 0;
+    }
+    .story-slot .slot-no {
+      flex: 0 0 31px; width: 31px; height: 31px; border-radius: 50%;
+      display: grid; place-items: center; background: rgba(255, 231, 168, 0.92);
+      color: #2c3157; font-weight: 800; font-size: calc(var(--fs) * 0.85);
+    }
+    .story-slot .slot-main { flex: 1; min-width: 0; }
+    .story-slot .slot-title { display: block; font-size: calc(var(--fs) * 1.0); font-weight: 800; line-height: 1.4; }
+    .story-slot .slot-meta { display: block; font-size: calc(var(--fs) * 0.8); color: #cfdcf5; line-height: 1.5; margin-top: 2px; }
+    .story-slot .slot-state { flex: 0 0 auto; font-size: calc(var(--fs) * 0.78); font-weight: 800; color: #ffe6a8; white-space: nowrap; }
+    .story-slot.is-locked { opacity: 0.62; }
+    .story-slot.is-locked .slot-no { background: rgba(255, 255, 255, 0.22); color: #f4f8ff; }
+    .story-slot.is-locked .slot-state { color: #cfdcf5; }
+    .ai-note {
+      position: relative; margin: 0 0 14px; padding: 11px 13px; border-radius: 14px;
+      background: rgba(255, 255, 255, 0.1); border: 1px dashed rgba(255, 231, 168, 0.6);
+      font-size: calc(var(--fs) * 0.9); line-height: 1.6; color: #f6f1de;
+    }
+    .audio-link {
+      position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;
+      text-decoration: none; background: #ffe6a8; color: #2c3157; border-radius: 16px;
+      padding: 13px 16px; font-family: var(--display); font-weight: 700; font-size: 20px; line-height: 1.3;
+      box-shadow: 0 6px 16px rgba(20, 28, 64, 0.22);
+    }
+    .audio-link .sub { display: block; width: 100%; text-align: center; font-family: "Pretendard", sans-serif; font-size: 12px; font-weight: 700; opacity: 0.8; }
+    .audio-link:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .audio-card > p.audio-note { font-size: calc(var(--fs) * 0.82); color: #d8e2f7; margin: 12px 0 0; position: relative; line-height: 1.65; }
+
+    /* ---------- footer ---------- */
+    footer {
+      margin-top: 26px; padding: 18px 4px 10px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--ink-2); text-align: center; line-height: 1.8;
+    }
+    footer .foot-copy { font-weight: 700; color: var(--ink); }
+    footer .foot-note { margin-top: 4px; }
+    .to-top {
+      display: inline-block; margin: 14px auto 0; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink-2); font-family: inherit; font-size: 13.5px;
+      font-weight: 800; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+    }
+
+    /* ---------- bottom tabs ---------- */
+    .tabbar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+      background: rgba(255, 253, 246, 0.96);
+      border-top: 1px solid var(--line);
+      padding: 7px 8px calc(7px + env(safe-area-inset-bottom));
+      backdrop-filter: blur(10px);
+    }
+    @media (prefers-color-scheme: dark) {
+      .tabbar { background: rgba(15, 27, 34, 0.96); }
+    }
+    .tabbar-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+    .tab {
+      border: none; background: transparent; font-family: inherit; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      padding: 7px 2px 6px; border-radius: 14px; color: var(--ink-2); min-width: 0;
+    }
+    .tab .t-icon { font-size: 20px; line-height: 1; }
+    .tab .t-label { font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: 0.03em; line-height: 1.2; text-align: center; }
+    .tab.active { background: var(--sky-tint); color: var(--sky-deep); }
+
+    /* ---------- reader ---------- */
+    .reader {
+      position: fixed; inset: 0; z-index: 40; background: var(--paper);
+      overflow-y: auto; -webkit-overflow-scrolling: touch;
+      padding-bottom: calc(34px + env(safe-area-inset-bottom));
+      display: none;
+    }
+    .reader.open { display: block; }
+    body.locked { overflow: hidden; }
+    .reader-bar {
+      position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px;
+      padding: 10px 12px; background: rgba(255, 253, 246, 0.97);
+      border-bottom: 1px solid var(--line); backdrop-filter: blur(8px);
+    }
+    @media (prefers-color-scheme: dark) { .reader-bar { background: rgba(15, 27, 34, 0.97); } }
+    .back-btn {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink);
+      font-family: inherit; font-size: 14.5px; font-weight: 800; padding: 9px 14px;
+      border-radius: 12px; cursor: pointer; white-space: nowrap;
+    }
+    .font-btns { margin-left: auto; display: flex; align-items: center; gap: 5px; }
+    .font-btns span { font-family: var(--label); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); font-weight: 700; }
+    .font-btn {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink-2);
+      font-family: var(--display); font-size: 14px; font-weight: 700; min-width: 34px;
+      padding: 7px 8px; border-radius: 10px; cursor: pointer; line-height: 1.2;
+    }
+    .font-btn[data-font="b"] { font-size: 17px; }
+    .font-btn[data-font="xl"] { font-size: 20px; }
+    .font-btn.on { background: var(--sky); border-color: var(--sky); color: #fff; }
+    .reader-inner { max-width: 720px; margin: 0 auto; padding: 18px 18px 0; }
+    .reader-art {
+      border-radius: 20px; height: 120px; margin-bottom: 16px; position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #e3f6ff, #fff5e0);
+    }
+    .reader-art.warm { background: linear-gradient(160deg, #ffe9e0, #fff6e2); }
+    .reader-art.mint { background: linear-gradient(160deg, #e4f6ef, #f2fbfc); }
+    .reader-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .reader-kicker {
+      font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: 0.07em;
+      text-transform: uppercase; color: var(--coral-deep); margin: 0 0 6px;
+    }
+    .reader h1 {
+      font-family: var(--display); font-weight: 700;
+      font-size: 30px; line-height: 1.22; margin: 0 0 10px; letter-spacing: -0.01em;
+    }
+    .reader-meta {
+      display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 13px; color: var(--ink-2);
+      font-weight: 700; padding-bottom: 14px; border-bottom: 1px dashed var(--line); margin-bottom: 16px;
+    }
+    .reader .body p { font-size: var(--fs); line-height: 1.8; margin: 0 0 1.05em; color: var(--ink); }
+    .reader .body p.lead-p { font-weight: 700; color: var(--ink); background: var(--paper-2); border-radius: 14px; padding: 14px 15px; }
+    .info-box { background: var(--sky-tint); border-radius: 16px; padding: 15px 16px; margin: 18px 0; }
+    .info-box h3 {
+      font-family: var(--display); font-weight: 700; font-size: 20px;
+      margin: 0 0 8px; color: var(--sky-deep);
+    }
+    .info-box dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 15px; }
+    .info-box dt { font-weight: 800; color: var(--ink); }
+    .info-box dd { margin: 0; color: var(--ink-2); }
+    @media (max-width: 430px) {
+      .info-box dl { grid-template-columns: 1fr; gap: 2px; }
+      .info-box dd { margin-bottom: 8px; }
+    }
+    .tip-box {
+      border-left: 5px solid var(--coral); background: var(--coral-tint);
+      border-radius: 0 14px 14px 0; padding: 13px 15px; margin: 18px 0 10px; font-size: 15.5px; line-height: 1.7;
+    }
+    .tip-box strong { color: var(--coral-deep); }
+    .check-note {
+      display: flex; gap: 9px; align-items: flex-start; background: var(--sand);
+      border-radius: 14px; padding: 12px 14px; margin: 14px 0; font-size: 14.5px; line-height: 1.7; color: var(--ink);
+    }
+    @media (prefers-color-scheme: dark) { .check-note { color: #ffe2b0; } }
+    .check-note b { color: var(--coral-deep); }
+    .reader-foot { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); text-align: center; line-height: 1.7; }
+    .reader-more { margin-top: 18px; }
+    .reader-more h3 { font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 8px; color: var(--ink-2); }
+    .more-btn {
+      display: block; width: 100%; text-align: left; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink); font-family: inherit; font-size: 15px;
+      font-weight: 700; padding: 12px 14px; border-radius: 13px; margin-bottom: 8px; cursor: pointer;
+    }
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">🌊 Blue Wave Korea <small>English Edition</small></div>
+    </div>
+
+    <section class="hero">
+      <p class="eyebrow">Travel · Walks · Winter Festivals · Korea Tips</p>
+      <h1>Walk slowly along Busan’s blue coast</h1>
+      <p class="lead">Seaside walks you can take at an easy pace, what’s on around Busan and Gyeongnam this December and January, and practical tips for your trip to Korea — all in plain English.</p>
+      <svg class="hero-art" viewBox="0 0 900 100" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <circle cx="770" cy="30" r="25" fill="#ffcf5c" opacity="0.92" />
+        <circle cx="770" cy="30" r="35" fill="#ffe6a8" opacity="0.5" />
+        <path d="M690 46 q16 -13 32 0 M699 37 q7 -7 14 0" stroke="#8fcbe4" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.9" />
+        <path d="M0 66 q28 -12 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#bfe9fb" />
+        <path d="M0 78 q28 -11 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#8fd6f2" opacity="0.95" />
+        <path d="M0 90 q28 -9 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#5cc0e6" opacity="0.75" />
+        <g opacity="0.95">
+          <path d="M370 60 h34 l-7 9 h-20 z" fill="#ffffff" />
+          <path d="M387 60 v-16 l14 16 z" fill="#ffffff" />
+        </g>
+      </svg>
+    </section>
+
+    <div class="fact-row" aria-label="Inside this issue">
+      <span><b>5</b>coastal walks</span>
+      <span><b>13</b>winter events</span>
+      <span><b>4</b>Korea travel tips</span>
+      <span><b>60</b>bedtime folktales</span>
+    </div>
+
+    <a class="live-link" href="https://bluewave50.github.io/paranmulgyeol/">
+      <span class="globe" aria-hidden="true">🌐</span>
+      <span>Open the Korean edition<span class="sub">한국어 본진 · bluewave50.github.io/paranmulgyeol</span></span>
+    </a>
+
+    <h2 class="pick-title">What to look out for this week <span class="line"></span></h2>
+    <div class="pick-grid">
+      <button class="pick" type="button" data-open="lucce">
+        <span class="p-emoji" aria-hidden="true">🏮</span>
+        <span class="p-body">
+          <span class="p-kicker">Near Gwangalli · through Jan 10</span>
+          <span class="p-strong">Camellia light sculptures glow at Millak Waterfront Park</span>
+        </span>
+      </button>
+      <button class="pick blue" type="button" data-open="drone">
+        <span class="p-emoji" aria-hidden="true">✨</span>
+        <span class="p-body">
+          <span class="p-kicker">Saturday, Dec 19 · 7 &amp; 9 p.m.</span>
+          <span class="p-strong">Gwangalli Drone Show takes to the sky this Saturday</span>
+        </span>
+      </button>
+    </div>
+
+    <section id="sec-travel" class="section active" aria-label="Travel and walks">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🌊</span>Travel &amp; Walks</h2>
+        <p>Easy walks by the sea, chosen for slow days. Each guide lists transport, restrooms and steps.</p>
+        <div class="swash"></div>
+      </div>
+      <div class="grid" id="list-travel"></div>
+    </section>
+
+    <section id="sec-festival" class="section" aria-label="Festivals and events">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🎉</span>Festivals &amp; Events</h2>
+        <p>Light festivals and winter events in Busan and Gyeongnam from December 2026 to January 2027. Check the date once more before you set out.</p>
+        <div class="swash"></div>
+      </div>
+
+      <div class="cal-box">
+        <h3>December at a glance</h3>
+        <div class="cal" data-year="2026" data-month="12">
+          <div class="dow sun">Sun</div>
+          <div class="dow">Mon</div>
+          <div class="dow">Tue</div>
+          <div class="dow">Wed</div>
+          <div class="dow">Thu</div>
+          <div class="dow">Fri</div>
+          <div class="dow">Sat</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day mark-soft">4</div>
+          <div class="day">5</div>
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day mark-soft">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day">15</div>
+          <div class="day">16</div>
+          <div class="day">17</div>
+          <div class="day mark">18</div>
+          <div class="day mark">19</div>
+          <div class="day mark">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day mark">24</div>
+          <div class="day mark">25</div>
+          <div class="day mark">26</div>
+          <div class="day mark">27</div>
+          <div class="day">28</div>
+          <div class="day">29</div>
+          <div class="day">30</div>
+          <div class="day mark">31</div>
+        </div>
+        <div class="cal-guide">
+          <span><i class="dot sun"></i>Event days (Dec 18, 19, 20, 24, 25, 26, 27, 31)</span>
+          <span><i class="dot sky"></i>New openings (Dec 4: light festivals; Dec 10: Onnuri special discount)</span>
+        </div>
+      </div>
+
+      <div class="cal-box">
+        <h3>January at a glance</h3>
+        <div class="cal" data-year="2027" data-month="1">
+          <div class="dow sun">Sun</div>
+          <div class="dow">Mon</div>
+          <div class="dow">Tue</div>
+          <div class="dow">Wed</div>
+          <div class="dow">Thu</div>
+          <div class="dow">Fri</div>
+          <div class="dow">Sat</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day mark">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day">4</div>
+          <div class="day">5</div>
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day mark-soft">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day mark">15</div>
+          <div class="day mark">16</div>
+          <div class="day mark">17</div>
+          <div class="day">18</div>
+          <div class="day">19</div>
+          <div class="day">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day">24</div>
+          <div class="day">25</div>
+          <div class="day">26</div>
+          <div class="day">27</div>
+          <div class="day">28</div>
+          <div class="day">29</div>
+          <div class="day">30</div>
+          <div class="day mark-soft">31</div>
+        </div>
+        <div class="cal-guide">
+          <span><i class="dot sun"></i>Sunrise and festival days (Jan 1: New Year sunrise &amp; fireworks; Jan 15–17: Haman persimmon &amp; Haeundae Polar Bear)</span>
+          <span><i class="dot sky"></i>Light festivals closing (Jan 10: Millak Lucce &amp; Haeundae lights; Jan 31: Gwangbok-ro &amp; Goseong)</span>
+        </div>
+      </div>
+
+      <div class="grid" id="list-festival"></div>
+    </section>
+
+    <section id="sec-tips" class="section" aria-label="Korea travel tips">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🧭</span>Korea Travel Tips</h2>
+        <p>Practical know-how for visitors: getting around, shopping at markets, winter weather and who to call when you need help.</p>
+        <div class="swash"></div>
+      </div>
+      <div class="grid" id="list-tips"></div>
+    </section>
+
+    <section id="sec-audio" class="section" aria-label="Bedtime Korean Folktales">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🛏️</span>Bedtime Korean Folktales</h2>
+        <p>A quiet corner for the end of the day — a small window into Korea’s storytelling tradition.</p>
+        <div class="swash"></div>
+      </div>
+
+      <div class="audio-card">
+        <h2>🛏️ Bedtime Korean Folktales <span class="ko">(이불속동화이야기)</span></h2>
+        <span class="audio-theme">This bundle · Warm tales of kindness and gratitude</span>
+        <p class="audio-lead">A quiet audio room of traditional Korean folk tales, retold gently for children and anyone winding down at night. The stories are narrated in Korean, about six minutes each, on the Korean edition of Blue Wave Korea, where you can see which of the three is open today.</p>
+
+        <div class="reset-guide" role="note" aria-label="How the three-night audio room works">
+          <div class="reset-guide-title">🛏️ How the audio room works</div>
+          <p>Night 1: Story 1 opens. Night 2: Story 2 joins it. Night 3: all three are open for listening.</p>
+          <p class="reset-key">On the fourth night at midnight, the three stories come down and a fresh bundle of three begins.</p>
+          <p class="reset-tip">💛 If a story catches your ear, listen within the three nights.</p>
+        </div>
+
+        <span class="bundle-label">This bundle</span>
+        <div class="story-list">
+          <div class="story-slot">
+            <span class="slot-no">1</span>
+            <span class="slot-main"><span class="slot-title">The Magpie Who Repaid Kindness</span><span class="slot-meta">Korean audio · about 6 min</span></span>
+            <span class="slot-state">Story 1</span>
+          </div>
+          <div class="story-slot">
+            <span class="slot-no">2</span>
+            <span class="slot-main"><span class="slot-title">The Brothers Who Shared</span><span class="slot-meta">Korean audio · about 6 min</span></span>
+            <span class="slot-state">Story 2</span>
+          </div>
+          <div class="story-slot">
+            <span class="slot-no">3</span>
+            <span class="slot-main"><span class="slot-title">The Snail Bride</span><span class="slot-meta">Korean audio · about 6 min</span></span>
+            <span class="slot-state">Story 3</span>
+          </div>
+          <div class="story-slot is-locked">
+            <span class="slot-no">4</span>
+            <span class="slot-main"><span class="slot-title">Story 4 — a fresh bundle</span><span class="slot-meta">New bundle · in preparation</span></span>
+            <span class="slot-state">Next</span>
+          </div>
+        </div>
+
+        <p class="ai-note">🤖 AI voice notice: the story narration on the Korean edition is made with an AI-generated voice.</p>
+
+        <a class="audio-link" href="https://bluewave50.github.io/paranmulgyeol/">
+          <span>🎧 Listen on the Korean edition</span>
+          <span class="sub">한국어 본진 · bluewave50.github.io/paranmulgyeol</span>
+        </a>
+        <p class="audio-note">All 60 stories are being prepared at about six minutes each on the Korean edition. This English page introduces the room; the audio player lives on the Korean homepage.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-copy">© 2026 Kang Sungjin · Blue Wave Korea · All rights reserved. Unauthorized reproduction or AI training prohibited.</div>
+      <div class="foot-note">Blue Wave Korea · Shinsilsonamu</div>
+      <div class="foot-note">Story voices and illustrations are made with AI.</div>
+      <button class="to-top" type="button" id="btnTop">↑ Back to top</button>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="Choose a section">
+    <div class="tabbar-inner">
+      <button class="tab active" type="button" data-sec="travel" aria-current="page">
+        <span class="t-icon" aria-hidden="true">🌊</span><span class="t-label">Travel</span>
+      </button>
+      <button class="tab" type="button" data-sec="festival">
+        <span class="t-icon" aria-hidden="true">🎉</span><span class="t-label">Festivals</span>
+      </button>
+      <button class="tab" type="button" data-sec="tips">
+        <span class="t-icon" aria-hidden="true">🧭</span><span class="t-label">Korea Tips</span>
+      </button>
+      <button class="tab" type="button" data-sec="audio">
+        <span class="t-icon" aria-hidden="true">🛏️</span><span class="t-label">Folktales</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-bar">
+      <button class="back-btn" type="button" id="btnBack">← Back</button>
+      <div class="font-btns" role="group" aria-label="Text size">
+        <span>Text</span>
+        <button class="font-btn" type="button" data-font="m" aria-label="Normal text size">A</button>
+        <button class="font-btn" type="button" data-font="b" aria-label="Larger text size">A</button>
+        <button class="font-btn" type="button" data-font="xl" aria-label="Largest text size">A</button>
+      </div>
+    </div>
+    <div class="reader-inner" id="readerInner"></div>
+  </div>
+
+  <script>
+    /* ==========================================================
+       Articles (ARTICLES)
+       ========================================================== */
+    const ARTICLES = [
+      /* ---------------- Travel & Walks ---------------- */
+      {
+        id: "millak", cat: "travel", chip: "Neighborhood walk",
+        title: "Millak Waterfront Park: a flat seaside walk facing Gwangandaegyo Bridge",
+        sub: "A waterfront park with almost no stairs and plenty of benches — now lit with camellia light sculptures.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "Millak Waterfront Park sits right on the water in Millak-dong, Suyeong-gu, attached to the eastern end of Gwangalli Beach. With wide lawns and well-kept paths, it is an easy place for a morning or evening walk.",
+          "The path is almost completely flat. Boardwalks and paved trails link up, and ramps at the entrances make it usable with strollers and wheelchairs. The Korea Tourism Organization’s accessible-travel guide also notes ramps and accessible restrooms here.",
+          "Benches and shaded shelters are scattered throughout, so you can sit and rest as often as you like. One loop around the park takes 20–30 minutes; continue along the sand to Gwangalli Beach and add about 10 minutes.",
+          "Right now the 3rd Millak Lucce Festa is on, lighting the whole park with camellia-themed light sculptures through January 10, 2027. After dark they look wonderful set against the lights of Gwangandaegyo Bridge.",
+          "The sea breeze is chilly, so bring a scarf and gloves and wear shoes with good grip. The park has been a no-alcohol zone since July 2023, so drinks cannot be brought in."
+        ],
+        info: [
+          { k: "Getting there", v: "20 min on foot from Exit 3, Gwangan Station (Line 2) / Bus 41, 83-1 or 210 to the Millak Waterfront Park stop" },
+          { k: "Restrooms", v: "Accessible restroom inside the park" },
+          { k: "Shade & rest", v: "Benches and shaded shelters in several spots" },
+          { k: "Admission", v: "No charge · open 24 hours" }
+        ],
+        tip: "Arrive between 4 and 5 p.m. and you can walk while it is still light, then watch the lights come on.",
+        check: "If the 20-minute walk from Gwangan Station feels long, the bus is easier. Routes and last-bus times can change, so check the stop sign before you ride."
+      },
+      {
+        id: "dongbaek", cat: "travel", chip: "Short outing",
+        title: "Haeundae Dongbaekseom Island: a 30-minute loop with the sea at your side",
+        sub: "Shaded forest paths lead to the Nurimaru observatory, all with no admission fee. There are some steps, so wear comfortable shoes.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "Dongbaekseom begins at the western end of Haeundae Beach, just past the Westin Chosun Hotel. The coastal path around the island is about 950 m; with the forest trail, a full loop takes 30–40 minutes.",
+          "The path is mostly flat, with a short rocky section and a few steps. Hold the handrail and take them slowly. Bicycles and electric scooters are not allowed, which keeps the walk quiet.",
+          "Halfway round is Nurimaru APEC House, the venue of the 2005 APEC summit. It is open 9 a.m.–6 p.m. at no charge, and the terrace in front offers sweeping views of Gwangandaegyo Bridge and Marine City.",
+          "You will also pass a small suspension bridge and a white lighthouse. The bridge is short and not high, so it is manageable even if you are not fond of heights.",
+          "If you want a longer walk, follow the beach path onward toward Mipo."
+        ],
+        info: [
+          { k: "Getting there", v: "20 min on foot from Exit 1, Dongbaek Station (Line 2) / Bus 139, 307 or 1003 to the Dongbaekseom Entrance stop" },
+          { k: "Admission", v: "No charge at both Dongbaekseom and Nurimaru" },
+          { k: "Nurimaru APEC House", v: "09:00–18:00" },
+          { k: "Walk length", v: "Coastal path 950 m · full loop 30–40 min" }
+        ],
+        tip: "If steps are a concern, the forest path from the Westin Chosun entrance to Nurimaru is the gentlest.",
+        check: "In winter the sun sets early and the path gets dark after 4 p.m. Go in the morning or early afternoon."
+      },
+      {
+        id: "beachtrain", cat: "travel", chip: "Scenic train ride",
+        title: "Haeundae Beach Train: ride from Mipo to Songjeong along the sea",
+        sub: "In winter it runs 9 a.m.–7 p.m., and one way takes about 25 minutes. Riders aged 65 and over get a 20% discount.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "Built on an old railway line, the Beach Train takes a slow 4.8 km ride from Mipo through Cheongsapo to Songjeong. One way takes about 25 minutes, with roughly three departures an hour.",
+          "Winter hours (November–February) are 9 a.m.–7 p.m. If you want to ride before sunset, board before 5 p.m.",
+          "A single-ride ticket is 10,000 won from Mipo or Songjeong, and 8,000 won from Cheongsapo. A two-ride ticket is 14,000 won, and a ticket that lets you get on once at every station is 16,000 won.",
+          "Riders aged 65 and over get 20% off with ID — a single-ride ticket is 8,000 won. Discount tickets are sold only at the on-site ticket office, and only if seats remain that day.",
+          "Sit on the sea side for the open view. The Mipo stop is a 15-minute walk from Exit 7 of Jungdong Station; the Songjeong stop is a 12-minute walk from Exit 2 of Songjeong Station on the Donghae Line."
+        ],
+        info: [
+          { k: "Hours", v: "09:00–19:00 (Nov–Feb)" },
+          { k: "Fares", v: "1 ride 10,000 won (Cheongsapo 8,000 won) · 2 rides 14,000 won · all stations 16,000 won" },
+          { k: "Senior discount", v: "20% for ages 65+ (show ID at the on-site ticket office)" },
+          { k: "Ride time", v: "About 25 min one way" }
+        ],
+        tip: "Advance tickets open up to four weeks ahead; only remaining seats are sold on the day. On weekends, book ahead to be safe.",
+        check: "Fares and hours are from November 2026 information. They can change, so check Haeundae Blueline Park notices before you ride."
+      },
+      {
+        id: "taejongdae", cat: "travel", chip: "By bus",
+        title: "Taejongdae and Oryukdo: sea cliffs without a car",
+        sub: "Both Taejongdae’s entrance and its shuttle bus are at no charge. The Danubi sightseeing train, however, is paused for safety checks.",
+        date: "Dec 17, 2026", minutes: 4,
+        body: [
+          "Taejongdae, at the southern tip of Yeongdo, has no admission fee. In winter it is open from 5 a.m. to midnight.",
+          "The Danubi train that circles the coastal road has been paused since July 2026 for safety checks, and no restart date has been set. Instead, a shuttle bus with no fare runs Wednesday to Sunday, 9:30 a.m.–5:30 p.m.",
+          "The shuttle starts at Danubi Plaza and loops past the Observatory, Yeongdo Lighthouse and Taejongsa Temple before returning. Pick up a timed boarding pass at the ticket office (from 9:10 a.m.), hop off at any stop and catch the next bus. Each run closes once it is full.",
+          "On Mondays and Tuesdays the bus rests, so you would walk the loop: 3.8 km on paved road, with some ups and downs — allow about 1 hour 30 minutes.",
+          "Pair it with the Oryukdo Skywalk, a glass walkway 35 m above the cliffs. It is open 9 a.m.–6 p.m. (last entry 5:50 p.m.) with no admission fee, and you need to put on overshoes. Walking sticks, umbrellas, parasols and selfie sticks are not allowed inside."
+        ],
+        info: [
+          { k: "Taejongdae admission", v: "No charge (winter 05:00–24:00)" },
+          { k: "Shuttle bus", v: "Wed–Sun 09:30–17:30 · closed Mon & Tue · no charge" },
+          { k: "Oryukdo Skywalk", v: "09:00–18:00 · no admission fee · overshoes required" },
+          { k: "Inquiries", v: "Taejongdae 051-405-8745" }
+        ],
+        tip: "On rainy or very windy days the shuttle bus and the skywalk both close. Pick a clear day.",
+        check: "The train restart date and shuttle hours are from December 2026 information. Call 051-405-8745 before you go to be sure."
+      },
+      {
+        id: "maritime", cat: "travel", chip: "Rainy-day plan",
+        title: "Rainy day: the National Maritime Museum, with no-charge permanent exhibits",
+        sub: "Ships, sea stories and an aquarium on the third floor, all under one roof. Closed on Mondays only.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "The National Maritime Museum on Yeongdo brings ships, navigation, sea life and polar exploration together in one building. The permanent exhibition and the third-floor aquarium are at no charge.",
+          "Tuesday to Friday it is open 9 a.m.–6 p.m.; Saturday, Sunday and public holidays until 7 p.m. Last entry is 30 minutes before closing.",
+          "It is closed every Monday — if Monday is a public holiday, it closes on the following weekday instead.",
+          "The special exhibition “Blue Heart, Mangrove” is on now at no charge, through June 27, 2027.",
+          "The 4D theater charges a separate fee and sells tickets only on site on the day. Children shorter than 100 cm cannot enter."
+        ],
+        info: [
+          { k: "Getting there", v: "From Nampo Station (Line 1), transfer to Bus 186 or 66 to the National Maritime Museum stop" },
+          { k: "Hours", v: "Tue–Fri 09:00–18:00 / Sat, Sun & holidays 09:00–19:00" },
+          { k: "Closed", v: "Mondays (or the next weekday if Monday is a holiday)" },
+          { k: "Admission", v: "Permanent exhibition and aquarium: no charge" },
+          { k: "Inquiries", v: "051-309-1900" }
+        ],
+        tip: "The museum website is paused until December 28. For activity bookings, a phone call is quicker.",
+        check: "Some sources list the 4D theater at 4,000 won. Check at the counter before buying a ticket."
+      },
+
+      /* ---------------- Festivals & Events ---------------- */
+      {
+        id: "lucce", cat: "festival", chip: "Neighborhood event",
+        title: "3rd Millak Lucce Festa: camellia lights through January 10",
+        sub: "Millak Waterfront Park is filled with camellia-shaped light sculptures. No admission fee, with Gwangandaegyo Bridge close by.",
+        date: "Dec 17, 2026", minutes: 2,
+        body: [
+          "The 3rd Millak Lucce Festa runs at Millak Waterfront Park in Suyeong-gu from November 14, 2026 to January 10, 2027.",
+          "This year’s theme is “Camellia in Bloom.” Light sculptures shaped like camellias fill the park, with Gwangandaegyo Bridge rising just behind it.",
+          "There is no admission fee. The park is open 24 hours, so you can walk in at any time — but the lights show after dark.",
+          "Continue along the shore to Gwangalli Beach, about 10 minutes away, and see both in one stroll."
+        ],
+        info: [
+          { k: "Dates", v: "Nov 14, 2026 – Jan 10, 2027" },
+          { k: "Place", v: "Millak Waterfront Park, Suyeong-gu" },
+          { k: "Admission", v: "None" },
+          { k: "Getting there", v: "20 min on foot from Exit 3, Gwangan Station (Line 2) / Bus 41, 83-1, 210" }
+        ],
+        tip: "Arrive before 6 p.m. to wander while the crowds are still thin.",
+        check: "Official notices do not list a switch-on time. It can vary from day to day, so check the signs on site."
+      },
+      {
+        id: "haeundae-light", cat: "festival", chip: "Through January 10",
+        title: "13th Haeundae Light Festival: Haeundae dives beneath the sea",
+        sub: "Haeundae Beach and Gunam-ro glow with the theme “Deep Dive Haeundae.” No admission fee.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "The 13th Haeundae Light Festival runs from November 28, 2026 to January 10, 2027 at Haeundae Square (Gunam-ro) and around Haeundae Beach.",
+          "This year’s theme is “Deep Dive Haeundae — another world beneath the sea.” Light sculptures and video works depicting the ocean, voyages and the deep sea line the sand and the streets.",
+          "Lights are on daily from 6 p.m. to 11 p.m., and there is no admission fee.",
+          "The lights continue into Haeundae Market and the Oncheon-gil area. Just stroll slowly along Gunam-ro.",
+          "Take Subway Line 2 to Haeundae Station and walk toward Gunam-ro — the lights begin right there."
+        ],
+        info: [
+          { k: "Dates", v: "Nov 28, 2026 – Jan 10, 2027" },
+          { k: "Place", v: "Haeundae Square (Gunam-ro) & Haeundae Beach area" },
+          { k: "Lights on", v: "18:00–23:00" },
+          { k: "Admission", v: "None" }
+        ],
+        tip: "The sea wind is strong, so bring a scarf and gloves, and wear shoes with grip on the sand.",
+        check: "There are mentions of a snow event on December 25. Check Haeundae-gu’s notices for the operating details."
+      },
+      {
+        id: "gwangbok", cat: "festival", chip: "Old town festival",
+        title: "Gwangbok-ro Winter Light Tree Festival: every evening through January 31",
+        sub: "A giant tree and street lights come on from 5:30 p.m. to 10:30 p.m. Take Exit 3 of Nampo Station.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "The 2026 Gwangbok-ro Winter Light Tree Festival, a winter tradition in Busan’s old town, runs from December 4, 2026 to January 31, 2027.",
+          "It takes place along Gwangbok-ro and Gwangbok Jungang-ro in Jung-gu. A giant Christmas tree, street lighting and light sculptures are arranged in five themes along the route.",
+          "The lights are on daily from 5:30 p.m. to 10:30 p.m. It is a street festival you simply walk through, so no tickets are needed.",
+          "On December 24 and 25, Santa strolls along Gwangbok-ro, and on December 25 and 26 there are tree-ornament making workshops. Workshops require sign-up in advance.",
+          "Higher up, along Sanbokdoro, a separate “Sanbokdoro Light Street” offers a starlit walk quite different from the downtown."
+        ],
+        info: [
+          { k: "Dates", v: "Dec 4, 2026 – Jan 31, 2027" },
+          { k: "Place", v: "Gwangbok-ro & Gwangbok Jungang-ro, Jung-gu" },
+          { k: "Lights on", v: "17:30–22:30" },
+          { k: "Admission", v: "None" },
+          { k: "Getting there", v: "Exit 3, Nampo Station (Line 1)" }
+        ],
+        tip: "The central stretch of Gwangbok-ro is mostly flat — walking just that part is enough to see all the trees.",
+        check: "Workshops need advance booking and places are limited. Ask Jung-gu Office’s Culture & Tourism Division at 051-600-4085."
+      },
+      {
+        id: "drone", cat: "festival", chip: "Saturday evenings",
+        title: "Gwangalli Drone Show: three more performances in December",
+        sub: "December 19 and 26 at 7 p.m. and 9 p.m., plus a countdown show at 11:50 p.m. on December 31.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "The Gwangalli M Drone × Laser Show runs twice every Saturday evening at 7 p.m. and 9 p.m. through the winter, with 1,100 drones drawing pictures in the night sky over Gwangalli.",
+          "On December 19, “Anpanman’s Winter Bread School in Gwangalli” combines drones and lasers.",
+          "On December 26, “Santa and Friends: Mission Clear!” uses drone lights alone.",
+          "December 31 is different. At 11:50 p.m., once only, 3,000 drones and lasers ring in the new year with the “2027 Countdown” show. Arriving at 7 or 9 p.m. will not get you this show.",
+          "There is no charge to watch. You can see it from anywhere on Gwangalli Beach or the beach road."
+        ],
+        info: [
+          { k: "Remaining dates", v: "Dec 19 (Sat) & Dec 26 (Sat) 19:00, 21:00 / Dec 31 (Thu) 23:50" },
+          { k: "Place", v: "Around Gwangalli Beach" },
+          { k: "Admission", v: "None" }
+        ],
+        tip: "The ends of the beach have the thinnest crowds — but with no buildings to block the wind, they feel colder.",
+        check: "Shows can be cancelled a day before or on the day because of rain, strong wind or network issues — the December 5 show was cancelled. Check the Gwangalli M Drone Light Show website before heading out."
+      },
+      {
+        id: "xmas", cat: "festival", chip: "Ticketed · book ahead",
+        title: "Christmas Village Busan 2026: a ticketed event this year",
+        sub: "The outdoor plaza at Busan Cinema Center becomes a Santa village, through December 25. Tickets from 5,900 won.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "Christmas Village Busan 2026 has taken over the outdoor plaza of Busan Cinema Center in Centum City, from November 26 to December 25, 2026.",
+          "Expect a giant Christmas tree, photo spots, food, hands-on activities and performances.",
+          "This year the whole event is ticketed and you need to book ahead: 5,900 won on weekdays and weekend daytime, 7,900 won on weekend evenings, and 14,900 won on December 24 and 25.",
+          "Weekdays it runs 4 p.m.–10 p.m.; weekends 11 a.m.–10 p.m.",
+          "Buying at the gate costs 2,000 won more per ticket. Book through Market Changgo’s website or YES24 Ticket."
+        ],
+        info: [
+          { k: "Dates", v: "Nov 26 – Dec 25, 2026" },
+          { k: "Place", v: "Outdoor plaza, Busan Cinema Center (Centum City)" },
+          { k: "Tickets", v: "5,900 – 14,900 won" },
+          { k: "Hours", v: "Weekdays 16:00–22:00 / weekends 11:00–22:00" }
+        ],
+        tip: "Through December 20 it is open Thursday to Sunday only; from December 21 to 25 it opens every day.",
+        check: "Prices, hours and daily opening can differ by booking site. Check the date and time on the booking page before you buy."
+      },
+      {
+        id: "other-lights", cat: "festival", chip: "More neighborhood lights",
+        title: "Seomyeon and Oncheoncheon also light up for winter",
+        sub: "Seomyeon Light Festival runs to February 14; Oncheoncheon Light Festival opens December 18 and runs to February 10.",
+        date: "Dec 17, 2026", minutes: 2,
+        body: [
+          "The Seomyeon Light Festival continues through February 14, 2027, with illuminations you can see while walking around Seomyeon.",
+          "The 4th Oncheoncheon Light Festival runs from December 18, 2026 to February 10, 2027, along Oncheoncheon stream below Exit 4 of Dongnae Station on the metro.",
+          "Both are walk-through festivals. For detailed lighting hours and programs, check the district office notices."
+        ],
+        info: [
+          { k: "Seomyeon Light Festival", v: "Through Feb 14, 2027" },
+          { k: "Oncheoncheon Light Festival", v: "Dec 18, 2026 – Feb 10, 2027, below Exit 4, Dongnae Station" }
+        ],
+        tip: "The path along the stream is flat and easy to walk. Some stretches are dark at night, so bring a small flashlight.",
+        check: "Lighting hours and admission for both festivals were not confirmed in official notices. Check Busan City or district websites before you go."
+      },
+      {
+        id: "changwon-snow", cat: "festival", chip: "Changwon, Gyeongnam · through Dec 31",
+        title: "Changdong Snow Flower Festival: evening snow through December 31",
+        sub: "Every hour on the hour, artificial snow falls for 15 minutes at Changdong Junction in Masan. No admission fee, and the Changwon Light Street runs to February 28.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "The 7th Changdong Snow Flower Festival runs through December 31 around Changdong Junction in Masanhappo-gu, Changwon, Gyeongnam. Each year the Changdong streets are dressed with snow, winter lights and winter sculptures.",
+          "On operating days, artificial snow falls for 15 minutes on the hour from 6 p.m. to 9 p.m. It also falls on Christmas Eve, Thursday December 24; otherwise only on Fridays, Saturdays and Sundays. On weekdays you will see the lights and sculptures only.",
+          "As of December 17, the remaining snow dates are December 18, 19 and 20; 24, 25, 26 and 27; and 31.",
+          "There is no admission fee. Changwon’s Light Street also continues through February 28, 2027, with winter lights in seven downtown spots across Changwon, Masan and Jinhae, including Masan Odong-dong Culture Plaza, Buljong Street and Changdong Sangsang-gil.",
+          "Changdong is a mostly flat grid of small streets, easy to walk. Use a public parking lot near the venue; check on-site signs for the exact location."
+        ],
+        info: [
+          { k: "Dates", v: "Oct 30 – Dec 31, 2026 (snow Fri, Sat, Sun & Christmas Eve)" },
+          { k: "Time", v: "18:00–21:00, 15 minutes on the hour" },
+          { k: "Place", v: "Around Changdong Junction, Masanhappo-gu, Changwon" },
+          { k: "Admission", v: "None (street event)" },
+          { k: "Changwon Light Street", v: "Oct 30, 2026 – Feb 28, 2027, seven downtown spots in Changwon, Masan & Jinhae" },
+          { k: "Inquiries", v: "Changwon Special City Regional Economy Division 055-225-3222" }
+        ],
+        tip: "Aim for 7 p.m. sharp — at 6 p.m. the sky is still light and the snow is harder to see. Claim a spot 10 minutes before the hour.",
+        check: "Snow effects may be adjusted in bad weather. Check Changwon City notices or call 055-225-3222 before you go. No official lighting time was found for the Changwon Light Street."
+      },
+      {
+        id: "geoje-fireworks", cat: "festival", chip: "Geoje, Gyeongnam · Christmas Day only",
+        title: "Geoje Jangseungpo New Year’s Eve fireworks: on Christmas Day this year",
+        sub: "It joins the Meredith Victory arrival anniversary. Drone show at 7 p.m., fireworks at 7:20 p.m. Usually December 31 — this year December 25.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "The Jangseungpo Port year-end fireworks show, held on December 31 each year in Geoje, Gyeongnam, takes place on Christmas Day, Friday December 25, this year. Geoje City combines it with the Meredith Victory arrival events, “Geoje, Christmas Miracle,” running from 2 p.m. to 8:30 p.m. to mark the opening of the Heungnam Evacuation Memorial Park this year.",
+          "The venue is around the Heungnam Evacuation Memorial Park and the Jangseungpo Port Waterfront Park. By day there is a refugee village and refugee market, and a new musical, “Miracle Christmas,” featuring musical actor Jeong Yeong-ju, takes the stage.",
+          "At 7 p.m. at the memorial park plaza, 1,000 drones perform; at 7:20 p.m. the year-end fireworks show with Hanwha Ocean follows at Jangseungpo Port Waterfront Park.",
+          "On the first floor of the memorial hall, a photo exhibition of old Jangseungpo, “Jangseungpo, Remembering Time,” runs through December 31.",
+          "It also honors the arrival of the SS Meredith Victory at Jangseungpo Port on Christmas 1950, carrying some 14,000 refugees. Everyone — locals and visitors alike — is welcome."
+        ],
+        info: [
+          { k: "Date & time", v: "Dec 25, 2026 (Fri) 14:00–20:30" },
+          { k: "Place", v: "Heungnam Evacuation Memorial Park & Jangseungpo Port Waterfront Park, Geoje" },
+          { k: "Drone show", v: "19:00, memorial park plaza (1,000 drones)" },
+          { k: "Fireworks", v: "19:20, Jangseungpo Port Waterfront Park" },
+          { k: "Photo exhibition", v: "1st floor, memorial hall, through Dec 31" },
+          { k: "Inquiries", v: "Geoje City 055-639-3000" }
+        ],
+        tip: "Only 20 minutes separate the drone show and the fireworks, so moving between the two is hard. If you want the fireworks, take your spot at Jangseungpo Port Waterfront Park from the start. The sea wind is cold after sunset — bring a scarf and gloves.",
+        check: "Some public data still lists December 31, but Geoje City’s releases on December 4, 12 and 16 all say December 25. No admission fee was listed. Rain or strong wind can alter or cancel the shows."
+      },
+      {
+        id: "goseong-light", cat: "festival", chip: "Goseong, Gyeongnam · through Jan 31",
+        title: "Goseong Dongoe Plaza Christmas tree: lights on through January 31",
+        sub: "A Christmas tree, light sculptures and photo spots in Dongoe Plaza in Goseong town — in the town center, not at Danghangpo.",
+        date: "Dec 17, 2026", minutes: 2,
+        body: [
+          "A Christmas tree, light sculptures and photo spots are set up at Dongoe Plaza (Dongoe intersection) in Goseong-eup, Goseong-gun, Gyeongnam. Goseong County lists the display as “A cultural festival met through light” on public data, running from November 25, 2026 to January 31, 2027.",
+          "The tree-lighting ceremony was held at 6:30 p.m. on November 25; since then it has been an outdoor display to enjoy after dark. It is a Goseong winter tradition that began in 2017.",
+          "One thing to note is the location: this light display is in Dongoe Plaza in the middle of Goseong town, not at Danghangpo. A good plan is to visit Danghangpo Tourist Site’s winter program by day (9 a.m.–5 p.m., last entry 4 p.m., through December 27), then move to Dongoe Plaza for the lights in the evening. Danghangpo Tourist Site is closed on Mondays."
+        ],
+        info: [
+          { k: "Dates", v: "Nov 25, 2026 – Jan 31, 2027" },
+          { k: "Place", v: "Dongoe Plaza (Dongoe intersection), Goseong-eup, Goseong-gun" },
+          { k: "Lighting ceremony", v: "Nov 25, 2026, 18:30 (already held)" },
+          { k: "Daytime option", v: "Danghangpo Tourist Site winter season Dec 5–27, 09:00–17:00 (closed Mon)" },
+          { k: "Inquiries", v: "Danghangpo Tourist Site 055-670-7400" }
+        ],
+        tip: "Dongoe Plaza is in the town center with plenty of restaurants and shops nearby. No official lighting time is listed — go between 6 and 8 p.m., after sunset.",
+        check: "Daily lighting hours and admission are not listed in official material. Check the Goseong County or Goseong Culture & Tourism Foundation website once more."
+      },
+      {
+        id: "newyear-busan", cat: "festival", chip: "Dong-gu, Busan · dawn, Jan 1",
+        title: "First sunrise of 2027 at Dong-gu Bukhang Waterfront Park",
+        sub: "A sunrise event starts at 6:30 a.m. on January 1 at the Bukhang Waterfront Park viewing deck — drumming, pop opera and the first sunrise.",
+        date: "Dec 17, 2026", minutes: 2,
+        body: [
+          "Busan’s Dong-gu marks its 70th anniversary with the “2027 Dong-gu Bukhang, Opening the New Year” sunrise event from 6:30 a.m. on Friday January 1, 2027, at the viewing deck of Bukhang Waterfront Park.",
+          "Sunrise is expected at 7:32 a.m. The program opens with a media drum performance, then pop opera, New Year greetings, a sunrise countdown and the sunrise itself.",
+          "There will also be a 360-degree photo booth, zodiac fortune activities, warm tea and food trucks. Anyone from Busan is welcome, not only Dong-gu residents.",
+          "It is early on New Year’s Day and the temperature is low. Bring a hat, gloves and hand warmers — and a blanket helps, since there is little shelter from the wind before sunrise."
+        ],
+        info: [
+          { k: "Date & time", v: "Jan 1, 2027 (Fri) 06:30 (sunrise 07:32)" },
+          { k: "Place", v: "Viewing deck, Bukhang Waterfront Park, Dong-gu, Busan" },
+          { k: "Who", v: "Anyone from Busan, including Dong-gu residents" },
+          { k: "Program", v: "Media drum, pop opera, wishes, sunrise countdown, photo booth, tea" }
+        ],
+        tip: "Arrive about 30 minutes before the 7:32 a.m. sunrise to see the drum performance and pop opera from the start.",
+        check: "Times and programs can change. Check Dong-gu Office notices before you go."
+      },
+      {
+        id: "newyear-gyeongnam", cat: "festival", chip: "Tongyeong & Namhae, Gyeongnam · Jan 1",
+        title: "New Year’s morning at Tongyeong Yi Sun-sin Park and Namhae Sangju Beach",
+        sub: "Tongyeong’s sunrise event starts at 6 a.m. on January 1 at Yi Sun-sin Park; Namhae holds a December 31 sunset fireworks show, then a sunrise on January 1 at Sangju Beach.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "Tongyeong, Gyeongnam holds its sunrise event from 6 a.m. to 8:20 a.m. on Friday January 1, 2027 at Yi Sun-sin Park in Jeongnyang-dong. Writing and hanging wish slips, lighting LED wish candles, drumming for sunrise and watching the sunrise follow one another.",
+          "Tongyeong’s Yi Sun-sin Park faces the open sea. A 1,100 m accessible boardwalk and 17 accessible parking spaces make it comfortable for wheelchairs and slower walkers.",
+          "Namhae-gun holds the 23rd Sangju Sunset & Sunrise Festival (with the Mule Fish Festival) from Thursday December 31 to Friday January 1, 2027 around Sangju Eunmorae Beach. Performances start at 4 p.m. on the 31st, fireworks ring in the new year at midnight, and on January 1 a sunrise event follows around Sangju Marine Leisure Station and the breakwater.",
+          "Sunrise at Sangju, Namhae on that day is expected around 7:36 a.m. Booths selling mule fish soup, mule fish pancakes, mule fish sashimi and Namhae specialties open during the festival, with parking for about 200 cars.",
+          "In Tongyeong, the Tongyeong Cable Car runs special sunset and sunrise trips on December 31 and January 1. On January 1, tickets go on sale from 5:30 a.m. and the cable car runs from 6 a.m."
+        ],
+        info: [
+          { k: "Tongyeong sunrise", v: "Jan 1, 2027, 06:00–08:20, Yi Sun-sin Park, Jeongnyang-dong" },
+          { k: "Namhae festival", v: "Dec 31, 2026, 16:00 – Jan 1, 2027, around Sangju Beach" },
+          { k: "Namhae sunrise", v: "Expected around 07:36 on Jan 1" },
+          { k: "Tongyeong Cable Car", v: "Special trips Dec 31 & Jan 1 / Jan 1 tickets 05:30, runs 06:00" },
+          { k: "Admission", v: "Outdoor events; no admission fee listed for either" }
+        ],
+        tip: "Tongyeong is more than an hour from Busan by car. If a pre-dawn start is too much, make the Namhae Sangju festival, which begins on the evening of December 31, a one-day outing.",
+        check: "Cable car special trips depend on weather and operations — check Tongyeong Tourism Development Corporation notices before you go. Confirm the detailed times of the Tongyeong and Namhae sunrise events with city or county notices."
+      },
+      {
+        id: "haman-persimmon", cat: "festival", chip: "Haman, Gyeongnam · Jan 15–17",
+        title: "16th Haman Persimmon Festival: three days at Haman Gymnasium",
+        sub: "January 15–17, 2027. The persimmon direct market runs 11 a.m.–5 p.m. daily; persimmon tea tastings and craft activities are at no charge.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "Haman-gun, Gyeongnam holds the 16th Haman Persimmon Festival from Friday January 15 to Sunday January 17, 2027, around Haman Gymnasium. The Haman Persimmon Festival Committee organizes it, under the theme “Fall for Persimmons, Fall for Haman!”",
+          "In the indoor venue, about 30 local farms sell persimmons directly from 11 a.m. to 5 p.m. daily. Persimmon tea tastings, no-charge woodcraft and bracelet-making workshops, and food trucks run alongside. Activities close early once materials run out.",
+          "On the opening day, the 15th, a pre-ceremony performance by ambassador and singer Lee Ju-eun is followed by the opening ceremony; on the 16th there is a persimmon auction and the preliminary round of the persimmon singing contest. On the 17th come the contest final and a celebration performance by singer Shin Seung-tae.",
+          "Haman Gymnasium is indoors, so snow or wind will not get in the way. Lunar New Year 2027 falls on February 7 — a good reason to buy gift persimmons early."
+        ],
+        info: [
+          { k: "Dates", v: "Jan 15 (Fri) – 17 (Sun), 2027" },
+          { k: "Place", v: "Haman Gymnasium area (619-4 Haman-daero, Gaya-eup, Haman-gun, Gyeongnam)" },
+          { k: "Market hours", v: "Daily 11:00–17:00" },
+          { k: "Activities", v: "No-charge woodcraft & bracelet making (until materials run out), persimmon tea tasting" },
+          { k: "Inquiries", v: "Haman Persimmon Festival Committee 055-584-2122" }
+        ],
+        tip: "The direct market closes at 5 p.m. and giveaways end when stock runs out. Go in the morning for a relaxed look around.",
+        check: "Unusually warm weather in early December damaged some farms’ persimmons, so the committee decided to sell only well-dried fruit. Check the quality when you buy. Schedules can change."
+      },
+      {
+        id: "polar-bear", cat: "festival", chip: "Haeundae, Busan · Jan 16–17",
+        title: "40th Haeundae Polar Bear Festival: two days of winter sea swims",
+        sub: "January 16–17, 2027 at Haeundae Beach. A 1 km group swim at 8 a.m. on the 17th; registration closes December 28.",
+        date: "Dec 17, 2026", minutes: 2,
+        body: [
+          "The 40th Haeundae Polar Bear Festival takes place Saturday January 16 and Sunday January 17, 2027 around Haeundae Beach. Busan Ilbo organizes it with support from Busan Metropolitan City and Haeundae-gu.",
+          "Day one, the 16th, has an eve-of-festival event and a market. Day two, the 17th, brings the main event and a 1 km group swim from 8 a.m. to 10 a.m.",
+          "Anyone who wants to get into the winter sea needs to register in advance. Individual registration closes at 6 p.m. on Monday December 28; the fee is 30,000 won.",
+          "The Haeundae Light Festival ends January 10, so by Polar Bear weekend the winter lights are already down."
+        ],
+        info: [
+          { k: "Dates", v: "Jan 16 (Sat) – 17 (Sun), 2027" },
+          { k: "Place", v: "Around Haeundae Beach" },
+          { k: "Group swim", v: "Jan 17 (Sun) 08:00–10:00 (1 km)" },
+          { k: "Registration", v: "30,000 won per person · online by Dec 28, 18:00" },
+          { k: "Inquiries", v: "051-914-1325" }
+        ],
+        tip: "There is no parking at the beach. Walk from Haeundae Station (Line 2) or take public transit. If you are only watching, a warm coat and hand warmers are essential.",
+        check: "Times and whether the swim goes ahead depend on the weather. Check the Haeundae Polar Bear Festival registration page or Busan Ilbo notices before you go."
+      },
+
+      /* ---------------- Korea Travel Tips ---------------- */
+      {
+        id: "transit", cat: "tips", chip: "Getting around",
+        title: "Busan subway and buses: fares, transit cards and transfers",
+        sub: "A transit card costs 1,600 won for a subway ride in zone 1 and works on city buses too. Tap within 30 minutes and a transfer costs about the price of one ride.",
+        date: "Dec 17, 2026", minutes: 4,
+        body: [
+          "Busan Metro Lines 1–4 connect the main sights: Line 1 runs to Nampo and Jagalchi, Line 2 to Gwangan, Haeundae and Dongbaek, and Lines 3 and 4 reach the northern districts. Stations have English signs and announcements.",
+          "Adult fares on the subway are 1,600 won for zone 1 (up to 10 km) and 1,800 won for zone 2 (over 10 km) with a transit card or mobile ticket. A single-ride QR ticket from a station machine costs 1,700 won or 1,900 won.",
+          "The simplest option is a stored-value transit card such as T-money or Cashbee, sold at convenience stores and station machines. Top it up at station machines in 1,000-won steps. The same card works on city buses, village buses, the Busan–Gimhae Light Rail and the Donghae Line.",
+          "Foreign contactless bank cards are not read at subway gates — use a transit card, a QR single ticket or the metro app. Many ticket machines accept foreign Visa, Mastercard and JCB cards; check the sticker on the machine.",
+          "Transfers with a transit card are a real saving. Change between subway and city bus within 30 minutes and you pay only the higher fare — for example, a 1,600 won subway ride plus a Busan city bus (1,550 won adult fare) totals 1,600 won. You can transfer up to twice.",
+          "One note for visitors from abroad: the no-charge subway ride for seniors aged 65 and over is for eligible seniors registered in Busan with a senior transit card. Visitors pay the regular fare. The 20% discount for ages 65+ on the Haeundae Beach Train is a separate scheme and open to all with ID."
+        ],
+        info: [
+          { k: "Subway fare", v: "Zone 1: 1,600 won (card) / 1,700 won (QR) · Zone 2: 1,800 / 1,900 won" },
+          { k: "City bus", v: "1,550 won adult fare (card)" },
+          { k: "Transit card", v: "T-money or Cashbee from convenience stores or station machines; top up in 1,000-won steps" },
+          { k: "Transfers", v: "Within 30 minutes, up to 2 times, with a transit card" },
+          { k: "Inquiries", v: "Busan Transportation Corporation 1544-5005" }
+        ],
+        tip: "Subway ticket machines have an English menu. If a machine will not take your card, a convenience store can sell you a transit card and top it up.",
+        check: "Fares and transfer rules are from Busan Transportation Corporation’s 2026 fare guide and can change. Check the station fare board or humetro.busan.kr before you travel."
+      },
+      {
+        id: "onnuri", cat: "tips", chip: "Shopping at markets",
+        title: "Onnuri gift certificates: 7% off at traditional markets",
+        sub: "The 10% special discount ran out early on December 14. The usual 7% is still on — pay 93,000 won for 100,000 won in certificates.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "Onnuri gift certificates are Korea’s prepaid vouchers for traditional markets and small neighborhood shops. For December 2026 the government planned a 10% special discount on digital Onnuri gift certificates from December 10 to 31, but the budget ran out and sales ended early at around 10 a.m. on December 14 — five days in, after 390 billion won worth were sold.",
+          "The discount is therefore back at the usual 7%. If you still have your December allowance (1 million won per person), you can buy 100,000 won worth for 93,000 won.",
+          "Certificates you already bought at 10% off keep their full value. Amounts already purchased are not affected.",
+          "The holding limit is 2 million won. If you are already holding 2 million won, spend some first before buying more.",
+          "On December 31, sales close at 11:30 p.m. because of the banks’ year-end maintenance. Even at 7%, buying before the end of the year saves you money."
+        ],
+        info: [
+          { k: "Current discount", v: "7% (limit 1 million won per person in December)" },
+          { k: "10% special", v: "Dec 10 – morning of Dec 14; ended early when the budget ran out" },
+          { k: "Holding limit", v: "2 million won" },
+          { k: "Where to spend", v: "Traditional markets and small shopping streets that accept Onnuri gift certificates" }
+        ],
+        tip: "There is no notice of the special discount reopening this month. Buy what you need at 7%, and check your remaining allowance in the Digital Onnuri app.",
+        check: "Check the Digital Onnuri app notices for the discount rate and remaining allowance."
+      },
+      {
+        id: "hotline", cat: "tips", chip: "Emergencies & help",
+        title: "Who to call in Korea: 1330 for travel help, 119, 112 and 1345",
+        sub: "Dial 1330 for English-speaking travel help 24 hours a day. Police 112, fire and ambulance 119, and 1345 for immigration and visa questions.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "Save these numbers before you travel. In Korea, the Korea Travel Hotline 1330 is a 24-hour, 365-day helpline run by the Korea Tourism Organization. Staff answer in English (press 2 on the menu), Japanese, Chinese, Korean and several other languages, and help with attractions, transport, accommodation, shopping and festivals — even connecting you to other services.",
+          "Dial 1330 from any phone in Korea (no area code); from abroad, dial +82-2-1330. Local call charges apply.",
+          "For emergencies: police 112, fire and ambulance 119. For medical emergencies, 1339 helps connect you with the nearest hospital; the 1330 hotline can also transfer you to 119 or 1345.",
+          "1345 is the Immigration Contact Center, with multilingual counseling about visas and staying in Korea. Hours are weekdays 9 a.m.–10 p.m. (after 6 p.m. in Korean, English and Chinese); dial 1345 from anywhere in Korea.",
+          "If you are not sure who to call, start with 1330. If you need interpretation at a clinic or a shop, the 1330 hotline can help by phone."
+        ],
+        info: [
+          { k: "Travel help", v: "1330 · 24 hours, 7 days (English: press 2) · +82-2-1330 from abroad" },
+          { k: "Emergency", v: "Police 112 · Fire & ambulance 119 · Medical 1339" },
+          { k: "Immigration", v: "1345 · weekdays 09:00–22:00" },
+          { k: "Tip", v: "If you are not sure who to call, 1330 can connect you." }
+        ],
+        tip: "Add 112, 119 and 1330 to your phone contacts on your first day. Hotel staff can also call 1330 for you if you need interpretation.",
+        check: "The 1330 menu and 1345 hours are from official Korea Tourism Organization and Immigration Service notices checked in December 2026. Both can change."
+      },
+      {
+        id: "winter", cat: "tips", chip: "Seasonal advice",
+        title: "Winter in Busan: early sunsets, sea wind and what to pack",
+        sub: "The sun sets around 5:13 p.m. in mid-December and only about 5:50 p.m. by the end of January. Mornings start at about 7:25–7:32 a.m.",
+        date: "Dec 17, 2026", minutes: 3,
+        body: [
+          "Busan’s winter is mild compared with most of Korea, but the daylight is short. On December 17 the sun rises at 7:25 a.m. and sets at 5:13 p.m.; by December 31 sunset is 5:21 p.m., and by the end of January it is close to 5:50 p.m. Plan outdoor sightseeing for the middle of the day, and finish seaside walks before dark.",
+          "The wind off the sea makes the coast feel much colder than the forecast temperature. A scarf, gloves, a beanie and a warm coat make a real difference, especially at night events like the Gwangalli drone show or a sunrise gathering on the beach.",
+          "Hand warmers are sold at almost every convenience store. For sandy beaches and boardwalks, wear shoes with good grip — avoid smooth-soled boots.",
+          "Indoor breaks are easy to find: the National Maritime Museum, Busan Cinema Center and the city’s many cafés and fish-cake shops give you a warm place to reset.",
+          "And remember, the winter festival lights switch on right after sunset — which in December is around 5:15 p.m. here, so an evening of lights starts earlier than you might expect."
+        ],
+        info: [
+          { k: "Sunset in Busan", v: "Dec 17: 5:13 p.m. · Dec 31: 5:21 p.m. · Jan 15: 5:34 p.m. · end of Jan: about 5:50 p.m." },
+          { k: "Sunrise", v: "About 7:25–7:32 a.m. (Dec–Jan)" },
+          { k: "Pack", v: "Warm coat, scarf, gloves, beanie, hand warmers, shoes with grip" },
+          { k: "When to go outdoors", v: "Late morning to mid-afternoon" }
+        ],
+        tip: "For the Millak camellia lights or the Haeundae lights, arrive right at sunset: you get the last of the daylight and the illuminations come on soon after.",
+        check: "Sunrise and sunset times are for Busan on those dates (timeanddate.com and sunrise-sunset.org, checked December 17, 2026). Times shift slightly each year."
+      }
+    ];
+
+    const CAT_LABEL = { travel: "Travel & Walks", festival: "Festivals & Events", tips: "Korea Travel Tips" };
+    const CAT_STYLE = { travel: "blue", festival: "warm", tips: "mint" };
+
+    const THUMBS = {
+      travel: '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="33" cy="14" r="7" fill="#ffc94d"/><path d="M0 32q8-6 16 0t16 0 16 0v16H0z" fill="#7fd2f0"/><path d="M0 38q8-5 16 0t16 0 16 0v10H0z" fill="#2f9fd4"/><path d="M10 28h14l-3 5H13z" fill="#fff"/></svg>',
+      festival: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l3.6 8.4L36 18l-8.4 3.6L24 30l-3.6-8.4L12 18l8.4-3.6z" fill="#ffc94d"/><rect x="14" y="30" width="20" height="12" rx="3" fill="#ef7355"/><rect x="20" y="33" width="8" height="6" rx="2" fill="#fff"/></svg>',
+      tips: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="11" width="30" height="26" rx="5" fill="#3cb98f"/><circle cx="24" cy="24" r="9" fill="#fff"/><path d="M24 17l3.4 6.6L24 31l-3.4-7.4z" fill="#2f9fd4"/><circle cx="24" cy="24" r="2.2" fill="#ffc94d"/></svg>'
+    };
+
+    /* ==========================================================
+       Rendering
+       ========================================================== */
+    const byId = Object.fromEntries(ARTICLES.map((a) => [a.id, a]));
+
+    function esc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function cardHTML(a) {
+      return (
+        '<button class="card" type="button" data-open="' + a.id + '">' +
+          '<span class="thumb ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' + THUMBS[a.cat] + '</span>' +
+          '<span class="card-main">' +
+            '<span class="chip ' + (a.cat === "festival" ? "warm" : a.cat === "tips" ? "sun" : "") + '">' + a.chip + '</span>' +
+            '<span class="card-title">' + a.title + '</span>' +
+            '<span class="card-sub">' + a.sub + '</span>' +
+            '<span class="read"><em>Read</em> →</span>' +
+          '</span>' +
+        '</button>'
+      );
+    }
+
+    function renderLists() {
+      ["travel", "festival", "tips"].forEach((cat) => {
+        const box = document.getElementById("list-" + cat);
+        if (!box) return;
+        box.innerHTML = ARTICLES.filter((a) => a.cat === cat).map(cardHTML).join("");
+      });
+    }
+
+    /* ==========================================================
+       Reader
+       ========================================================== */
+    const reader = document.getElementById("reader");
+    const readerInner = document.getElementById("readerInner");
+    let lastFocus = null;
+
+    function artHTML(a) {
+      const info = a.info && a.info.length
+        ? '<div class="info-box"><h3>Plan your visit</h3><dl>' +
+          a.info.map((it) => "<dt>" + it.k + "</dt><dd>" + it.v + "</dd>").join("") +
+          "</dl></div>"
+        : "";
+      const check = a.check ? '<div class="check-note"><span aria-hidden="true">🔎</span><span><b>Double-check</b> ' + a.check + "</span></div>" : "";
+      const tip = a.tip ? '<div class="tip-box"><strong>One more thing</strong> ' + a.tip + "</div>" : "";
+      const body = a.body.map((p, i) => '<p' + (i === 0 ? ' class="lead-p"' : "") + ">" + p + "</p>").join("");
+      const moreList = ARTICLES.filter((x) => x.cat === a.cat && x.id !== a.id).slice(0, 3);
+      const more = moreList.length
+        ? '<div class="reader-more"><h3>More in this section</h3>' +
+          moreList.map((x) => '<button class="more-btn" type="button" data-open="' + x.id + '">' + x.title + " →</button>").join("") +
+          "</div>"
+        : "";
+      return (
+        '<div class="reader-art ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' +
+          '<svg viewBox="0 0 900 120" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">' +
+            '<circle cx="800" cy="32" r="24" fill="#ffcf5c" opacity="0.88"/>' +
+            '<circle cx="800" cy="32" r="34" fill="#ffe6a8" opacity="0.45"/>' +
+            '<path d="M0 74q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#bfe9fb"/>' +
+            '<path d="M0 88q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#8fd6f2" opacity="0.9"/>' +
+            '<path d="M0 102q30-10 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#5cc0e6" opacity="0.7"/>' +
+          "</svg>" +
+        "</div>" +
+        '<p class="reader-kicker">' + CAT_LABEL[a.cat] + " · " + a.chip + "</p>" +
+        '<h1 id="readerTitle">' + a.title + "</h1>" +
+        '<div class="reader-meta"><span>Blue Wave Korea · Shinsilsonamu</span><span>' + a.date + "</span><span>About " + a.minutes + " min read</span></div>" +
+        '<div class="body">' + body + check + info + tip + "</div>" +
+        more +
+        '<div class="reader-foot">Dates, prices and opening hours can change — please check with the venue before you go.<br />© 2026 Kang Sungjin · Blue Wave Korea · All rights reserved. Unauthorized reproduction or AI training prohibited.</div>'
+      );
+    }
+
+    function openArticle(id) {
+      const a = byId[id];
+      if (!a) return;
+      lastFocus = document.activeElement;
+      readerInner.innerHTML = artHTML(a);
+      reader.classList.add("open");
+      document.body.classList.add("locked");
+      reader.scrollTop = 0;
+      document.getElementById("btnBack").focus({ preventScroll: true });
+    }
+
+    function closeArticle() {
+      reader.classList.remove("open");
+      document.body.classList.remove("locked");
+      if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+    }
+
+    document.addEventListener("click", (e) => {
+      const opener = e.target.closest("[data-open]");
+      if (opener) {
+        openArticle(opener.getAttribute("data-open"));
+        return;
+      }
+      if (e.target.closest("#btnBack")) closeArticle();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && reader.classList.contains("open")) closeArticle();
+    });
+
+    /* ==========================================================
+       Tabs
+       ========================================================== */
+    const tabs = Array.from(document.querySelectorAll(".tab"));
+    function showSection(sec) {
+      tabs.forEach((t) => {
+        const on = t.dataset.sec === sec;
+        t.classList.toggle("active", on);
+        if (on) t.setAttribute("aria-current", "page");
+        else t.removeAttribute("aria-current");
+      });
+      document.querySelectorAll(".section").forEach((s) => {
+        s.classList.toggle("active", s.id === "sec-" + sec);
+      });
+      window.scrollTo({ top: 0, behavior: "auto" });
+      try { sessionStorage.setItem("bwk-tab", sec); } catch (err) {}
+    }
+    tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec)));
+
+    document.getElementById("btnTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    /* ==========================================================
+       Text size
+       ========================================================== */
+    const fontBtns = Array.from(document.querySelectorAll(".font-btn"));
+    function applyFont(mode) {
+      if (mode !== "b" && mode !== "xl") mode = "m";
+      document.documentElement.dataset.font = mode;
+      fontBtns.forEach((b) => b.classList.toggle("on", b.dataset.font === mode));
+      try { localStorage.setItem("bwk-font", mode); } catch (err) {}
+    }
+    fontBtns.forEach((b) => b.addEventListener("click", () => applyFont(b.dataset.font)));
+
+    /* ==========================================================
+       Start
+       ========================================================== */
+    renderLists();
+
+    /* Highlight today's date (only when the matching calendar is on the page) */
+    (function markToday() {
+      const now = new Date();
+      const y = String(now.getFullYear());
+      const m = String(now.getMonth() + 1);
+      const cal = document.querySelector('.cal[data-year="' + y + '"][data-month="' + m + '"]');
+      if (!cal) return;
+      const want = String(now.getDate());
+      Array.from(cal.querySelectorAll(".day")).forEach((cell) => {
+        if (cell.textContent.trim() === want) cell.classList.add("today");
+      });
+    })();
+
+    try {
+      applyFont(localStorage.getItem("bwk-font") || "m");
+      const savedTab = sessionStorage.getItem("bwk-tab");
+      if (savedTab && document.getElementById("sec-" + savedTab)) showSection(savedTab);
+      else applyFont(localStorage.getItem("bwk-font") || "m");
+    } catch (err) {
+      applyFont("m");
+    }
+  </script>
+</body>
+</html>
