@@ -1396,7 +1396,7 @@
       let top = 0;
       let node = el;
       while (node) { top += node.offsetTop; node = node.offsetParent; }
-      window.scrollTo({ top: Math.max(0, top - 8), behavior: "smooth" });
+      window.scrollTo({ top: Math.max(0, top - 8), behavior: behavior || "smooth" });
     }
     /* fromTab: 아래 단추를 실제로 눌렀을 때만 그 화면으로 스크롤합니다.
        새로 열 때 마지막 화면을 되살릴 때는 맨 위에 그대로 둡니다. */
@@ -1415,6 +1415,27 @@
       try { sessionStorage.setItem("pm-tab", sec); } catch (err) {}
     }
     tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec, true)));
+
+    /* ==========================================================
+       주소에 붙은 화면 이름 읽기 (#audio, ?tab=audio)
+       티스토리에서 '이불속동화이야기'를 누르면 첫 화면이 아니라
+       그 화면이 바로 열리도록 합니다.
+       ========================================================== */
+    const SEC_ALIAS = {
+      audio: "audio", "이불속동화이야기": "audio",
+      travel: "travel", festival: "festival", welfare: "welfare",
+    };
+    function sectionFromAddress() {
+      let key = "";
+      try {
+        key = decodeURIComponent((location.hash || "").replace(/^#!?\/?/, "")).trim();
+      } catch (err) { key = (location.hash || "").replace(/^#/, "").trim(); }
+      if (!key) {
+        try { key = (new URLSearchParams(location.search).get("tab") || "").trim(); } catch (err) { key = ""; }
+      }
+      const sec = SEC_ALIAS[key] || SEC_ALIAS[key.toLowerCase()];
+      return sec && document.getElementById("sec-" + sec) ? sec : "";
+    }
 
     document.getElementById("btnTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
@@ -1598,14 +1619,32 @@
         if (cell.textContent.trim() === want) cell.classList.add("today");
       });
     })();
+    let wantSec = "";
     try {
       applyFont(localStorage.getItem("pm-font") || "m");
+      wantSec = sectionFromAddress();
       const savedTab = sessionStorage.getItem("pm-tab");
-      if (savedTab && document.getElementById("sec-" + savedTab)) showSection(savedTab);
+      if (wantSec) {
+        /* 주소에 화면 이름이 있으면 그 화면을 열고 제목 자리로 옮깁니다. */
+        showSection(wantSec);
+        scrollToSection(wantSec, "auto");
+      } else if (savedTab && document.getElementById("sec-" + savedTab)) showSection(savedTab);
       else applyFont(localStorage.getItem("pm-font") || "m");
     } catch (err) {
       applyFont("m");
     }
+
+    /* 사진이 늦게 실려 자리가 밀려도 제목 위치를 한 번 더 맞춥니다. */
+    if (wantSec) window.addEventListener("load", () => scrollToSection(wantSec, "auto"));
+
+    /* 페이지 안에서 #audio 같은 주소로 이동할 때도 그 화면이 열리도록 합니다. */
+    window.addEventListener("hashchange", () => {
+      const sec = sectionFromAddress();
+      if (sec) {
+        showSection(sec);
+        scrollToSection(sec, "smooth");
+      }
+    });
   </script>
 </body>
 </html>
