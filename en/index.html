@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Blue Wave Korea · English Edition</title>
-  <meta name="description" content="A magazine in plain English for visitors to Korea: easy seaside walks in Busan, winter festivals around Busan and Gyeongnam, and practical Korea travel tips, with an introduction to the Korean bedtime folktale audio room." />
+  <meta name="description" content="A magazine in plain English for visitors to Korea: easy seaside walks in Busan, winter festivals around Busan and Gyeongnam, practical Korea travel tips, and a quiet bedtime nook of Korean folktales retold in English." />
   <meta name="theme-color" content="#2f9fd4" />
   <style>
     :root {
@@ -119,7 +119,7 @@
       display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
       margin: 0 0 18px;
     }
-    @media (min-width: 620px) { .fact-row { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (min-width: 620px) { .fact-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     .fact-row span {
       display: block; background: var(--card); border: 1px solid var(--line);
       border-radius: 14px; padding: 9px 12px; font-size: 13.5px; color: var(--ink-2);
@@ -297,9 +297,21 @@
     .story-slot .slot-title { display: block; font-size: calc(var(--fs) * 1.0); font-weight: 800; line-height: 1.4; }
     .story-slot .slot-meta { display: block; font-size: calc(var(--fs) * 0.8); color: #cfdcf5; line-height: 1.5; margin-top: 2px; }
     .story-slot .slot-state { flex: 0 0 auto; font-size: calc(var(--fs) * 0.78); font-weight: 800; color: #ffe6a8; white-space: nowrap; }
+    .story-slot.is-current { background: rgba(255, 231, 168, 0.2); border-color: #ffe6a8; }
     .story-slot.is-locked { opacity: 0.62; }
     .story-slot.is-locked .slot-no { background: rgba(255, 255, 255, 0.22); color: #f4f8ff; }
     .story-slot.is-locked .slot-state { color: #cfdcf5; }
+    .player-box {
+      position: relative; background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 231, 168, 0.5); border-radius: 17px;
+      padding: 13px 14px 14px; margin: 0 0 14px;
+    }
+    .player-label {
+      display: block; margin: 0 0 8px; font-size: calc(var(--fs) * 0.92);
+      font-weight: 800; color: #ffe6a8; line-height: 1.45;
+    }
+    .player-box audio { display: block; width: 100%; max-width: 100%; height: 48px; border-radius: 12px; accent-color: #ffe6a8; }
+    .player-box audio:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
     .ai-note {
       position: relative; margin: 0 0 14px; padding: 11px 13px; border-radius: 14px;
       background: rgba(255, 255, 255, 0.1); border: 1px dashed rgba(255, 231, 168, 0.6);
@@ -467,7 +479,7 @@
       <span><b>5</b>coastal walks</span>
       <span><b>13</b>winter events</span>
       <span><b>4</b>Korea travel tips</span>
-      <span><b>60</b>bedtime folktales</span>
+      <span><b>6 min</b>bedtime folktales</span>
     </div>
 
     <h2 class="pick-title">What to look out for this week <span class="line"></span></h2>
@@ -628,8 +640,8 @@
 
       <div class="audio-card">
         <h2>🛏️ Bedtime Korean Folktales <span class="ko">(이불속동화이야기)</span></h2>
-        <span class="audio-theme">This bundle · Warm tales of kindness and gratitude</span>
-        <p class="audio-lead">A quiet audio room of traditional Korean folk tales, retold gently for children and anyone winding down at night. The stories are narrated in Korean, about six minutes each, on the Korean edition of Blue Wave Korea, where you can see which of the three is open today.</p>
+        <span class="audio-theme">This bundle · Warm tales of kindness and gratitude · Night 1: Story 1 open</span>
+        <p class="audio-lead">A quiet audio room of traditional Korean folk tales, retold gently in English for children and anyone winding down at night. Each story runs about six minutes, and the first story of this bundle is ready to play below.</p>
 
         <div class="reset-guide" role="note" aria-label="How the three-night audio room works">
           <div class="reset-guide-title">🛏️ How the audio room works</div>
@@ -640,20 +652,20 @@
 
         <span class="bundle-label">This bundle</span>
         <div class="story-list">
-          <div class="story-slot">
+          <div class="story-slot is-current" aria-current="true">
             <span class="slot-no">1</span>
-            <span class="slot-main"><span class="slot-title">The Magpie Who Repaid Kindness</span><span class="slot-meta">Korean audio · about 6 min</span></span>
-            <span class="slot-state">Story 1</span>
+            <span class="slot-main"><span class="slot-title">The Brothers Who Shared</span><span class="slot-meta">English audio · about 6 min</span></span>
+            <span class="slot-state">Open now</span>
           </div>
-          <div class="story-slot">
+          <div class="story-slot is-locked">
             <span class="slot-no">2</span>
-            <span class="slot-main"><span class="slot-title">The Brothers Who Shared</span><span class="slot-meta">Korean audio · about 6 min</span></span>
-            <span class="slot-state">Story 2</span>
+            <span class="slot-main"><span class="slot-title">The Magpie Who Repaid Kindness</span><span class="slot-meta">Opens on the second night · about 6 min</span></span>
+            <span class="slot-state">Night 2</span>
           </div>
-          <div class="story-slot">
+          <div class="story-slot is-locked">
             <span class="slot-no">3</span>
-            <span class="slot-main"><span class="slot-title">The Snail Bride</span><span class="slot-meta">Korean audio · about 6 min</span></span>
-            <span class="slot-state">Story 3</span>
+            <span class="slot-main"><span class="slot-title">The Snail Bride</span><span class="slot-meta">Opens on the third night · about 6 min</span></span>
+            <span class="slot-state">Night 3</span>
           </div>
           <div class="story-slot is-locked">
             <span class="slot-no">4</span>
@@ -662,9 +674,16 @@
           </div>
         </div>
 
-        <p class="ai-note">🤖 AI voice notice: the story narration on the Korean edition is made with an AI-generated voice.</p>
+        <div class="player-box" aria-label="Story 1 audio player">
+          <span class="player-label">▶ Story 1 · The Brothers Who Shared</span>
+          <audio controls preload="metadata" src="../audio/en/story_01.mp3">
+            Your browser does not support the audio player. <a href="../audio/en/story_01.mp3">Download the story (MP3)</a>.
+          </audio>
+        </div>
 
-        <p class="audio-note">All 60 stories are being prepared at about six minutes each on the Korean edition. This English page introduces the room; the audio player lives on the Korean homepage.</p>
+        <p class="ai-note">🤖 AI voice notice: the story narration is made with an AI-generated English voice.</p>
+
+        <p class="audio-note">A fresh three-story bundle opens every three nights, with each story about six minutes long. New stories are added as they are ready.</p>
       </div>
     </section>
 
