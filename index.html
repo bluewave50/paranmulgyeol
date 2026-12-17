@@ -1362,8 +1362,11 @@
     function scrollToSection(sec) {
       const el = document.getElementById("sec-" + sec);
       if (!el) return;
-      const top = el.getBoundingClientRect().top + window.pageYOffset - 8;
-      window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+      /* 화면이 나타나는 효과(살짝 내려오는 움직임)에 흔들리지 않도록 offsetTop으로 잽니다. */
+      let top = 0;
+      let node = el;
+      while (node) { top += node.offsetTop; node = node.offsetParent; }
+      window.scrollTo({ top: Math.max(0, top - 8), behavior: "smooth" });
     }
     /* fromTab: 아래 단추를 실제로 눌렀을 때만 그 화면으로 스크롤합니다.
        새로 열 때 마지막 화면을 되살릴 때는 맨 위에 그대로 둡니다. */
