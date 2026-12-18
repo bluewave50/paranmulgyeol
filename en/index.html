@@ -1419,7 +1419,9 @@
       wantSec = sectionFromAddress();
       const savedTab = sessionStorage.getItem("bwk-tab");
       if (wantSec) {
-        /* A screen name in the address: open that screen and move to its heading. */
+        /* A screen name in the address: open that screen and move to its heading.
+           Scroll position is set by us, not restored by the browser afterwards. */
+        try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (err) {}
         showSection(wantSec);
         scrollToSection(wantSec, "auto");
       } else if (savedTab && document.getElementById("sec-" + savedTab)) showSection(savedTab);
@@ -1429,7 +1431,10 @@
     }
 
     /* Photos may load late and push the layout down; line the heading up once more. */
-    if (wantSec) window.addEventListener("load", () => scrollToSection(wantSec, "auto"));
+    if (wantSec) {
+      window.addEventListener("load", () => scrollToSection(wantSec, "auto"));
+      window.addEventListener("load", () => setTimeout(() => scrollToSection(wantSec, "auto"), 250));
+    }
 
     /* Moving to an address such as #audio inside the page opens that screen too. */
     window.addEventListener("hashchange", () => {
