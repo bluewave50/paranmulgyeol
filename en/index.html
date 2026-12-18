@@ -1334,14 +1334,14 @@
        ========================================================== */
     const tabs = Array.from(document.querySelectorAll(".tab"));
     /* Move the screen to the top of the chosen section (its heading). */
-    function scrollToSection(sec) {
+    function scrollToSection(sec, behavior) {
       const el = document.getElementById("sec-" + sec);
       if (!el) return;
       /* offsetTop is used so the fade-in animation (translateY) cannot shift it. */
       let top = 0;
       let node = el;
       while (node) { top += node.offsetTop; node = node.offsetParent; }
-      window.scrollTo({ top: Math.max(0, top - 8), behavior: "smooth" });
+      window.scrollTo({ top: Math.max(0, top - 8), behavior: behavior || "smooth" });
     }
     /* fromTab: only a real tap on a bottom tab scrolls to the section.
        Restoring the last tab on load keeps the screen where it was (top). */
@@ -1360,6 +1360,26 @@
       try { sessionStorage.setItem("bwk-tab", sec); } catch (err) {}
     }
     tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec, true)));
+
+    /* ==========================================================
+       Screen name in the address (#audio, #folktales, ?tab=audio)
+       So a link from another site opens that screen straight away.
+       ========================================================== */
+    const SEC_ALIAS = {
+      audio: "audio", folktales: "audio", "folktales-audio": "audio",
+      travel: "travel", festival: "festival", festivals: "festival", tips: "tips",
+    };
+    function sectionFromAddress() {
+      let key = "";
+      try {
+        key = decodeURIComponent((location.hash || "").replace(/^#!?\/?/, "")).trim();
+      } catch (err) { key = (location.hash || "").replace(/^#/, "").trim(); }
+      if (!key) {
+        try { key = (new URLSearchParams(location.search).get("tab") || "").trim(); } catch (err) { key = ""; }
+      }
+      const sec = SEC_ALIAS[key] || SEC_ALIAS[key.toLowerCase()];
+      return sec && document.getElementById("sec-" + sec) ? sec : "";
+    }
 
     document.getElementById("btnTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
@@ -1393,14 +1413,32 @@
       });
     })();
 
+    let wantSec = "";
     try {
       applyFont(localStorage.getItem("bwk-font") || "m");
+      wantSec = sectionFromAddress();
       const savedTab = sessionStorage.getItem("bwk-tab");
-      if (savedTab && document.getElementById("sec-" + savedTab)) showSection(savedTab);
+      if (wantSec) {
+        /* A screen name in the address: open that screen and move to its heading. */
+        showSection(wantSec);
+        scrollToSection(wantSec, "auto");
+      } else if (savedTab && document.getElementById("sec-" + savedTab)) showSection(savedTab);
       else applyFont(localStorage.getItem("bwk-font") || "m");
     } catch (err) {
       applyFont("m");
     }
+
+    /* Photos may load late and push the layout down; line the heading up once more. */
+    if (wantSec) window.addEventListener("load", () => scrollToSection(wantSec, "auto"));
+
+    /* Moving to an address such as #audio inside the page opens that screen too. */
+    window.addEventListener("hashchange", () => {
+      const sec = sectionFromAddress();
+      if (sec) {
+        showSection(sec);
+        scrollToSection(sec, "smooth");
+      }
+    });
   </script>
 </body>
 </html>
