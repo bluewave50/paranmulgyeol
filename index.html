@@ -1590,6 +1590,7 @@
       curTime.textContent = "0:00";
       durTime.textContent = fmt(st.max);
       playerBox.hidden = false;
+      setCurState(audio.paused ? "듣기 ▶" : "듣는 중");
     }
 
     storyList.addEventListener("click", (e) => {
