@@ -47,6 +47,14 @@
       }
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    /* ---------- 글 본문 드래그·복사·우클릭 방지 (화면 동작만 막고, 입력칸·링크·단추·오디오는 그대로) ---------- */
+    html, body {
+      -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none;
+      -webkit-touch-callout: none;
+    }
+    input, textarea, select, option, [contenteditable="true"] {
+      -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text;
+    }
     html { -webkit-text-size-adjust: 100%; }
     html[data-font="b"] { --fs: 1.16rem; }
     html[data-font="xl"] { --fs: 1.28rem; }
@@ -772,6 +780,29 @@
   </div>
 
   <script>
+    /* ==========================================================
+       글 본문 드래그·복사·우클릭 방지 (화면 동작만 막고, HTML 글은 그대로 둡니다)
+       입력칸(input·textarea)·링크(a)·단추(button)·오디오(audio)는 그대로 동작합니다.
+       ========================================================== */
+    (function () {
+      var okSel = 'input, textarea, select, option, a, button, audio, video, [contenteditable="true"]';
+      function allowed(el) {
+        return !!(el && el.closest && el.closest(okSel));
+      }
+      document.addEventListener("contextmenu", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("selectstart", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("copy", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+    })();
+
     /* ==========================================================
        글 목록  (ARTICLES)
        ========================================================== */

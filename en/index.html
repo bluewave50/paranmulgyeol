@@ -49,6 +49,14 @@
       }
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    /* ---------- Text drag · copy · right-click blocked (display behaviour only; fields, links, buttons and audio work as before) ---------- */
+    html, body {
+      -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none;
+      -webkit-touch-callout: none;
+    }
+    input, textarea, select, option, [contenteditable="true"] {
+      -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text;
+    }
     html { -webkit-text-size-adjust: 100%; }
     html[data-font="b"] { --fs: 1.16rem; }
     html[data-font="xl"] { --fs: 1.28rem; }
@@ -675,11 +683,6 @@
             <span class="slot-main"><span class="slot-title">The Snail Bride</span><span class="slot-meta">Opens on the third night · about 6 min</span></span>
             <span class="slot-state">Night 3</span>
           </div>
-          <div class="story-slot is-locked">
-            <span class="slot-no">4</span>
-            <span class="slot-main"><span class="slot-title">Story 4 — a fresh bundle</span><span class="slot-meta">New bundle · in preparation</span></span>
-            <span class="slot-state">Next</span>
-          </div>
         </div>
 
         <div class="player-box" aria-label="Story 1 audio player">
@@ -741,6 +744,30 @@
   </div>
 
   <script>
+    /* ==========================================================
+       Block dragging, copying and right-clicking on the article text.
+       Display behaviour only: the HTML text stays intact for search and AI,
+       and input/textarea, links, buttons and audio controls work as before.
+       ========================================================== */
+    (function () {
+      var okSel = 'input, textarea, select, option, a, button, audio, video, [contenteditable="true"]';
+      function allowed(el) {
+        return !!(el && el.closest && el.closest(okSel));
+      }
+      document.addEventListener("contextmenu", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("selectstart", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("copy", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+    })();
+
     /* ==========================================================
        Articles (ARTICLES)
        ========================================================== */
