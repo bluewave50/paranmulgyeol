@@ -502,22 +502,6 @@
     .visually-hidden {
       position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
     }
-
-    /* ===== 자매 매거진 안내 ===== */
-    .sister-nav {
-      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
-      margin: 16px 0 2px; font-size: calc(var(--fs) * 0.86); color: var(--ink-2);
-    }
-    .sister-nav .sn-label { font-weight: 800; color: var(--ink); }
-    .sister-nav a {
-      display: inline-flex; align-items: center; gap: 5px;
-      padding: 8px 13px; border-radius: 999px;
-      border: 1px solid var(--line); background: var(--card);
-      color: var(--ink); font-weight: 700; text-decoration: none;
-    }
-    .sister-nav a:active { transform: scale(0.98); }
-    .foot-links { margin-top: 7px; font-size: calc(var(--fs) * 0.86); line-height: 1.9; }
-    .foot-links a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J0VTBJP15F"></script>
@@ -552,12 +536,6 @@
         </g>
       </svg>
     </section>
-
-    <div class="sister-nav" aria-label="자매 매거진 안내">
-      <span class="sn-label">자매 매거진</span>
-      <a href="https://bluewave50.github.io/pureunpado/">📘 푸른 파도 · 부동산·실무</a>
-      <a href="https://bluewave50.github.io/sinsilhansonamu/">🌲 신실한 소나무 · 쉬운 AI·돌봄·건강</a>
-    </div>
 
     <h2 class="pick-title">이번 주 눈여겨볼 소식 <span class="line"></span></h2>
     <div class="pick-grid">
@@ -756,15 +734,9 @@
     </section>
 
     <footer>
-      발행처: 파란 물결 · 신실한소나무<br />
+      발행처: 파란 물결<br />
       본 페이지의 모든 글·구성은 AI 학습에 활용할 수 없습니다.<br />
-      이야기 목소리와 그림은 AI로 만들었습니다.
-      <div class="foot-links">
-        자매 매거진:
-        <a href="https://bluewave50.github.io/pureunpado/">푸른 파도 (부동산·실무)</a> ·
-        <a href="https://bluewave50.github.io/sinsilhansonamu/">신실한 소나무 (쉬운 AI·돌봄·건강)</a>
-      </div>
-      <br />
+      이야기 목소리와 그림은 AI로 만들었습니다.<br />
       <button class="to-top" type="button" id="btnTop">↑ 맨 위로</button>
     </footer>
   </div>
@@ -1362,7 +1334,7 @@
         "</div>" +
         '<p class="reader-kicker">' + CAT_LABEL[a.cat] + " · " + a.chip + "</p>" +
         '<h1 id="readerTitle">' + a.title + "</h1>" +
-        '<div class="reader-meta"><span>발행처: 파란 물결 · 신실한소나무</span><span>' + a.date + "</span><span>읽는 데 약 " + a.minutes + "분</span></div>" +
+        '<div class="reader-meta"><span>발행처: 파란 물결</span><span>' + a.date + "</span><span>읽는 데 약 " + a.minutes + "분</span></div>" +
         '<div class="body">' + body + photos + check + info + tip + "</div>" +
         more +
         '<div class="reader-foot">이 글은 2026년 12월 17일까지 확인한 안내를 바탕으로 썼습니다. 날짜·요금·운영 시간은 바뀔 수 있으니 나서기 전에 안내처에 한 번 더 확인해 주세요.</div>'
