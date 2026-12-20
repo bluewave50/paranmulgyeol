@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Blue Wave Korea · 繁體中文版</title>
+  <meta name="description" content="為造訪韓國的旅客整理的繁體中文雜誌：釜山輕鬆的海邊散步路線、釜山與慶南的冬季慶典、實用的韓國旅遊提示，以及以英文朗讀的韓國傳統睡前童話。" />
+  <meta name="theme-color" content="#2f9fd4" />
+  <style>
+    :root {
+      --paper: #fffdf6;
+      --paper-2: #fff7e6;
+      --card: #ffffff;
+      --ink: #1b2a33;
+      --ink-2: #41525d;
+      --line: #e8e0cc;
+      --sky: #2f9fd4;
+      --sky-deep: #13648c;
+      --sky-tint: #e7f5fc;
+      --coral: #ef7355;
+      --coral-deep: #b8402a;
+      --coral-tint: #fdeee9;
+      --sun: #ffc94d;
+      --sand: #f7e9c8;
+      --mint: #e9f6f1;
+      --shadow: 0 8px 20px rgba(28, 58, 76, 0.07);
+      --shadow-soft: 0 2px 6px rgba(28, 58, 76, 0.05);
+      --fs: 1.06rem;
+      --display: "Bodoni Moda", "Pretendard", Georgia, serif;
+      --label: "Barlow Condensed", "Pretendard", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0f1b22;
+        --paper-2: #13232b;
+        --card: #172a34;
+        --ink: #eef7fb;
+        --ink-2: #b9cbd6;
+        --line: #28414e;
+        --sky: #64c6ee;
+        --sky-deep: #9adcf7;
+        --sky-tint: #123441;
+        --coral: #ff9877;
+        --coral-tint: #3a221a;
+        --sand: #3b3324;
+        --mint: #13322c;
+        --shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        --shadow-soft: 0 2px 6px rgba(0, 0, 0, 0.2);
+      }
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    /* ---------- Text drag · copy · right-click blocked (display behaviour only; fields, links, buttons and audio work as before) ---------- */
+    html, body {
+      -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none;
+      -webkit-touch-callout: none;
+    }
+    input, textarea, select, option, [contenteditable="true"] {
+      -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text;
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    html[data-font="b"] { --fs: 1.16rem; }
+    html[data-font="xl"] { --fs: 1.28rem; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 88% 4%, rgba(255, 214, 128, 0.28), rgba(255, 214, 128, 0) 34%),
+        linear-gradient(180deg, #f2fbff 0%, var(--paper) 260px, var(--paper) 100%);
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      padding-bottom: calc(104px + env(safe-area-inset-bottom));
+      overflow-wrap: break-word;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: var(--paper); }
+    }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 14px 16px 0; min-width: 0; }
+
+    /* ---------- top bar ---------- */
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 8px 10px; flex-wrap: wrap; padding: 6px 2px 12px;
+    }
+    .brand {
+      font-family: var(--display); font-weight: 700;
+      font-size: 28px; color: var(--sky-deep); letter-spacing: -0.2px;
+      display: flex; align-items: baseline; gap: 8px; line-height: 1.2;
+    }
+    .brand small {
+      font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2);
+    }
+
+    /* ---------- hero ---------- */
+    .hero {
+      position: relative; overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 12%, rgba(255, 226, 150, 0.95), rgba(255, 226, 150, 0) 42%),
+        linear-gradient(168deg, #e6f7ff 0%, #fdfaf0 58%, #fff2d9 100%);
+      border: 1px solid #f1e6c9;
+      border-radius: 26px;
+      padding: 24px 20px 0;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      margin: 0 0 8px; font-family: var(--label); font-size: 15px; font-weight: 700;
+      color: var(--coral-deep); letter-spacing: 0.1em; text-transform: uppercase;
+    }
+    .hero h1 {
+      font-family: var(--display); font-weight: 600;
+      font-size: 33px; line-height: 1.2; letter-spacing: -0.01em;
+      margin: 0 0 10px; color: #14384a;
+    }
+    .hero p.lead { margin: 0 0 16px; font-size: 16.5px; color: #35505e; max-width: 32em; }
+    .hero-art { display: block; width: 100%; height: 96px; margin-top: 2px; }
+    @media (prefers-color-scheme: dark) {
+      .hero { background: linear-gradient(168deg, #123241 0%, #16242c 60%, #2b2418 100%); border-color: var(--line); }
+      .hero h1 { color: #f3fbff; }
+      .hero p.lead { color: #c8dce6; }
+      .eyebrow { color: #ffb199; }
+    }
+
+    .fact-row {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+      margin: 0 0 18px;
+    }
+    @media (min-width: 620px) { .fact-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .fact-row span {
+      display: block; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 9px 12px; font-size: 13.5px; color: var(--ink-2);
+      box-shadow: var(--shadow-soft);
+    }
+    .fact-row b {
+      display: block; font-family: var(--display); font-size: 22px; line-height: 1.2;
+      color: var(--sky-deep); font-weight: 700;
+    }
+
+    /* ---------- picks ---------- */
+    .pick-title {
+      font-family: var(--label); font-size: 15px; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2);
+      margin: 0 0 10px; display: flex; align-items: center; gap: 8px;
+    }
+    .pick-title span.line { flex: 1; height: 2px; background: linear-gradient(90deg, var(--sun), rgba(255, 201, 77, 0)); border-radius: 2px; }
+    .pick-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 24px; }
+    @media (min-width: 700px) { .pick-grid { grid-template-columns: 1fr 1fr; } }
+    .pick {
+      display: flex; gap: 12px; align-items: flex-start; text-align: left;
+      background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--coral);
+      border-radius: 16px; padding: 14px 15px; font-family: inherit; color: var(--ink);
+      box-shadow: var(--shadow-soft); cursor: pointer;
+    }
+    .pick.blue { border-left-color: var(--sky); }
+    .pick .p-emoji { font-size: 24px; line-height: 1.2; }
+    .pick .p-body { display: block; }
+    .pick .p-kicker {
+      display: block; font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase; color: var(--coral-deep); margin-bottom: 2px;
+    }
+    .pick.blue .p-kicker { color: var(--sky-deep); }
+    .pick .p-strong { display: block; font-size: 16.5px; font-weight: 800; line-height: 1.45; }
+
+    /* ---------- section ---------- */
+    .section { display: none; animation: fadein 0.22s ease; }
+    .section.active { display: block; }
+    @keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    .sec-head { margin: 6px 0 16px; }
+    .sec-head h2 {
+      font-family: var(--display); font-size: 28px; font-weight: 700; line-height: 1.25;
+      margin: 0 0 4px; display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
+    }
+    .sec-head h2 .ico { font-family: "Pretendard", sans-serif; font-size: 23px; }
+    .sec-head p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+    .sec-head .swash { width: 62px; height: 5px; border-radius: 4px; background: var(--sun); margin-top: 9px; }
+
+    .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } }
+
+    .card {
+      display: flex; gap: 13px; align-items: flex-start; text-align: left; width: 100%;
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 16px; font-family: inherit; font-size: inherit; color: var(--ink);
+      box-shadow: var(--shadow-soft); cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .card:active { transform: scale(0.99); }
+    @media (hover: hover) { .card:hover { box-shadow: var(--shadow); } }
+    .thumb {
+      flex: 0 0 54px; width: 54px; height: 54px; border-radius: 15px;
+      background: var(--sky-tint); display: grid; place-items: center;
+    }
+    .thumb.warm { background: var(--coral-tint); }
+    .thumb.mint { background: var(--mint); }
+    .thumb svg { width: 34px; height: 34px; }
+    .card-main { min-width: 0; flex: 1; }
+    .chip {
+      display: inline-block; background: var(--sky-tint); color: var(--sky-deep);
+      font-family: var(--label); font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; padding: 2px 9px; border-radius: 999px; margin-bottom: 6px;
+      line-height: 1.55;
+    }
+    .chip.warm { background: var(--coral-tint); color: var(--coral-deep); }
+    .chip.sun { background: var(--sand); color: #8a5a10; }
+    @media (prefers-color-scheme: dark) { .chip.sun { color: #ffd98a; } }
+    .card-title {
+      display: block; margin: 0 0 5px; font-family: var(--display);
+      font-size: calc(var(--fs) * 1.1); line-height: 1.3; font-weight: 700; color: var(--ink);
+    }
+    .card-sub { display: block; margin: 0 0 8px; font-size: calc(var(--fs) * 0.95); color: var(--ink-2); line-height: 1.6; }
+    .card:focus-visible, .pick:focus-visible, .tab:focus-visible, .more-btn:focus-visible,
+    .back-btn:focus-visible, .font-btn:focus-visible, .to-top:focus-visible {
+      outline: 3px solid var(--sky); outline-offset: 2px;
+    }
+    .card .read {
+      font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--sky-deep);
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .card .read em { font-style: normal; }
+
+    /* ---------- calendar ---------- */
+    .cal-box {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 16px; margin-bottom: 16px; box-shadow: var(--shadow-soft);
+    }
+    .cal-box h3 { margin: 0 0 10px; font-family: var(--display); font-weight: 700; font-size: 22px; }
+    .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+    .cal .dow { font-family: var(--label); font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em; color: var(--ink-2); padding-bottom: 3px; }
+    .cal .dow.sun { color: var(--coral-deep); }
+    .cal .day {
+      font-size: 14.5px; font-weight: 700; padding: 7px 0; border-radius: 10px;
+      color: var(--ink); background: transparent;
+    }
+    .cal .day.empty { color: transparent; }
+    .cal .day.mark { background: var(--sun); color: #5c3b04; }
+    .cal .day.mark-soft { background: var(--sky-tint); color: var(--sky-deep); }
+    .cal .day.today { outline: 2px solid var(--coral); outline-offset: -2px; }
+    .cal-guide { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; font-size: 13.5px; color: var(--ink-2); }
+    .cal-guide span { display: inline-flex; align-items: flex-start; gap: 6px; }
+    .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; flex: 0 0 11px; margin-top: 5px; }
+    .dot.sun { background: var(--sun); }
+    .dot.sky { background: var(--sky); }
+
+    /* ---------- audio room ---------- */
+    .audio-card {
+      position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #6d7fc6 0%, #4a5a97 46%, #2f3a63 100%);
+      color: #f7fbff; border-radius: 24px; padding: 22px 18px 20px;
+      box-shadow: 0 10px 26px rgba(38, 50, 92, 0.22);
+    }
+    .audio-card::before {
+      content: ""; position: absolute; right: -30px; top: -40px; width: 150px; height: 150px;
+      border-radius: 50%; background: radial-gradient(circle, rgba(255, 231, 168, 0.6), rgba(255, 231, 168, 0) 68%);
+      pointer-events: none;
+    }
+    .audio-card h2 {
+      font-family: var(--display); font-weight: 700; font-size: 25px; line-height: 1.3;
+      margin: 0 0 9px; color: #ffe6a8; position: relative;
+    }
+    .audio-card h2 .ko { font-family: "Pretendard", sans-serif; font-size: 15px; font-weight: 700; display: block; color: #e2ebff; margin-top: 2px; }
+    .audio-theme {
+      display: inline-block; margin: 0 0 11px; position: relative;
+      background: rgba(255, 231, 168, 0.16); border: 1px solid rgba(255, 231, 168, 0.5);
+      color: #ffe6a8; font-size: calc(var(--fs) * 0.85); font-weight: 800;
+      padding: 5px 12px; border-radius: 999px; line-height: 1.45;
+    }
+    .audio-card > p.audio-lead { font-size: calc(var(--fs) * 0.97); line-height: 1.7; color: #e2ebff; margin: 0 0 14px; position: relative; }
+    .reset-guide {
+      position: relative; background: #fff8e3; color: #2c3157;
+      border: 2px solid #ffe6a8; border-radius: 18px;
+      padding: 14px 15px 13px; margin: 0 0 14px;
+      box-shadow: 0 5px 14px rgba(20, 28, 64, 0.22);
+      font-size: calc(var(--fs) * 0.94); line-height: 1.65;
+    }
+    .reset-guide-title {
+      display: inline-block; margin: 0 0 9px; padding: 5px 12px;
+      background: #ffe6a8; color: #2c3157; border-radius: 999px;
+      font-family: var(--display); font-weight: 700; font-size: calc(var(--fs) * 1.02); line-height: 1.45;
+    }
+    .reset-guide p { margin: 0 0 5px; }
+    .reset-guide p.reset-key { color: #a33a1c; font-weight: 800; }
+    .reset-guide p.reset-tip {
+      margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed #e3c98b;
+      color: #7a4a00; font-weight: 800;
+    }
+    .bundle-label {
+      display: block; margin: 4px 0 6px; font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase; color: #cfdcf5; position: relative;
+    }
+    .story-list { display: grid; gap: 8px; margin-bottom: 14px; position: relative; }
+    .story-slot {
+      display: flex; align-items: center; gap: 11px; width: 100%; text-align: left;
+      border: 1px solid rgba(255, 255, 255, 0.26); background: rgba(255, 255, 255, 0.1);
+      color: #f4f8ff; padding: 11px 12px; border-radius: 15px; min-width: 0;
+    }
+    .story-slot .slot-no {
+      flex: 0 0 31px; width: 31px; height: 31px; border-radius: 50%;
+      display: grid; place-items: center; background: rgba(255, 231, 168, 0.92);
+      color: #2c3157; font-weight: 800; font-size: calc(var(--fs) * 0.85);
+    }
+    .story-slot .slot-main { flex: 1; min-width: 0; }
+    .story-slot .slot-title { display: block; font-size: calc(var(--fs) * 1.0); font-weight: 800; line-height: 1.4; }
+    .story-slot .slot-meta { display: block; font-size: calc(var(--fs) * 0.8); color: #cfdcf5; line-height: 1.5; margin-top: 2px; }
+    .story-slot .slot-state { flex: 0 0 auto; font-size: calc(var(--fs) * 0.78); font-weight: 800; color: #ffe6a8; white-space: nowrap; }
+    .story-slot.is-current { background: rgba(255, 231, 168, 0.2); border-color: #ffe6a8; }
+    .story-slot.is-locked { opacity: 0.62; }
+    .story-slot.is-locked .slot-no { background: rgba(255, 255, 255, 0.22); color: #f4f8ff; }
+    .story-slot.is-locked .slot-state { color: #cfdcf5; }
+    .player-box {
+      position: relative; background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 231, 168, 0.5); border-radius: 17px;
+      padding: 13px 14px 14px; margin: 0 0 14px;
+    }
+    .player-label {
+      display: block; margin: 0 0 8px; font-size: calc(var(--fs) * 0.92);
+      font-weight: 800; color: #ffe6a8; line-height: 1.45;
+    }
+    .player-box audio { display: block; width: 100%; max-width: 100%; height: 48px; border-radius: 12px; accent-color: #ffe6a8; }
+    .player-box audio:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .ai-note {
+      position: relative; margin: 0 0 14px; padding: 11px 13px; border-radius: 14px;
+      background: rgba(255, 255, 255, 0.1); border: 1px dashed rgba(255, 231, 168, 0.6);
+      font-size: calc(var(--fs) * 0.9); line-height: 1.6; color: #f6f1de;
+    }
+    .audio-card > p.audio-note { font-size: calc(var(--fs) * 0.82); color: #d8e2f7; margin: 12px 0 0; position: relative; line-height: 1.65; }
+
+    /* ---------- footer ---------- */
+    footer {
+      margin-top: 26px; padding: 18px 4px 10px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--ink-2); text-align: center; line-height: 1.8;
+    }
+    footer .foot-copy { font-weight: 700; color: var(--ink); }
+    footer .foot-note { margin-top: 4px; }
+    .to-top {
+      display: inline-block; margin: 14px auto 0; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink-2); font-family: inherit; font-size: 13.5px;
+      font-weight: 800; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+    }
+
+    /* ---------- bottom tabs ---------- */
+    .tabbar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+      background: rgba(255, 253, 246, 0.96);
+      border-top: 1px solid var(--line);
+      padding: 7px 8px calc(7px + env(safe-area-inset-bottom));
+      backdrop-filter: blur(10px);
+    }
+    @media (prefers-color-scheme: dark) {
+      .tabbar { background: rgba(15, 27, 34, 0.96); }
+    }
+    .tabbar-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+    .tab {
+      border: none; background: transparent; font-family: inherit; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      padding: 7px 2px 6px; border-radius: 14px; color: var(--ink-2); min-width: 0;
+    }
+    .tab .t-icon { font-size: 20px; line-height: 1; }
+    .tab .t-label { font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: 0.03em; line-height: 1.2; text-align: center; }
+    .tab.active { background: var(--sky-tint); color: var(--sky-deep); }
+
+    /* ---------- reader ---------- */
+    .reader {
+      position: fixed; inset: 0; z-index: 40; background: var(--paper);
+      overflow-y: auto; -webkit-overflow-scrolling: touch;
+      padding-bottom: calc(34px + env(safe-area-inset-bottom));
+      display: none;
+    }
+    .reader.open { display: block; }
+    body.locked { overflow: hidden; }
+    .reader-bar {
+      position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px;
+      padding: 10px 12px; background: rgba(255, 253, 246, 0.97);
+      border-bottom: 1px solid var(--line); backdrop-filter: blur(8px);
+    }
+    @media (prefers-color-scheme: dark) { .reader-bar { background: rgba(15, 27, 34, 0.97); } }
+    .back-btn {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink);
+      font-family: inherit; font-size: 14.5px; font-weight: 800; padding: 9px 14px;
+      border-radius: 12px; cursor: pointer; white-space: nowrap;
+    }
+    .font-btns { margin-left: auto; display: flex; align-items: center; gap: 5px; }
+    .font-btns span { font-family: var(--label); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); font-weight: 700; }
+    .font-btn {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink-2);
+      font-family: var(--display); font-size: 14px; font-weight: 700; min-width: 34px;
+      padding: 7px 8px; border-radius: 10px; cursor: pointer; line-height: 1.2;
+    }
+    .font-btn[data-font="b"] { font-size: 17px; }
+    .font-btn[data-font="xl"] { font-size: 20px; }
+    .font-btn.on { background: var(--sky); border-color: var(--sky); color: #fff; }
+    .reader-inner { max-width: 720px; margin: 0 auto; padding: 18px 18px 0; }
+    .reader-art {
+      border-radius: 20px; height: 120px; margin-bottom: 16px; position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #e3f6ff, #fff5e0);
+    }
+    .reader-art.warm { background: linear-gradient(160deg, #ffe9e0, #fff6e2); }
+    .reader-art.mint { background: linear-gradient(160deg, #e4f6ef, #f2fbfc); }
+    .reader-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .reader-kicker {
+      font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: 0.07em;
+      text-transform: uppercase; color: var(--coral-deep); margin: 0 0 6px;
+    }
+    .reader h1 {
+      font-family: var(--display); font-weight: 700;
+      font-size: 30px; line-height: 1.22; margin: 0 0 10px; letter-spacing: -0.01em;
+    }
+    .reader-meta {
+      display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 13px; color: var(--ink-2);
+      font-weight: 700; padding-bottom: 14px; border-bottom: 1px dashed var(--line); margin-bottom: 16px;
+    }
+    .reader .body p { font-size: var(--fs); line-height: 1.8; margin: 0 0 1.05em; color: var(--ink); }
+    .reader .body p.lead-p { font-weight: 700; color: var(--ink); background: var(--paper-2); border-radius: 14px; padding: 14px 15px; }
+    .info-box { background: var(--sky-tint); border-radius: 16px; padding: 15px 16px; margin: 18px 0; }
+    .info-box h3 {
+      font-family: var(--display); font-weight: 700; font-size: 20px;
+      margin: 0 0 8px; color: var(--sky-deep);
+    }
+    .info-box dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 15px; }
+    .info-box dt { font-weight: 800; color: var(--ink); }
+    .info-box dd { margin: 0; color: var(--ink-2); }
+    @media (max-width: 430px) {
+      .info-box dl { grid-template-columns: 1fr; gap: 2px; }
+      .info-box dd { margin-bottom: 8px; }
+    }
+    .tip-box {
+      border-left: 5px solid var(--coral); background: var(--coral-tint);
+      border-radius: 0 14px 14px 0; padding: 13px 15px; margin: 18px 0 10px; font-size: 15.5px; line-height: 1.7;
+    }
+    .tip-box strong { color: var(--coral-deep); }
+    .check-note {
+      display: flex; gap: 9px; align-items: flex-start; background: var(--sand);
+      border-radius: 14px; padding: 12px 14px; margin: 14px 0; font-size: 14.5px; line-height: 1.7; color: var(--ink);
+    }
+    @media (prefers-color-scheme: dark) { .check-note { color: #ffe2b0; } }
+    .check-note b { color: var(--coral-deep); }
+    .photo-gallery { display: grid; gap: 14px; margin: 18px 0 6px; }
+    @media (min-width: 620px) { .photo-gallery { grid-template-columns: 1fr 1fr; } }
+    .photo-gallery figure { margin: 0; }
+    .photo-gallery img {
+      display: block; width: 100%; height: auto; border-radius: 16px;
+      background: var(--paper-2); box-shadow: var(--shadow);
+    }
+    .photo-gallery figcaption { font-size: 13.5px; line-height: 1.6; color: var(--ink-2); margin: 7px 3px 0; }
+    .photo-gallery .wide { grid-column: 1 / -1; }
+    .photo-gallery .wide img { max-height: 520px; object-fit: cover; }
+    .reader-foot { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); text-align: center; line-height: 1.7; }
+    .reader-more { margin-top: 18px; }
+    .reader-more h3 { font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 8px; color: var(--ink-2); }
+    .more-btn {
+      display: block; width: 100%; text-align: left; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink); font-family: inherit; font-size: 15px;
+      font-weight: 700; padding: 12px 14px; border-radius: 13px; margin-bottom: 8px; cursor: pointer;
+    }
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J0VTBJP15F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-J0VTBJP15F');
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">🌊 Blue Wave Korea <small>繁體中文版</small></div>
+    </div>
+
+    <section class="hero">
+      <p class="eyebrow">旅行 · 散步 · 冬季慶典 · 韓國小撇步</p>
+      <h1>沿著釜山的蔚藍海岸，慢慢走一走</h1>
+      <p class="lead">步調輕鬆的海邊散步路線，2026年12月至2027年1月釜山與慶南的活動，還有訪韓旅行的實用建議——用淺顯易懂的中文為您整理。</p>
+      <svg class="hero-art" viewBox="0 0 900 100" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <circle cx="770" cy="30" r="25" fill="#ffcf5c" opacity="0.92" />
+        <circle cx="770" cy="30" r="35" fill="#ffe6a8" opacity="0.5" />
+        <path d="M690 46 q16 -13 32 0 M699 37 q7 -7 14 0" stroke="#8fcbe4" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.9" />
+        <path d="M0 66 q28 -12 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#bfe9fb" />
+        <path d="M0 78 q28 -11 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#8fd6f2" opacity="0.95" />
+        <path d="M0 90 q28 -9 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#5cc0e6" opacity="0.75" />
+        <g opacity="0.95">
+          <path d="M370 60 h34 l-7 9 h-20 z" fill="#ffffff" />
+          <path d="M387 60 v-16 l14 16 z" fill="#ffffff" />
+        </g>
+      </svg>
+    </section>
+
+    <div class="fact-row" aria-label="本期內容">
+      <span><b>5</b>條海邊散步路線</span>
+      <span><b>13</b>場冬季活動</span>
+      <span><b>4</b>條韓國旅遊提示</span>
+      <span><b>6 分鐘</b>睡前童話</span>
+    </div>
+
+    <h2 class="pick-title">本週值得留意 <span class="line"></span></h2>
+    <div class="pick-grid">
+      <button class="pick" type="button" data-open="lucce">
+        <span class="p-emoji" aria-hidden="true">🏮</span>
+        <span class="p-body">
+          <span class="p-kicker">廣安里附近 · 至1月10日</span>
+          <span class="p-strong">民樂水邊公園亮起山茶花燈光雕塑</span>
+        </span>
+      </button>
+      <button class="pick blue" type="button" data-open="drone">
+        <span class="p-emoji" aria-hidden="true">✨</span>
+        <span class="p-body">
+          <span class="p-kicker">12月19日（週六）晚間7點、9點</span>
+          <span class="p-strong">廣安里無人機秀本週六夜空登場</span>
+        </span>
+      </button>
+    </div>
+
+    <section id="sec-travel" class="section active" aria-label="旅行與散步">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🌊</span>旅行 · 散步</h2>
+        <p>適合慢慢走的輕鬆海邊路線。每條路線都寫明交通、洗手間和階梯狀況。</p>
+        <div class="swash"></div>
+      </div>
+      <div class="grid" id="list-travel"></div>
+    </section>
+
+    <section id="sec-festival" class="section" aria-label="慶典與活動">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🎉</span>慶典 · 活動</h2>
+        <p>2026年12月至2027年1月釜山與慶南的燈節和冬季活動。出發前請再確認一次日期。</p>
+        <div class="swash"></div>
+      </div>
+
+      <div class="cal-box">
+        <h3>12月一覽</h3>
+        <div class="cal" data-year="2026" data-month="12">
+          <div class="dow sun">日</div>
+          <div class="dow">一</div>
+          <div class="dow">二</div>
+          <div class="dow">三</div>
+          <div class="dow">四</div>
+          <div class="dow">五</div>
+          <div class="dow">六</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day mark-soft">4</div>
+          <div class="day">5</div>
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day mark-soft">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day">15</div>
+          <div class="day">16</div>
+          <div class="day">17</div>
+          <div class="day mark">18</div>
+          <div class="day mark">19</div>
+          <div class="day mark">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day mark">24</div>
+          <div class="day mark">25</div>
+          <div class="day mark">26</div>
+          <div class="day mark">27</div>
+          <div class="day">28</div>
+          <div class="day">29</div>
+          <div class="day">30</div>
+          <div class="day mark">31</div>
+        </div>
+        <div class="cal-guide">
+          <span><i class="dot sun"></i>活動日（12月18、19、20、24、25、26、27、31日）</span>
+          <span><i class="dot sky"></i>新開始（12月4日：燈節；12月10日：Onnuri 特別折扣）</span>
+        </div>
+      </div>
+
+      <div class="cal-box">
+        <h3>1月一覽</h3>
+        <div class="cal" data-year="2027" data-month="1">
+          <div class="dow sun">日</div>
+          <div class="dow">一</div>
+          <div class="dow">二</div>
+          <div class="dow">三</div>
+          <div class="dow">四</div>
+          <div class="dow">五</div>
+          <div class="dow">六</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day mark">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day">4</div>
+          <div class="day">5</div>
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day mark-soft">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day mark">15</div>
+          <div class="day mark">16</div>
+          <div class="day mark">17</div>
+          <div class="day">18</div>
+          <div class="day">19</div>
+          <div class="day">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day">24</div>
+          <div class="day">25</div>
+          <div class="day">26</div>
+          <div class="day">27</div>
+          <div class="day">28</div>
+          <div class="day">29</div>
+          <div class="day">30</div>
+          <div class="day mark-soft">31</div>
+        </div>
+        <div class="cal-guide">
+          <span><i class="dot sun"></i>日出與慶典日（1月1日：新年日出與煙火；1月15–17日：咸安柿餅節與海雲台北極熊節）</span>
+          <span><i class="dot sky"></i>燈節閉幕（1月10日：民樂 Lucce 與海雲台燈節；1月31日：光復路與固城）</span>
+        </div>
+      </div>
+
+      <div class="grid" id="list-festival"></div>
+    </section>
+
+    <section id="sec-tips" class="section" aria-label="韓國旅遊提示">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🧭</span>韓國旅遊提示</h2>
+        <p>給訪韓旅客的實用經驗：如何移動、在市場購物、冬季天氣，以及需要協助時該打哪支電話。</p>
+        <div class="swash"></div>
+      </div>
+      <div class="grid" id="list-tips"></div>
+    </section>
+
+    <section id="sec-audio" class="section" aria-label="睡前韓國童話">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🛏️</span>睡前韓國童話</h2>
+        <p>一天結束時安靜的小角落——透過一扇小窗，看看韓國說故事的傳統。</p>
+        <div class="swash"></div>
+      </div>
+
+      <div class="audio-card">
+        <h2>🛏️ 睡前韓國童話 <span class="ko">(이불속동화이야기)</span></h2>
+        <span class="audio-theme">本組故事 · 關於善良與感恩的溫暖童話 · 第3夜：第1–3篇已開放</span>
+        <p class="audio-lead">這是一間安靜的語音小屋，收錄以英文輕柔講述的韓國傳統民間故事，適合孩子和夜裡想安靜下來的人。每篇故事約6分鐘，本組三篇都可以在下方播放。</p>
+
+        <div class="reset-guide" role="note" aria-label="三夜語音小屋的收聽規則">
+          <div class="reset-guide-title">🛏️ 語音小屋怎麼用</div>
+          <p>第1夜：第1篇開放。第2夜：第2篇加入。第3夜：三篇全部開放收聽。</p>
+          <p class="reset-key">到了第4夜午夜，這三篇會一起下架，換上全新的一組三篇。</p>
+          <p class="reset-tip">💛 如果有一篇故事合您心意，請在三個夜晚之內聽完。</p>
+        </div>
+
+        <span class="bundle-label">本組故事</span>
+        <div class="story-list">
+          <div class="story-slot is-current" aria-current="true">
+            <span class="slot-no">1</span>
+            <span class="slot-main"><span class="slot-title">分享的兄弟（The Brothers Who Shared）</span><span class="slot-meta">英文音訊 · 約6分鐘</span></span>
+            <span class="slot-state">現已開放</span>
+          </div>
+          <div class="story-slot">
+            <span class="slot-no">2</span>
+            <span class="slot-main"><span class="slot-title">報恩的喜鵲（The Magpie Who Repaid Kindness）</span><span class="slot-meta">英文音訊 · 約6分鐘</span></span>
+            <span class="slot-state">現已開放</span>
+          </div>
+          <div class="story-slot">
+            <span class="slot-no">3</span>
+            <span class="slot-main"><span class="slot-title">田螺姑娘（The Snail Bride）</span><span class="slot-meta">英文音訊 · 約6分鐘</span></span>
+            <span class="slot-state">現已開放</span>
+          </div>
+        </div>
+
+        <div class="player-box" aria-label="第1篇音訊播放器">
+          <span class="player-label">▶ 第1篇 · 分享的兄弟（The Brothers Who Shared）</span>
+          <audio controls preload="metadata" src="../audio/en/story_01.mp3">
+            您的瀏覽器不支援音訊播放器。 <a href="../audio/en/story_01.mp3">下載故事（MP3）</a>。
+          </audio>
+        </div>
+
+        <div class="player-box" aria-label="第2篇音訊播放器">
+          <span class="player-label">▶ 第2篇 · 報恩的喜鵲（The Magpie Who Repaid Kindness）</span>
+          <audio controls preload="metadata" src="../audio/en/story_02.mp3">
+            您的瀏覽器不支援音訊播放器。 <a href="../audio/en/story_02.mp3">下載故事（MP3）</a>。
+          </audio>
+        </div>
+
+        <div class="player-box" aria-label="第3篇音訊播放器">
+          <span class="player-label">▶ 第3篇 · 田螺姑娘（The Snail Bride）</span>
+          <audio controls preload="metadata" src="../audio/en/story_03.mp3">
+            您的瀏覽器不支援音訊播放器。 <a href="../audio/en/story_03.mp3">下載故事（MP3）</a>。
+          </audio>
+        </div>
+
+        <p class="ai-note">🤖 AI 語音說明：故事旁白由 AI 生成的英文語音錄製。</p>
+
+        <p class="audio-note">每隔三夜會換上一組新的三篇故事，每篇約6分鐘。新故事做好後會陸續加入。</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-copy">© 2026 Blue Wave Korea · 保留所有權利。禁止未經授權的轉載或用於 AI 訓練。</div>
+      <div class="foot-note">Blue Wave Korea</div>
+      <div class="foot-note">故事配音與插畫由 AI 製作。</div>
+      <button class="to-top" type="button" id="btnTop">↑ 回到頂部</button>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="選擇欄目">
+    <div class="tabbar-inner">
+      <button class="tab active" type="button" data-sec="travel" aria-current="page">
+        <span class="t-icon" aria-hidden="true">🌊</span><span class="t-label">旅行</span>
+      </button>
+      <button class="tab" type="button" data-sec="festival">
+        <span class="t-icon" aria-hidden="true">🎉</span><span class="t-label">慶典</span>
+      </button>
+      <button class="tab" type="button" data-sec="tips">
+        <span class="t-icon" aria-hidden="true">🧭</span><span class="t-label">韓國提示</span>
+      </button>
+      <button class="tab" type="button" data-sec="audio">
+        <span class="t-icon" aria-hidden="true">🛏️</span><span class="t-label">童話</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-bar">
+      <button class="back-btn" type="button" id="btnBack">← 返回</button>
+      <div class="font-btns" role="group" aria-label="文字大小">
+        <span>文字</span>
+        <button class="font-btn" type="button" data-font="m" aria-label="標準字號">A</button>
+        <button class="font-btn" type="button" data-font="b" aria-label="較大字號">A</button>
+        <button class="font-btn" type="button" data-font="xl" aria-label="最大字號">A</button>
+      </div>
+    </div>
+    <div class="reader-inner" id="readerInner"></div>
+  </div>
+
+  <script>
+    /* ==========================================================
+       Block dragging, copying and right-clicking on the article text.
+       Display behaviour only: the HTML text stays intact for search and AI,
+       and input/textarea, links, buttons and audio controls work as before.
+       ========================================================== */
+    (function () {
+      var okSel = 'input, textarea, select, option, a, button, audio, video, [contenteditable="true"]';
+      function allowed(el) {
+        return !!(el && el.closest && el.closest(okSel));
+      }
+      document.addEventListener("contextmenu", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("selectstart", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("copy", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+    })();
+
+    /* ==========================================================
+       Articles (ARTICLES)
+       ========================================================== */
+    const ARTICLES = [{"id": "millak", "cat": "travel", "chip": "社區散步", "title": "民樂水邊公園：面對廣安大橋的平坦海濱步道", "sub": "幾乎沒有階梯、長椅很多的海濱公園——現在亮起了山茶花燈光雕塑。", "date": "2026年12月17日", "minutes": 3, "body": ["民樂水邊公園位於水營區民樂洞的海邊，與廣安里海灘東端相連。這裡有寬闊的草坪和整修良好的步道，很適合早晚來散步。", "步道幾乎完全是平的。木棧道與鋪裝小路相接，入口處設有坡道，推嬰兒車或坐輪椅都能通行。韓國觀光公社的無障礙旅行指南也提到這裡有坡道和無障礙洗手間。", "園內到處都有長椅和帶遮棚的休息亭，想坐多久就坐多久。繞公園一圈大約需要20–30分鐘；沿著沙灘繼續走到廣安里海灘，再加約10分鐘。", "現在正在舉辦第3屆民樂 Lucce 燈節，以山茶花為主題的燈光雕塑點亮整座公園，一直到2027年1月10日。天黑以後，燈光與廣安大橋的夜景相互輝映，十分好看。", "海風較涼，請帶上圍巾和手套，穿防滑的鞋子。公園自2023年7月起全面禁酒，不能把酒水帶進園內。"], "info": [{"k": "交通", "v": "從地鐵2號線廣安站3號出口步行20分鐘 / 搭41、83-1、210路公車到民樂水邊公園站"}, {"k": "洗手間", "v": "公園內有無障礙洗手間"}, {"k": "遮陽與休息", "v": "多處設有長椅和帶遮棚的休息亭"}, {"k": "門票", "v": "不收費 · 24小時開放"}], "tip": "下午4點到5點之間到達，可以先趁著天亮散步，再等燈光亮起。", "check": "如果覺得從廣安站走20分鐘有點遠，搭公車更輕鬆。路線和末班車時間可能會有變動，上車前請看站牌確認。"}, {"id": "dongbaek", "cat": "travel", "chip": "短途出遊", "title": "海雲台冬柏島：與大海並肩的30分鐘環線", "sub": "綠蔭步道通往 Nurimaru 觀景台，全程不收門票。途中有幾處階梯，請穿舒適的鞋子。", "date": "2026年12月17日", "minutes": 3, "body": ["冬柏島從海雲台海灘西端開始，就在威斯汀朝鮮飯店旁邊。環島海濱步道約950公尺，加上林間步道，繞一圈約需30–40分鐘。", "步道大部分平坦，有一小段岩石路和幾級階梯，扶著欄杆慢慢走即可。這裡禁止騎自行車和電動滑板車，散步時很安靜。", "走到一半是 Nurimaru APEC House（2005年APEC峰會的舉辦地）。開放時間為上午9點至下午6點，不收費；門前的露台可以眺望廣安大橋和 Marine City 的全景。", "途中還會經過一座小吊橋和一座白色燈塔。吊橋不長也不高，即使有點怕高也能輕鬆通過。", "如果想多走一會兒，可以沿著海灘步道繼續往尾浦方向走。"], "info": [{"k": "交通", "v": "從地鐵2號線冬柏站1號出口步行20分鐘 / 搭139、307、1003路公車到冬柏島入口站"}, {"k": "門票", "v": "冬柏島和 Nurimaru 都不收費"}, {"k": "Nurimaru APEC House", "v": "09:00–18:00"}, {"k": "步行距離", "v": "海濱步道950公尺 · 繞一圈30–40分鐘"}], "tip": "如果擔心階梯，從威斯汀朝鮮飯店入口到 Nurimaru 的林間步道是最平緩的。", "check": "冬季日落較早，下午4點以後步道就暗下來了。建議上午或午後早些時候前往。"}, {"id": "beachtrain", "cat": "travel", "chip": "觀景列車", "title": "海雲台海邊列車：從尾浦沿著大海開往松亭", "sub": "冬季運行時間為上午9點至晚上7點，單程約25分鐘。65歲以上乘客可享8折優惠。", "date": "2026年12月17日", "minutes": 3, "body": ["海邊列車行駛在舊鐵路上，從尾浦經青沙浦到松亭，全程4.8公里，慢慢悠悠。單程約25分鐘，每小時約發車3班。", "冬季（11月至2月）的運行時間是上午9點至晚上7點。如果想在日落前搭乘，請在下午5點前上車。", "單程票從尾浦或松亭出發為10,000韓元，從青沙浦出發為8,000韓元。兩次乘車票為14,000韓元，每站可上下一次的票為16,000韓元。", "65歲以上憑身分證件可享8折優惠，單程票只要8,000韓元。優惠票只能在現場售票處購買，且當天有剩餘座位時才賣。", "靠海一側的座位視野開闊。尾浦站從地鐵中洞站7號出口步行15分鐘；松亭站從東海線松亭站2號出口步行12分鐘。"], "info": [{"k": "運行時間", "v": "09:00–19:00（11月–2月）"}, {"k": "票價", "v": "單程10,000韓元（青沙浦8,000韓元）· 兩次乘車14,000韓元 · 各站皆可上下16,000韓元"}, {"k": "長者優惠", "v": "65歲以上8折（請在現場售票處出示身分證件）"}, {"k": "乘車時間", "v": "單程約25分鐘"}], "tip": "預售票最多可提前四週購買；當天只賣剩餘座位。週末建議提前訂票，比較穩妥。", "check": "票價和運行時間來自2026年11月的資料，可能會有變動。乘車前請查看海雲台 Blueline Park 的公告。"}, {"id": "taejongdae", "cat": "travel", "chip": "搭公車前往", "title": "太宗台與五六島：不開車也能看海邊懸崖", "sub": "太宗台入場和接駁巴士都不收費。不過，Danubi 觀光列車目前正在安全檢修，暫停運行。", "date": "2026年12月17日", "minutes": 4, "body": ["太宗台位於影島最南端，不收門票。冬季開放時間為清晨5點至午夜12點。", "沿濱海公路環行的 Danubi 列車自2026年7月起暫停運行進行安全檢修，目前還沒有確定恢復日期。作為替代，不收費的接駁巴士在週三至週日運行，時間為上午9點30分至下午5點30分。", "接駁巴士從 Danubi 廣場出發，依次經過觀景台、影島燈塔和太宗寺後返回。請先在售票處領取分時段的乘車券（上午9點10分起發放），在任意站點下車後，再搭下一班車。每班車滿員即停止上客。", "週一和週二巴士停駛，只能步行環線：鋪裝路面3.8公里，有一些上下坡，大約需要1小時30分鐘。", "可以順道去五六島天空步道，那是架在懸崖上方35公尺高的玻璃步道。開放時間為上午9點至下午6點（最後入場下午5點50分），不收門票，入場需套上鞋套。步道內不允許攜帶登山杖、雨傘、遮陽傘和自拍棒。"], "info": [{"k": "太宗台門票", "v": "不收費（冬季05:00–24:00）"}, {"k": "接駁巴士", "v": "週三至週日09:30–17:30 · 週一、週二停駛 · 不收費"}, {"k": "五六島天空步道", "v": "09:00–18:00 · 不收門票 · 需穿鞋套"}, {"k": "洽詢", "v": "太宗台 051-405-8745"}], "tip": "下雨或風很大的日子，接駁巴士和天空步道都會關閉。請挑晴天去。", "check": "列車恢復日期和接駁巴士時間來自2026年12月的資料。出發前請撥打051-405-8745確認。"}, {"id": "maritime", "cat": "travel", "chip": "雨天好去處", "title": "雨天就去國立海洋博物館，常設展覽不收費", "sub": "船舶、海洋故事和三樓的水族館都在同一座建築裡。只有週一休館。", "date": "2026年12月17日", "minutes": 3, "body": ["影島的國立海洋博物館把船舶、航海、海洋生物和極地探險匯集在一座建築裡。常設展覽和三樓的水族館都不收費。", "週二至週五開放時間為上午9點至下午6點；週六、週日和國定假日延長至晚上7點。休館前30分鐘停止入場。", "每週一休館——如果週一是國定假日，則改為下一個工作日休館。", "特別展《藍色心靈，紅樹林》（Blue Heart, Mangrove）正在舉辦，不收費，展期至2027年6月27日。", "4D 影院另行收費，只限當天現場購票。身高不足100公分的兒童不能入場。"], "info": [{"k": "交通", "v": "從地鐵1號線南浦站轉搭186路或66路公車到國立海洋博物館站"}, {"k": "開放時間", "v": "週二至週五09:00–18:00 / 週六、週日及假日09:00–19:00"}, {"k": "休館日", "v": "週一（若週一為假日，則順延至下一個工作日）"}, {"k": "門票", "v": "常設展覽和水族館不收費"}, {"k": "洽詢", "v": "051-309-1900"}], "tip": "博物館網站在12月28日之前暫停使用。如需預約體驗活動，打電話會更快。", "check": "有資料把4D影院標為4,000韓元。購票前請在櫃檯確認。"}, {"id": "lucce", "cat": "festival", "chip": "社區活動", "title": "第3屆民樂 Lucce 燈節：山茶花燈光一直亮到1月10日", "sub": "民樂水邊公園布滿山茶花形狀的燈光雕塑。不收門票，廣安大橋就在旁邊。", "date": "2026年12月17日", "minutes": 2, "body": ["第3屆民樂 Lucce 燈節於2026年11月14日至2027年1月10日在水營區民樂水邊公園舉辦。", "今年的主題是「山茶花開」。山茶花形狀的燈光雕塑布滿公園，身後就是高聳的廣安大橋。", "不收門票。公園24小時開放，隨時都能進去走一走，不過燈光要在天黑後才好看。每天晚上6點亮燈，夜裡11點30分熄燈。", "現場導覽牌把燈光分為八個區域：燈塔島入口、入口處的山茶花隧道、山茶花蔭步道、山茶花田、兩座節慶門、山茶花燈塔和山茶花村。", "進門後，一條山茶花造型的燈光隧道從入口拱門延伸開來，沿途還布置了聖誕樹屋和山茶花吉祥物。面向廣安大橋的步道旁，「民樂冬季市集」排開了一間間攤位。", "攤位下午5點開張，夜裡11點30分收攤。週一至週四是向所有遊客開放的暖棚休息區；週五至週日則是攤主營業的市集。", "沿著海岸繼續走約10分鐘就是廣安里海灘，可以一次逛完兩處。"], "photos": [{"src": "../assets/images/millak-2026-12/feel-the-light-gwangandaegyo.jpg", "alt": "寫有「2026冬季之年」的燈光裝置，背後是亮燈的廣安大橋", "cap": "「2026冬季之年」。廣安大橋就在裝置後方亮起——很受歡迎的拍照點。"}, {"src": "../assets/images/millak-2026-12/camellia-tunnel.jpg", "alt": "紅綠兩色山茶花造型燈光雕塑搭成的步道頂棚", "cap": "山茶花與葉片搭成的步道頂棚。邊走邊抬頭看——整片天花板都在盛開。"}, {"src": "../assets/images/millak-2026-12/blossom-swing-photo-zone.jpg", "alt": "草坪上亮燈的山茶樹、花朵鞦韆和粉色頂棚", "cap": "草坪上亮著燈的山茶樹和花朵鞦韆。後面的粉色頂棚也是停下來拍照的好地方。"}, {"src": "../assets/images/millak-2026-12/gwangandaegyo-santa-night.jpg", "alt": "聖誕燈光中的廣安大橋、投影在碼頭上的聖誕老人雪橇和 MILLAK 標誌", "cap": "換上聖誕燈飾的廣安大橋，碼頭上還有聖誕老人雪橇的投影，水邊立著 MILLAK 標誌。"}], "info": [{"k": "日期", "v": "2026年11月14日–2027年1月10日"}, {"k": "地點", "v": "水營區民樂水邊公園"}, {"k": "亮燈時間", "v": "每天18:00–23:30"}, {"k": "門票", "v": "不收門票"}, {"k": "攤位時間", "v": "每天17:00–23:30（週一至週四暖棚休息區 / 週五至週日攤主市集）"}, {"k": "交通", "v": "從地鐵2號線廣安站3號出口步行20分鐘 / 搭41、83-1、210路公車"}], "tip": "下午5點30分左右到，先逛逛攤位，6點整看燈光一起亮起。寒冷的晚上，週一至週四開放的暖棚是取暖的好地方。", "check": "亮燈時間（18:00–23:30）和八個區域來自現場導覽牌。有些晚上可能會提前熄燈，晚去的話請留出餘量。"}, {"id": "haeundae-light", "cat": "festival", "chip": "至1月10日", "title": "第13屆海雲台燈節：海雲台潛入海底", "sub": "海雲台海水浴場和九南路（Gunam-ro）以「Deep Dive Haeundae（潛入海雲台）」為主題亮起燈光。不收門票。", "date": "2026年12月17日", "minutes": 3, "body": ["第13屆海雲台燈節於2026年11月28日至2027年1月10日在海雲台廣場（九南路）和海雲台海水浴場一帶舉辦。", "今年的主題是「Deep Dive Haeundae——海底的另一個世界」。描繪海洋、航行與深海的燈光雕塑和影像作品沿著沙灘和街道鋪開。", "每天下午6點至夜裡11點亮燈，不收門票。", "燈光一直延伸到海雲台市場和溫泉路（Oncheon-gil）一帶。沿著九南路慢慢散步就好。", "搭地鐵2號線到海雲台站，往九南路方向走，燈光就從那裡開始。"], "info": [{"k": "日期", "v": "2026年11月28日–2027年1月10日"}, {"k": "地點", "v": "海雲台廣場（九南路）及海雲台海水浴場一帶"}, {"k": "亮燈時間", "v": "18:00–23:00"}, {"k": "門票", "v": "不收門票"}], "tip": "海風很大，請帶上圍巾和手套，在沙灘上要穿防滑的鞋子。", "check": "有消息提到12月25日有下雪活動。營運細節請查看海雲台區的公告。"}, {"id": "gwangbok", "cat": "festival", "chip": "老城區節慶", "title": "光復路冬之光聖誕樹節：每天傍晚亮燈至1月31日", "sub": "巨大的聖誕樹與街頭燈光每天下午5點30分至晚上10點30分亮起。從南浦站3號出口出站即可。", "date": "2026年12月17日", "minutes": 3, "body": ["2026年光復路冬之光聖誕樹節是釜山老城區的冬季傳統，舉辦時間為2026年12月4日至2027年1月31日。", "活動在中區光復路和光復中央路一帶舉行。巨大的聖誕樹、街頭燈飾和燈光雕塑沿路分成五個主題布置。", "每天下午5點30分至晚上10點30分亮燈。這是沿街步行的節慶，不需要門票。", "12月24日和25日有聖誕老人沿光復路巡遊，12月25日和26日有聖誕樹裝飾製作體驗。體驗活動需要提前報名。", "再往高處走，山腹道路（Sanbokdoro）上的「山腹道路燈光街」另有星空下的散步，和山下市區很不一樣。"], "info": [{"k": "日期", "v": "2026年12月4日–2027年1月31日"}, {"k": "地點", "v": "中區光復路及光復中央路"}, {"k": "亮燈時間", "v": "17:30–22:30"}, {"k": "門票", "v": "不收門票"}, {"k": "交通", "v": "地鐵1號線南浦站3號出口"}], "tip": "光復路中段大部分是平地，只走這一段就能看到所有聖誕樹。", "check": "體驗活動需要提前預約，名額有限。請洽中區廳文化觀光課 051-600-4085。"}, {"id": "drone", "cat": "festival", "chip": "週六晚", "title": "廣安里無人機秀：12月還有三場", "sub": "12月19日和26日晚間7點、9點各一場，12月31日晚間11點50分還有跨年倒數表演。", "date": "2026年12月17日", "minutes": 3, "body": ["廣安里 M 無人機×雷射秀整個冬季每週六晚間7點和9點各演一場，1100架無人機在廣安里的夜空中作畫。", "12月19日的「麵包超人冬季麵包學校 in 廣安里」結合了無人機與雷射。", "12月26日的「聖誕老人與朋友們：任務完成！」只用無人機燈光表演。", "12月31日不一樣。當晚11點50分只演一場，3000架無人機和雷射帶來「2027倒數」表演，迎接新年。晚上7點或9點來是看不到這場演出的。", "觀看不收費。在廣安里海灘或濱海路的任何地方都能看到。"], "info": [{"k": "剩餘日期", "v": "12月19日（週六）、26日（週六）19:00、21:00 / 12月31日（週四）23:50"}, {"k": "地點", "v": "廣安里海灘一帶"}, {"k": "門票", "v": "不收門票"}], "tip": "海灘兩端人最少——但那裡沒有建築物擋風，會更冷。", "check": "遇到下雨、大風或網路問題，演出可能提前一天或當天取消——12月5日的演出就取消了。出發前請查看廣安里 M 無人機燈光秀網站。"}, {"id": "xmas", "cat": "festival", "chip": "需購票 · 請提前預訂", "title": "2026釜山聖誕村：今年是收費活動", "sub": "釜山電影殿堂的戶外廣場變成聖誕老人村，開放至12月25日。門票5,900韓元起。", "date": "2026年12月17日", "minutes": 3, "body": ["2026釜山聖誕村從2026年11月26日至12月25日，在 Centum City 的釜山電影殿堂戶外廣場舉辦。", "現場有巨大的聖誕樹、拍照打卡點、美食、動手體驗和演出。", "今年整個活動都需要購票並提前預訂：工作日至週末白天5,900韓元，週末晚間7,900韓元，12月24日和25日為14,900韓元。", "工作日開放時間為下午4點至晚上10點；週末為上午11點至晚上10點。", "現場購票每張要多付2,000韓元。請透過 Market Changgo 網站或 YES24 Ticket 預訂。"], "info": [{"k": "日期", "v": "2026年11月26日–12月25日"}, {"k": "地點", "v": "釜山電影殿堂戶外廣場（Centum City）"}, {"k": "門票", "v": "5,900–14,900韓元"}, {"k": "開放時間", "v": "工作日16:00–22:00 / 週末11:00–22:00"}], "tip": "12月20日之前只在週四至週日開放；12月21日至25日每天開放。", "check": "價格、時間和每日開放情況可能因購票網站而異。購票前請在預訂頁面確認日期和時間。"}, {"id": "other-lights", "cat": "festival", "chip": "更多社區燈光", "title": "西面和溫泉川也亮起了冬季燈光", "sub": "西面燈節持續到2月14日；溫泉川燈節12月18日開幕，持續到2月10日。", "date": "2026年12月17日", "minutes": 2, "body": ["西面燈節持續到2027年2月14日，在西面一帶散步時就能看到燈飾。", "第4屆溫泉川燈節於2026年12月18日至2027年2月10日舉行，沿著地鐵東萊站4號出口下方的溫泉川展開。", "兩處都是可以邊走邊看的節慶。具體的亮燈時間和節目請查看區廳公告。"], "info": [{"k": "西面燈節", "v": "至2027年2月14日"}, {"k": "溫泉川燈節", "v": "2026年12月18日–2027年2月10日，東萊站4號出口下方"}], "tip": "沿溪步道平坦好走。夜間有些路段較暗，請帶一支小手電筒。", "check": "兩個燈節的亮燈時間和門票在官方公告中沒有確認。出發前請查看釜山市或各區網站。"}, {"id": "changwon-snow", "cat": "festival", "chip": "慶南昌原 · 至12月31日", "title": "昌東雪花節：人造雪一直下到12月31日", "sub": "在馬山昌東十字路口，每到整點就下15分鐘人造雪。不收門票，昌原燈光街則持續到2月28日。", "date": "2026年12月17日", "minutes": 3, "body": ["第7屆昌東雪花節在慶南昌原市馬山合浦區昌東十字路口一帶舉辦，持續到12月31日。每年昌東的街道都會用雪花、冬季燈飾和冬季雕塑裝扮起來。", "活動日的傍晚6點至9點，每到整點會下15分鐘人造雪。聖誕節前夜12月24日（週四）也開放，其餘只在週五、週六、週日下雪。工作日去只能看到燈飾和雕塑。", "截至12月17日，剩餘的下雪日期是12月18、19、20日；24、25、26、27日；以及31日。", "不收門票。昌原燈光街也持續到2027年2月28日，在昌原、馬山、鎮海市區的七處地點布置冬季燈光，包括馬山 Odong-dong 文化廣場、佛鐘街（Buljong Street）和昌東想像街（Changdong Sangsang-gil）。", "昌東是以平路為主的小街巷，走起來很輕鬆。請使用會場附近的公營停車場，具體位置請看現場指示。"], "info": [{"k": "日期", "v": "2026年10月30日–12月31日（下雪：週五、週六、週日及聖誕前夜）"}, {"k": "時間", "v": "18:00–21:00，每整點15分鐘"}, {"k": "地點", "v": "昌原市馬山合浦區昌東十字路口一帶"}, {"k": "門票", "v": "不收費（街頭活動）"}, {"k": "昌原燈光街", "v": "2026年10月30日–2027年2月28日，昌原、馬山、鎮海市區七處"}, {"k": "洽詢", "v": "昌原特例市地域經濟課 055-225-3222"}], "tip": "建議趕晚上7點整——6點天還亮著，雪不太看得清。提前10分鐘佔好位置。", "check": "天氣不好時雪景效果可能會調整。出發前請查看昌原市公告或撥打055-225-3222確認。昌原燈光街的亮燈時間沒有找到官方資料。"}, {"id": "geoje-fireworks", "cat": "festival", "chip": "慶南巨濟 · 僅聖誕節一天", "title": "巨濟長承浦港送年煙火節：今年在聖誕節舉行", "sub": "與 Meredith Victory 號入港紀念活動合併舉辦。晚7點無人機秀，7點20分煙火秀。往年是12月31日，今年是12月25日。", "date": "2026年12月17日", "minutes": 3, "body": ["每年12月31日晚在慶南巨濟長承浦港舉行的送年煙火節，今年改在聖誕節12月25日（週五）舉行。巨濟市藉今年興南撤退紀念公園開園之機，把它和 Meredith Victory 號入港紀念活動「巨濟，聖誕奇蹟」合併，於25日下午2點至晚上8點30分舉辦。", "會場在興南撤退紀念公園和長承浦港水邊公園一帶。白天有難民村和難民市集，還有音樂劇演員 Jeong Yeong-ju 出演的新音樂劇《Miracle Christmas》登台。", "晚7點在紀念公園廣場有1000架無人機的表演；7點20分在長承浦港水邊公園接著舉行與韓華海洋合作的送年煙火秀。", "紀念館一樓舉辦老長承浦的照片展《長承浦，銘記時光》，展至12月31日。", "這裡也紀念1950年聖誕節載著約1.4萬名難民抵達長承浦港的 Meredith Victory 號。市民和遊客都歡迎參加。"], "info": [{"k": "日期與時間", "v": "2026年12月25日（週五）14:00–20:30"}, {"k": "地點", "v": "巨濟興南撤退紀念公園及長承浦港水邊公園"}, {"k": "無人機秀", "v": "19:00，紀念公園廣場（1000架無人機）"}, {"k": "煙火秀", "v": "19:20，長承浦港水邊公園"}, {"k": "照片展", "v": "紀念館一樓，至12月31日"}, {"k": "洽詢", "v": "巨濟市 055-639-3000"}], "tip": "無人機秀和煙火秀之間只有20分鐘，在兩個場地之間趕場很難。想看煙火，就從一開始在長承浦港水邊公園佔好位置。日落後海風很冷，請帶圍巾和手套。", "check": "有些公開資料還寫著12月31日，但巨濟市在12月4日、12日、16日發布的資料都寫的是12月25日。沒有找到門票說明。下雨或強風時表演可能調整或取消。"}, {"id": "goseong-light", "cat": "festival", "chip": "慶南固城 · 至1月31日", "title": "固城東梧廣場聖誕樹：亮燈到1月31日", "sub": "聖誕樹、燈光雕塑和拍照點都設在固城邑的東梧廣場——在邑城中心，不是唐項浦。", "date": "2026年12月17日", "minutes": 2, "body": ["慶南固城郡固城邑東梧廣場（東梧交叉路口）布置了聖誕樹、燈光雕塑和拍照點。固城郡以「與光相遇的文化節」之名把這項展示登在公開資料上，時間為2026年11月25日至2027年1月31日。", "11月25日下午6點30分舉行了聖誕樹點燈儀式，此後就是日落後觀賞聖誕樹和燈飾的戶外展示。這是固城從2017年起延續至今的冬季活動。", "需要注意的是地點：這項燈光展示不在唐項浦，而在固城邑中心地帶的東梧廣場。比較理想的安排是白天先去唐項浦旅遊區看冬季項目（上午9點至下午5點，下午4點停止入場，至12月27日），傍晚再轉到東梧廣場看燈。唐項浦旅遊區每週一休息。"], "info": [{"k": "日期", "v": "2026年11月25日–2027年1月31日"}, {"k": "地點", "v": "固城郡固城邑東梧廣場（東梧交叉路口）一帶"}, {"k": "點燈儀式", "v": "2026年11月25日18:30（已舉行）"}, {"k": "白天行程", "v": "唐項浦旅遊區冬季季 12月5日–27日，09:00–17:00（週一休園）"}, {"k": "洽詢", "v": "唐項浦旅遊區 055-670-7400"}], "tip": "東梧廣場在市中心，附近餐廳和商店很多。官方沒有公布亮燈時間，日落後傍晚6點到8點之間去最合適。", "check": "每天幾點亮燈和門票在官方資料中沒有列出。請再到固城郡廳或固城文化觀光財團網站確認一次。"}, {"id": "newyear-busan", "cat": "festival", "chip": "釜山東區 · 1月1日清晨", "title": "2027年首道曙光，在東區北港親水公園迎接", "sub": "1月1日上午6點30分起，北港親水公園觀景平台舉行迎日出活動——大鼓表演、流行歌劇和日出。", "date": "2026年12月17日", "minutes": 2, "body": ["釜山東區為紀念建區70週年，將於2027年1月1日（週五）上午6點30分起，在北港親水公園觀景平台舉辦「2027東區北港，開啟新年」迎日出活動。", "日出預計在上午7點32分。節目以媒體大鼓表演開場，接著是流行歌劇、新年問候、日出倒數，最後迎來日出。", "現場還有360度拍照亭、生肖運勢體驗、暖茶和餐車。不只東區居民，任何釜山市民都歡迎參加。", "元旦清晨氣溫很低。請帶上帽子、手套和暖暖包——日出前幾乎沒有擋風的地方，帶條毯子也會很有用。"], "info": [{"k": "日期與時間", "v": "2027年1月1日（週五）06:30（日出07:32）"}, {"k": "地點", "v": "釜山東區北港親水公園觀景平台"}, {"k": "參加對象", "v": "釜山市民（包括東區居民）"}, {"k": "節目", "v": "媒體大鼓、流行歌劇、許願、日出倒數、拍照亭、暖茶"}], "tip": "比7點32分的日出提前30分鐘左右到，就能從頭看大鼓表演和流行歌劇。", "check": "時間和節目可能會有變動。出發前請查看東區廳公告。"}, {"id": "newyear-gyeongnam", "cat": "festival", "chip": "慶南統營·南海 · 1月1日", "title": "新年清晨，在統營李舜臣公園和南海尚州海灘", "sub": "統營的迎日出活動1月1日上午6點在李舜臣公園開始；南海12月31日有日落煙火秀，1月1日在尚州海灘迎日出。", "date": "2026年12月17日", "minutes": 3, "body": ["慶南通營將於2027年1月1日（週五）上午6點至8點20分，在貞梁洞（Jeongnyang-dong）李舜臣公園舉行迎日出活動。寫祝福卡、掛LED許願燈、擊鼓迎日、觀賞日出依次進行。", "統營李舜臣公園面朝開闊的大海。一條1100公尺長的無障礙木棧道和17個無障礙停車位，讓坐輪椅或走得慢的人也能舒舒服服地來。", "南海郡於12月31日（週四）至2027年1月1日（週五）在尚州銀沙海灘（Sangju Eunmorae Beach）一帶舉辦第23屆尚州日落日出節（同時舉辦魟魚節）。31日下午4點開始演出，午夜燃放煙火迎接新年，1月1日在尚州海洋休閒站和防波堤一帶接著舉行迎日出活動。", "當天南海尚州的日出預計在上午7點36分左右。節慶期間有攤位販售魟魚湯、魟魚煎餅、魟魚生魚片和南海特產，停車場約可停200輛車。", "統營的統營纜車在12月31日和1月1日加開日落和日出特別班次。1月1日從上午5點30分開始售票，6點起運行。"], "info": [{"k": "統營迎日出", "v": "2027年1月1日06:00–08:20，貞梁洞李舜臣公園"}, {"k": "南海節慶", "v": "2026年12月31日16:00 – 2027年1月1日，尚州海灘一帶"}, {"k": "南海日出", "v": "1月1日預計07:36左右"}, {"k": "統營纜車", "v": "12月31日及1月1日特別班次 / 1月1日05:30售票，06:00運行"}, {"k": "門票", "v": "戶外活動；兩處均未列出需購票"}], "tip": "統營離釜山車程一個多小時。如果起大早太辛苦，可以把12月31日傍晚開始的南海尚州節慶安排成一日遊。", "check": "纜車特別班次受天氣和運行情況影響——出發前請查看統營旅遊開發公社的公告。統營、南海迎日出活動的具體時間請以市、郡公告為準。"}, {"id": "haman-persimmon", "cat": "festival", "chip": "慶南咸安 · 1月15–17日", "title": "第16屆咸安柿餅節：在咸安體育館舉辦三天", "sub": "2027年1月15–17日。柿餅直銷市場每天上午11點至下午5點；柿餅茶品嘗和手工體驗不收費。", "date": "2026年12月17日", "minutes": 3, "body": ["慶南咸安郡於2027年1月15日（週五）至1月17日（週日）在咸安體育館一帶舉辦第16屆咸安柿餅節。由咸安柿餅節委員會主辦，主題是「為柿痴迷，為咸安心動！」（Fall for Persimmons, Fall for Haman!）", "室內會場裡，約30家當地農戶每天上午11點至下午5點直銷柿餅。同時有柿餅茶品嘗、不收費的木材手工和手鍊製作體驗，還有餐車。材料用完時活動會提前結束。", "開幕日15日，先由宣傳大使、歌手 Lee Ju-eun 帶來暖場表演，接著舉行開幕式；16日有柿餅拍賣和柿餅歌唱比賽的預賽。17日有歌唱比賽決賽和歌手 Shin Seung-tae 的慶祝演出。", "咸安體育館在室內，下雪或刮風都不受影響。2027年春節在2月7日——現在就可以提前買些送禮用的柿餅。"], "info": [{"k": "日期", "v": "2027年1月15日（週五）–17日（週日）"}, {"k": "地點", "v": "咸安體育館一帶（慶南咸安郡伽倻邑咸安大路619-4）"}, {"k": "市集時間", "v": "每天11:00–17:00"}, {"k": "體驗", "v": "不收費的木材手工和手鍊製作（材料用完為止）、柿餅茶品嘗"}, {"k": "洽詢", "v": "咸安柿餅節委員會 055-584-2122"}], "tip": "直銷市場下午5點收攤，贈品送完即止。上午去，可以逛得從容一些。", "check": "12月初異常溫暖的天氣讓一些農戶的柿子受了損，委員會決定只賣曬得好的柿餅。購買時請看品質。日程可能會有變動。"}, {"id": "polar-bear", "cat": "festival", "chip": "釜山海雲台 · 1月16–17日", "title": "第40屆海雲台北極熊節：兩天冬泳", "sub": "2027年1月16–17日在海雲台海水浴場舉行。17日上午8點有1公里集體冬泳；報名12月28日截止。", "date": "2026年12月17日", "minutes": 2, "body": ["第40屆海雲台北極熊節於2027年1月16日（週六）和1月17日（週日）在海雲台海水浴場一帶舉行。由釜山日報主辦，釜山廣域市和海雲台區支持。", "16日是節慶前夜活動和市集；17日是重頭戲，上午8點至10點舉行1公里集體冬泳。", "想下冬季海水的人需要提前報名。個人報名截止到12月28日（週一）下午6點，費用30,000韓元。", "海雲台燈節1月10日就結束了，所以到了北極熊節週末，冬季燈飾已經撤下了。"], "info": [{"k": "日期", "v": "2027年1月16日（週六）–17日（週日）"}, {"k": "地點", "v": "海雲台海水浴場一帶"}, {"k": "集體冬泳", "v": "1月17日（週日）08:00–10:00（1公里）"}, {"k": "報名", "v": "每人30,000韓元 · 網路報名至12月28日18:00"}, {"k": "洽詢", "v": "051-914-1325"}], "tip": "海灘沒有停車場。請從地鐵2號線海雲台站步行前往，或搭乘大眾運輸。如果只是觀看，厚外套和暖暖包必不可少。", "check": "時間和是否舉行冬泳取決於天氣。出發前請查看海雲台北極熊節報名頁面或釜山日報公告。"}, {"id": "transit", "cat": "tips", "chip": "交通移動", "title": "釜山地鐵與公車：票價、交通卡和轉乘", "sub": "用交通卡搭1區地鐵1,600韓元，公車也能用。30分鐘內刷卡轉乘，大約只需付一趟車的錢。", "date": "2026年12月17日", "minutes": 4, "body": ["釜山地鐵1–4號線連接主要景點：1號線到南浦和札嘎其，2號線到廣安、海雲台和冬柏，3、4號線通往北部各區。車站有英文標示和廣播。", "地鐵成人票價：用交通卡或手機票，1區（10公里以內）1,600韓元，2區（超過10公里）1,800韓元。在車站自動售票機買單程QR碼票為1,700韓元或1,900韓元。", "最省事的辦法是買一張儲值交通卡，比如 T-money 或 Cashbee，便利商店和車站售票機都有賣。在車站售票機可以按1,000韓元為單位加值。同一張卡還能搭市區公車、社區巴士、釜山—金海輕軌和東海線。", "外國感應式銀行卡在地鐵閘門刷不了——請用交通卡、QR碼單程票或地鐵 App。很多售票機支援外國 Visa、Mastercard 和 JCB 卡，具體看機器上的貼紙。", "用交通卡轉乘很省錢。30分鐘內在地鐵和市區公車之間轉乘，只收較高的一段票價——例如1,600韓元的地鐵加上釜山公車（成人1,550韓元），合計只算1,600韓元。最多可以轉乘兩次。", "給外國旅客提個醒：65歲以上免票搭乘地鐵的政策，只適用於在釜山登記並持有長者交通卡的合資格長者。旅客需付普通票價。海雲台海邊列車65歲以上8折是另一項政策，憑身分證件誰都可以享受。"], "info": [{"k": "地鐵票價", "v": "1區：1,600韓元（交通卡）/ 1,700韓元（QR碼）· 2區：1,800 / 1,900韓元"}, {"k": "市區公車", "v": "成人1,550韓元（交通卡）"}, {"k": "交通卡", "v": "T-money 或 Cashbee，便利商店或車站售票機有售；可按1,000韓元為單位加值"}, {"k": "轉乘", "v": "30分鐘內，用交通卡最多轉乘2次"}, {"k": "洽詢", "v": "釜山交通公社 1544-5005"}], "tip": "地鐵售票機有英文選單。如果機器不認您的卡，可以去便利商店買張交通卡並加值。", "check": "票價和轉乘規則來自釜山交通公社2026年的票價指南，可能會有變動。出行前請查看車站票價表或 humetro.busan.kr。"}, {"id": "onnuri", "cat": "tips", "chip": "市場購物", "title": "Onnuri 商品券：傳統市場享7%折扣", "sub": "10%特別折扣已於12月14日提前用完。平時7%的折扣仍在——花93,000韓元可買到100,000韓元面額的商品券。", "date": "2026年12月17日", "minutes": 3, "body": ["Onnuri 商品券（온누리상품권）是韓國用於傳統市場和社區小店的預付券。2026年12月，政府原計畫在12月10日至31日對數位 Onnuri 商品券給予10%特別折扣，但預算用完，銷售在12月14日上午10點左右提前結束——開賣五天就賣出了3,900億韓元。", "因此折扣回到平時的7%。如果您的12月額度（每人100萬韓元）還沒用完，可以花93,000韓元買到100,000韓元面額的商品券。", "已經用10%折扣買到的商品券面額不變，已購買的部分不受影響。", "持有上限為200萬韓元。如果已經持有200萬韓元，請先花掉一些再買。", "12月31日因銀行年終系統維護，銷售在晚上11點30分結束。即使只有7%，在年底前買也能省些錢。"], "info": [{"k": "目前折扣", "v": "7%（12月每人限額100萬韓元）"}, {"k": "10%特別折扣", "v": "12月10日–14日上午；預算用完提前結束"}, {"k": "持有上限", "v": "200萬韓元"}, {"k": "使用地點", "v": "接受 Onnuri 商品券的傳統市場和商店街"}], "tip": "本月沒有特別折扣重新開放的通知。需要多少就按7%買多少，並可在「Digital Onnuri」App 裡查看剩餘額度。", "check": "折扣率和剩餘額度請查看「Digital Onnuri」App 的公告。"}, {"id": "hotline", "cat": "tips", "chip": "緊急情況與求助", "title": "在韓國遇到問題打哪支電話：旅遊諮詢1330，報警112，急救119，出入境1345", "sub": "24小時提供外語（含中文）旅遊諮詢可撥1330。報警112，火警與救護車119，出入境和簽證問題1345。", "date": "2026年12月17日", "minutes": 3, "body": ["出發前先把這些號碼存進手機。韓國的旅遊諮詢熱線1330由韓國觀光公社營運，全年365天、24小時服務。工作人員可以用英語（選單按2）、日語、中文、韓語等多種語言解答景點、交通、住宿、購物和慶典的問題，甚至可以幫您轉接其他服務。", "在韓國任何電話撥打1330（不用加區碼）；從國外撥打+82-2-1330。按本地通話收費。", "緊急情況：報警112，火警與救護車119。醫療急救可撥1339，會幫您聯絡最近的醫院；1330也可以幫您轉到119或1345。", "1345是出入境諮詢中心，提供簽證和在韓居留的多語言諮詢。服務時間為工作日上午9點至晚上10點（晚上6點以後為韓語、英語和中文）；在韓國任何地方撥打1345即可。", "如果不確定該打哪支電話，先打1330。在診所或商店需要翻譯時，1330可以透過電話提供協助。"], "info": [{"k": "旅遊諮詢", "v": "1330 · 全年24小時（英語按2）· 從國外撥打 +82-2-1330"}, {"k": "緊急電話", "v": "報警112 · 火警與救護車119 · 醫療1339"}, {"k": "出入境", "v": "1345 · 工作日09:00–22:00"}, {"k": "小提醒", "v": "不確定打給誰時，1330可以幫您轉接。"}], "tip": "到達當天就把112、119和1330存進手機通訊錄。需要翻譯時，飯店工作人員也可以幫您撥打1330。", "check": "1330選單和1345服務時間來自韓國觀光公社和出入境部門的官方公告（2026年12月核對），兩者都可能變動。"}, {"id": "winter", "cat": "tips", "chip": "季節提醒", "title": "釜山的冬天：日落早、海風冷，該帶些什麼", "sub": "12月中旬日落約在下午5點13分，到1月底也只有下午5點50分左右。早晨日出約在7點25分至7點32分。", "date": "2026年12月17日", "minutes": 3, "body": ["釜山的冬天比韓國大部分地區溫和，但白天很短。12月17日日出時間為上午7點25分，日落為下午5點13分；到12月31日日落是5點21分，1月底接近5點50分。戶外遊覽請安排在中午前後，海邊散步請盡量在天黑前結束。", "海風讓海邊比天氣預報的氣溫冷得多。圍巾、手套、毛帽和厚外套能起很大作用，尤其是參加廣安里無人機秀或在海邊迎日出這類夜間活動時。", "幾乎每家便利商店都有暖暖包賣。去沙灘和木棧道，請穿防滑的鞋子——避免穿鞋底光滑的長靴。", "室內休息的地方很好找：國立海洋博物館、釜山電影殿堂，還有市區裡許多咖啡館和魚糕店，都是取暖歇腳的好去處。", "還有，冬季節慶的燈光在日落後不久就亮起——釜山12月大約在下午5點15分左右天黑，所以看燈的夜晚比您想的來得更早。"], "info": [{"k": "釜山日落", "v": "12月17日：17:13 · 12月31日：17:21 · 1月15日：17:34 · 1月底：約17:50"}, {"k": "日出", "v": "約07:25–07:32（12月–1月）"}, {"k": "攜帶物品", "v": "厚外套、圍巾、手套、毛帽、暖暖包、防滑鞋"}, {"k": "戶外時段", "v": "上午晚些時候至下午中段"}], "tip": "去看民樂山茶花燈光或海雲台燈光，可以趕在日落時到達：既能趕上最後一點天光，燈光也很快就亮起。", "check": "日出和日落時間為釜山當地該日期的資料（timeanddate.com 與 sunrise-sunset.org，2026年12月17日核對）。每年時間會略有變化。"}];
+
+        const CAT_LABEL = {"travel": "旅行 · 散步", "festival": "慶典 · 活動", "tips": "韓國旅遊提示"};
+    const CAT_STYLE = { travel: "blue", festival: "warm", tips: "mint" };
+
+    const THUMBS = {
+      travel: '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="33" cy="14" r="7" fill="#ffc94d"/><path d="M0 32q8-6 16 0t16 0 16 0v16H0z" fill="#7fd2f0"/><path d="M0 38q8-5 16 0t16 0 16 0v10H0z" fill="#2f9fd4"/><path d="M10 28h14l-3 5H13z" fill="#fff"/></svg>',
+      festival: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l3.6 8.4L36 18l-8.4 3.6L24 30l-3.6-8.4L12 18l8.4-3.6z" fill="#ffc94d"/><rect x="14" y="30" width="20" height="12" rx="3" fill="#ef7355"/><rect x="20" y="33" width="8" height="6" rx="2" fill="#fff"/></svg>',
+      tips: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="11" width="30" height="26" rx="5" fill="#3cb98f"/><circle cx="24" cy="24" r="9" fill="#fff"/><path d="M24 17l3.4 6.6L24 31l-3.4-7.4z" fill="#2f9fd4"/><circle cx="24" cy="24" r="2.2" fill="#ffc94d"/></svg>'
+    };
+
+    /* ==========================================================
+       Rendering
+       ========================================================== */
+    const byId = Object.fromEntries(ARTICLES.map((a) => [a.id, a]));
+
+    function esc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function cardHTML(a) {
+      return (
+        '<button class="card" type="button" data-open="' + a.id + '">' +
+          '<span class="thumb ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' + THUMBS[a.cat] + '</span>' +
+          '<span class="card-main">' +
+            '<span class="chip ' + (a.cat === "festival" ? "warm" : a.cat === "tips" ? "sun" : "") + '">' + a.chip + '</span>' +
+            '<span class="card-title">' + a.title + '</span>' +
+            '<span class="card-sub">' + a.sub + '</span>' +
+            '<span class="read"><em>閱讀</em> →</span>' +
+          '</span>' +
+        '</button>'
+      );
+    }
+
+    function renderLists() {
+      ["travel", "festival", "tips"].forEach((cat) => {
+        const box = document.getElementById("list-" + cat);
+        if (!box) return;
+        box.innerHTML = ARTICLES.filter((a) => a.cat === cat).map(cardHTML).join("");
+      });
+    }
+
+    /* ==========================================================
+       Reader
+       ========================================================== */
+    const reader = document.getElementById("reader");
+    const readerInner = document.getElementById("readerInner");
+    let lastFocus = null;
+
+    function artHTML(a) {
+      const info = a.info && a.info.length
+        ? '<div class="info-box"><h3>旅遊資訊</h3><dl>' +
+          a.info.map((it) => "<dt>" + it.k + "</dt><dd>" + it.v + "</dd>").join("") +
+          "</dl></div>"
+        : "";
+      const check = a.check ? '<div class="check-note"><span aria-hidden="true">🔎</span><span><b>請再確認</b> ' + a.check + "</span></div>" : "";
+      const tip = a.tip ? '<div class="tip-box"><strong>溫馨提醒</strong> ' + a.tip + "</div>" : "";
+      const body = a.body.map((p, i) => '<p' + (i === 0 ? ' class="lead-p"' : "") + ">" + p + "</p>").join("");
+      const photos = a.photos && a.photos.length
+        ? '<div class="photo-gallery">' +
+          a.photos.map((p) => '<figure>' +
+            '<img src="' + p.src + '" alt="' + p.alt + '" loading="lazy" decoding="async">' +
+            '<figcaption>' + p.cap + "</figcaption></figure>").join("") +
+          "</div>"
+        : "";
+      const moreList = ARTICLES.filter((x) => x.cat === a.cat && x.id !== a.id).slice(0, 3);
+      const more = moreList.length
+        ? '<div class="reader-more"><h3>本欄更多內容</h3>' +
+          moreList.map((x) => '<button class="more-btn" type="button" data-open="' + x.id + '">' + x.title + " →</button>").join("") +
+          "</div>"
+        : "";
+      return (
+        '<div class="reader-art ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' +
+          '<svg viewBox="0 0 900 120" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">' +
+            '<circle cx="800" cy="32" r="24" fill="#ffcf5c" opacity="0.88"/>' +
+            '<circle cx="800" cy="32" r="34" fill="#ffe6a8" opacity="0.45"/>' +
+            '<path d="M0 74q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#bfe9fb"/>' +
+            '<path d="M0 88q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#8fd6f2" opacity="0.9"/>' +
+            '<path d="M0 102q30-10 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#5cc0e6" opacity="0.7"/>' +
+          "</svg>" +
+        "</div>" +
+        '<p class="reader-kicker">' + CAT_LABEL[a.cat] + " · " + a.chip + "</p>" +
+        '<h1 id="readerTitle">' + a.title + "</h1>" +
+        '<div class="reader-meta"><span>Blue Wave Korea</span><span>' + a.date + "</span><span>約 " + a.minutes + " 分鐘閱讀</span></div>" +
+        '<div class="body">' + body + photos + check + info + tip + "</div>" +
+        more +
+        '<div class="reader-foot">日期、價格和開放時間可能會有變動，出發前請向場館確認。<br />© 2026 Blue Wave Korea · 保留所有權利。禁止未經授權的轉載或用於 AI 訓練。</div>'
+      );
+    }
+
+    function openArticle(id) {
+      const a = byId[id];
+      if (!a) return;
+      lastFocus = document.activeElement;
+      readerInner.innerHTML = artHTML(a);
+      reader.classList.add("open");
+      document.body.classList.add("locked");
+      reader.scrollTop = 0;
+      document.getElementById("btnBack").focus({ preventScroll: true });
+    }
+
+    function closeArticle() {
+      reader.classList.remove("open");
+      document.body.classList.remove("locked");
+      if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+    }
+
+    document.addEventListener("click", (e) => {
+      const opener = e.target.closest("[data-open]");
+      if (opener) {
+        openArticle(opener.getAttribute("data-open"));
+        return;
+      }
+      if (e.target.closest("#btnBack")) closeArticle();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && reader.classList.contains("open")) closeArticle();
+    });
+
+    /* ==========================================================
+       Tabs
+       ========================================================== */
+    const tabs = Array.from(document.querySelectorAll(".tab"));
+    /* Move the screen to the top of the chosen section (its heading). */
+    function scrollToSection(sec, behavior) {
+      const el = document.getElementById("sec-" + sec);
+      if (!el) return;
+      /* offsetTop is used so the fade-in animation (translateY) cannot shift it. */
+      let top = 0;
+      let node = el;
+      while (node) { top += node.offsetTop; node = node.offsetParent; }
+      window.scrollTo({ top: Math.max(0, top - 8), behavior: behavior || "smooth" });
+    }
+    /* fromTab: only a real tap on a bottom tab scrolls to the section.
+       Restoring the last tab on load keeps the screen where it was (top). */
+    function showSection(sec, fromTab) {
+      tabs.forEach((t) => {
+        const on = t.dataset.sec === sec;
+        t.classList.toggle("active", on);
+        if (on) t.setAttribute("aria-current", "page");
+        else t.removeAttribute("aria-current");
+      });
+      document.querySelectorAll(".section").forEach((s) => {
+        s.classList.toggle("active", s.id === "sec-" + sec);
+      });
+      if (fromTab) scrollToSection(sec);
+      else window.scrollTo({ top: 0, behavior: "auto" });
+      try { sessionStorage.setItem("bwk-tab", sec); } catch (err) {}
+    }
+    tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec, true)));
+
+    /* ==========================================================
+       Screen name in the address (#audio, #folktales, ?tab=audio)
+       So a link from another site opens that screen straight away.
+       ========================================================== */
+    const SEC_ALIAS = {
+      audio: "audio", folktales: "audio", "folktales-audio": "audio",
+      travel: "travel", festival: "festival", festivals: "festival", tips: "tips",
+    };
+    function sectionFromAddress() {
+      let key = "";
+      try {
+        key = decodeURIComponent((location.hash || "").replace(/^#!?\/?/, "")).trim();
+      } catch (err) { key = (location.hash || "").replace(/^#/, "").trim(); }
+      if (!key) {
+        try { key = (new URLSearchParams(location.search).get("tab") || "").trim(); } catch (err) { key = ""; }
+      }
+      const sec = SEC_ALIAS[key] || SEC_ALIAS[key.toLowerCase()];
+      return sec && document.getElementById("sec-" + sec) ? sec : "";
+    }
+
+    document.getElementById("btnTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    /* ==========================================================
+       Text size
+       ========================================================== */
+    const fontBtns = Array.from(document.querySelectorAll(".font-btn"));
+    function applyFont(mode) {
+      if (mode !== "b" && mode !== "xl") mode = "m";
+      document.documentElement.dataset.font = mode;
+      fontBtns.forEach((b) => b.classList.toggle("on", b.dataset.font === mode));
+      try { localStorage.setItem("bwk-font", mode); } catch (err) {}
+    }
+    fontBtns.forEach((b) => b.addEventListener("click", () => applyFont(b.dataset.font)));
+
+    /* ==========================================================
+       Start
+       ========================================================== */
+    renderLists();
+
+    /* Highlight today's date (only when the matching calendar is on the page) */
+    (function markToday() {
+      const now = new Date();
+      const y = String(now.getFullYear());
+      const m = String(now.getMonth() + 1);
+      const cal = document.querySelector('.cal[data-year="' + y + '"][data-month="' + m + '"]');
+      if (!cal) return;
+      const want = String(now.getDate());
+      Array.from(cal.querySelectorAll(".day")).forEach((cell) => {
+        if (cell.textContent.trim() === want) cell.classList.add("today");
+      });
+    })();
+
+    let wantSec = "";
+    try {
+      applyFont(localStorage.getItem("bwk-font") || "m");
+      wantSec = sectionFromAddress();
+      const savedTab = sessionStorage.getItem("bwk-tab");
+      if (wantSec) {
+        /* A screen name in the address: open that screen and move to its heading.
+           Scroll position is set by us, not restored by the browser afterwards. */
+        try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (err) {}
+        showSection(wantSec);
+        scrollToSection(wantSec, "auto");
+      } else if (savedTab && document.getElementById("sec-" + savedTab)) showSection(savedTab);
+      else applyFont(localStorage.getItem("bwk-font") || "m");
+    } catch (err) {
+      applyFont("m");
+    }
+
+    /* Photos may load late and push the layout down; line the heading up once more. */
+    if (wantSec) {
+      window.addEventListener("load", () => scrollToSection(wantSec, "auto"));
+      window.addEventListener("load", () => setTimeout(() => scrollToSection(wantSec, "auto"), 250));
+    }
+
+    /* Moving to an address such as #audio inside the page opens that screen too. */
+    window.addEventListener("hashchange", () => {
+      const sec = sectionFromAddress();
+      if (sec) {
+        showSection(sec);
+        scrollToSection(sec, "smooth");
+      }
+    });
+  </script>
+</body>
+</html>
