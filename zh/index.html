@@ -1246,7 +1246,7 @@
         if (!btnMute) return;
         const silent = muted || volPct === 0;
         btnMute.textContent = silent ? "🔇" : (volPct < 50 ? "🔈" : "🔊");
-        btnMute.setAttribute("aria-label", silent ? L.mute_on : L.mute_off);
+        btnMute.setAttribute("aria-label", silent ? L.muteOn : L.muteOff);
       }
 
       if (volBar) {
