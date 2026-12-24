@@ -320,12 +320,28 @@
     }
     .player-box audio { display: block; width: 100%; max-width: 100%; height: 48px; border-radius: 12px; accent-color: #ffe6a8; }
     .player-box audio:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
-    .ai-note {
-      position: relative; margin: 0 0 14px; padding: 11px 13px; border-radius: 14px;
-      background: rgba(255, 255, 255, 0.1); border: 1px dashed rgba(255, 231, 168, 0.6);
-      font-size: calc(var(--fs) * 0.9); line-height: 1.6; color: #f6f1de;
-    }
     .audio-card > p.audio-note { font-size: calc(var(--fs) * 0.82); color: #d8e2f7; margin: 12px 0 0; position: relative; line-height: 1.65; }
+    .story-box {
+      background: rgba(255, 255, 255, 0.1); border-radius: 15px; padding: 16px;
+      font-size: var(--fs); line-height: 1.95; color: #f2f7ff; position: relative;
+    }
+    .story-box p { margin: 0 0 13px; }
+    .story-box p:last-child { margin-bottom: 0; }
+    .story-kicker { display: block; margin: 0 0 11px; font-size: calc(var(--fs) * 0.85); font-weight: 800; color: #ffe6a8; letter-spacing: 0.02em; }
+    /* ---------- collapsible transcript ---------- */
+    details.transcript { margin: -6px 0 16px; position: relative; }
+    details.transcript > summary {
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      list-style: none; cursor: pointer; padding: 10px 14px; border-radius: 13px;
+      background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 231, 168, 0.45);
+      font-size: calc(var(--fs) * 0.9); font-weight: 800; color: #ffe6a8;
+      line-height: 1.45; user-select: none; -webkit-user-select: none;
+    }
+    details.transcript > summary::-webkit-details-marker { display: none; }
+    details.transcript > summary:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    details.transcript > summary .t-chev { display: inline-block; font-size: 0.82em; transition: transform 0.18s ease; }
+    details.transcript[open] > summary .t-chev { transform: rotate(180deg); }
+    details.transcript[open] > .story-box { margin-top: 10px; }
 
     /* ---------- footer ---------- */
     footer {
@@ -334,6 +350,7 @@
     }
     footer .foot-copy { font-weight: 700; color: var(--ink); }
     footer .foot-note { margin-top: 4px; }
+    footer .foot-ai { margin-top: 4px; font-size: 12px; line-height: 1.7; }
     .to-top {
       display: inline-block; margin: 14px auto 0; border: 1px solid var(--line);
       background: var(--card); color: var(--ink-2); font-family: inherit; font-size: 13.5px;
@@ -692,7 +709,33 @@
           </audio>
         </div>
 
-        <p class="ai-note">🤖 AI voice notice: the story narration is made with an AI-generated English voice.</p>
+        <details class="transcript">
+          <summary>📖 Read transcript <span class="t-chev" aria-hidden="true">▼</span></summary>
+          <div class="story-box">
+            <span class="story-kicker">Story 7 · The Brother and Sister Who Became the Sun and Moon</span>
+            <p>Long, long ago, in a little hut at the foot of a mountain, there lived a brother and a sister. The brother gathered firewood, the sister swept the yard, and their mother called to them in a soft, gentle voice. Behind the hut stood a single chestnut tree.</p>
+            <p>Every night, their mother sat the two children on her lap and told them old stories. "Long, long ago, when tigers smoked pipes..." Just hearing those first words made the children feel so cozy that they fell asleep before they knew it.</p>
+            <p>One day, their mother had to go and help at a neighboring village. "Lock the door tight, and do not open it for anyone you do not know. I will be home before the sun goes down." The brother and sister nodded their heads.</p>
+            <p>The sun went down, and the night grew deep. The children locked the door and lay side by side under the quilt. Then someone knocked at the door. "Children, it's Mother. Please open the door."</p>
+            <p>The sister jumped up and ran to the door. But then she stopped. "Brother, that is not Mother's voice. Our mother does not speak in such a low voice." The brother put his finger to his lips. "Shh."</p>
+            <p>It was a hungry old tiger, copying their mother's voice. The tiger made his voice high and sweet and called again. "Children, Mother has walked such a long and dark mountain path. Please open the door quickly."</p>
+            <p>The children held their breath, slipped quietly out the back door, and climbed up the big tree behind the village. They held on tightly to its branches. The brother held his sister's hand firmly. "It's all right. I am here."</p>
+            <p>The sister hugged the trunk of the tree and whispered, "Brother, I'm scared." The brother answered, "The tiger down there knows we are up here, but he cannot climb up. Wait just a little while, and Mother will come." Hearing her brother's voice, the sister's trembling shoulders grew calm.</p>
+            <p>From up in the tree, they could see the whole village at a glance. Moonlight rested on every roof, and the stream flowed silver. Looking at the view, the sister slowly steadied her heart. "Brother, I can see our roof over there. The light has gone out."</p>
+            <p>The tiger stomped around the yard. Then he saw that the children were up in the tree, and he prowled around beneath it. "There you are. Come down to me."</p>
+            <p>The children folded their hands and prayed quietly. "Heaven above, please help us." Just then, a shining rope came sliding down from the sky. When the children took hold of it, it became a ladder made of moonlight, and they climbed softly, softly up into the sky.</p>
+            <p>The tiger grabbed the rope too, but it was a rotten straw rope, and it snapped with a snap. "Oh no!" cried the tiger, and he tumbled head over heels and rolled away into the mountains. And looking down from the mountains, there were two lights shining in the sky.</p>
+            <p>As they climbed into the sky, the sister held tightly to her brother's back. The wind brushed their cheeks, and clouds touched the hems of their clothes. "Brother, where are we going?" The brother smiled and answered, "Higher still. Up there, no one can ever hurt us."</p>
+            <p>When they reached the edge of the sky, a soft glow rose from their bodies. The voice of Heaven came down quietly. "Because you protected each other, now shine upon the world."</p>
+            <p>The brother and sister who rose to the sky became the bright sun and the gentle moon. The brother became the sun and lit the world each morning, and the sister became the moon and laid silver light on the windows each night.</p>
+            <p>From then on, the villagers came out into their yards at night and looked at the moon. "They say that moon is our village's little sister." The children waved their hands at the moon. And when the sun rose, they laughed and said, "Big brother is here!"</p>
+            <p>When their mother came home from the neighboring village and heard the children's story, she looked up at the sky every night and said quietly, "Are you doing well, my children?" In the sky, the sun and the moon seemed to shine back in answer.</p>
+            <p>Their mother went out into the yard and hung out the quilt the children used to sleep under. It still held the smell of her children. She touched the quilt and said, "Children, Mother is well. Are you well too?" That night, the moon in the sky was especially bright.</p>
+            <p>From then on, the children of the village gathered under the tree at night and held each other's hands. Looking at the moon, they said, "We will be kind to each other, too." The tree shook its leaves in the wind and answered, "Rustle, rustle. Rustle, rustle."</p>
+            <p>And so tonight, too, the moon quietly peeks in at our window. Because this is a night sky that a brother and sister keep safe together.</p>
+            <p>Well, that is where our story ends for tonight. A heart that protects another shines brightly even in the darkest night. Keep that in your heart. Tonight, too, may you dream dreams as gentle as moonlight. Good night, little friend.</p>
+          </div>
+        </details>
 
         <p class="audio-note">A fresh three-story bundle opens every three nights, with each story about six minutes long. New stories are added as they are ready.</p>
       </div>
@@ -701,7 +744,7 @@
     <footer>
       <div class="foot-copy">© 2026 Blue Wave Korea · All rights reserved. Unauthorized reproduction or AI training prohibited.</div>
       <div class="foot-note">Blue Wave Korea</div>
-      <div class="foot-note">Story voices and illustrations are made with AI.</div>
+      <div class="foot-ai">Some illustrations and the Bedtime Korean Folktales audio on this website are made with AI technology.</div>
       <button class="to-top" type="button" id="btnTop">↑ Back to top</button>
     </footer>
   </div>
