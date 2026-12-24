@@ -1470,7 +1470,8 @@
       let canSetVolume = true;
 
       try {
-        const saved = Number(localStorage.getItem(VOL_KEY));
+        const raw = localStorage.getItem(VOL_KEY);
+        const saved = raw === null ? NaN : Number(raw);
         if (isFinite(saved) && saved >= 0 && saved <= 100) {
           volPct = Math.round(saved);
           if (volPct > 0) lastVolPct = volPct;
