@@ -259,6 +259,30 @@
       border: none; background: #ffe6a8; color: #2c3157; font-family: inherit;
       font-size: 15.5px; font-weight: 800; padding: 12px 24px; border-radius: 13px; cursor: pointer;
     }
+    /* ---------- 소리(음량) 조절 ---------- */
+    .vol-row {
+      display: flex; align-items: center; gap: 10px;
+      margin-top: 13px; padding-top: 13px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.28);
+    }
+    .vol-btn {
+      flex: 0 0 auto; width: 46px; height: 46px; padding: 0;
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 1px solid rgba(255, 255, 255, 0.4); background: rgba(255, 255, 255, 0.14);
+      border-radius: 13px; color: #fff; font-size: 22px; line-height: 1; cursor: pointer;
+    }
+    .vol-label { flex: 0 0 auto; font-size: 14px; font-weight: 800; color: #ffe6a8; white-space: nowrap; }
+    .vol-bar { flex: 1 1 auto; min-width: 0; accent-color: #ffe6a8; height: 10px; cursor: pointer; }
+    .vol-bar:disabled { opacity: 0.45; cursor: default; }
+    .vol-txt {
+      flex: 0 0 auto; min-width: 44px; text-align: right;
+      font-size: 13.5px; font-weight: 800; color: #e6eeff; font-variant-numeric: tabular-nums;
+    }
+    .vol-btn:focus-visible, .vol-bar:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .vol-note { margin: 9px 0 0; font-size: 13px; font-weight: 700; color: #ffe6a8; text-align: center; line-height: 1.6; }
+    @media (max-width: 400px) {
+      .vol-label { display: none; }
+    }
     .story-box {
       background: rgba(255, 255, 255, 0.1); border-radius: 15px; padding: 16px;
       font-size: var(--fs); line-height: 1.95; color: #f2f7ff; position: relative;
@@ -614,6 +638,13 @@
             <button class="play-btn" id="btnPlay" type="button">▶ 재생하기</button>
             <button class="skip-btn" id="btnFwd5" type="button">5초 앞으로 ⏩</button>
           </div>
+          <div class="vol-row" id="volRow">
+            <button class="vol-btn" id="btnMute" type="button" aria-label="소리 끄기">🔊</button>
+            <span class="vol-label" aria-hidden="true">소리</span>
+            <input class="vol-bar" id="volBar" type="range" min="0" max="100" value="100" step="1" aria-label="소리 크기" />
+            <span class="vol-txt" id="volTxt" aria-hidden="true">100%</span>
+          </div>
+          <p class="vol-note" id="volNote" hidden>이 기기에서는 휴대폰 옆의 소리 버튼으로 음량을 조절할 수 있어요.</p>
         </div>
 
         <details class="transcript">
@@ -1426,6 +1457,85 @@
         audio.currentTime = Number(seekBar.value);
         dragging = false;
       });
+
+      /* ---- 소리 크기 조절 (조절한 값은 다음 날에도 기억) ---- */
+      const volBar = document.getElementById("volBar");
+      const btnMute = document.getElementById("btnMute");
+      const volTxt = document.getElementById("volTxt");
+      const volNote = document.getElementById("volNote");
+      const VOL_KEY = "pm-vol";
+      let volPct = 100;
+      let lastVolPct = 100;
+      let muted = false;
+      let canSetVolume = true;
+
+      try {
+        const saved = Number(localStorage.getItem(VOL_KEY));
+        if (isFinite(saved) && saved >= 0 && saved <= 100) {
+          volPct = Math.round(saved);
+          if (volPct > 0) lastVolPct = volPct;
+        }
+      } catch (err) {}
+
+      /* 아이폰 사파리 등 audio.volume 이 읽기 전용인 기기인지 확인 */
+      try {
+        const before = audio.volume;
+        audio.volume = 0.5;
+        canSetVolume = Math.abs(audio.volume - 0.5) < 0.01;
+        audio.volume = before;
+      } catch (err) {
+        canSetVolume = false;
+      }
+      if (!canSetVolume) {
+        if (volBar) volBar.disabled = true;
+        if (volNote) volNote.hidden = false;
+      }
+
+      function applyVolume() {
+        if (canSetVolume) {
+          try { audio.volume = volPct / 100; } catch (err) {}
+        }
+        try { audio.muted = muted; } catch (err) {}
+      }
+
+      function paintVolume() {
+        if (volBar) volBar.value = String(volPct);
+        if (volTxt) volTxt.textContent = volPct + "%";
+        if (!btnMute) return;
+        const silent = muted || volPct === 0;
+        btnMute.textContent = silent ? "🔇" : (volPct < 50 ? "🔈" : "🔊");
+        btnMute.setAttribute("aria-label", silent ? "소리 켜기" : "소리 끄기");
+      }
+
+      if (volBar) {
+        volBar.addEventListener("input", () => {
+          volPct = Math.max(0, Math.min(100, Number(volBar.value) || 0));
+          if (volPct > 0) {
+            lastVolPct = volPct;
+            if (muted) muted = false; /* 막대를 움직이면 소리가 다시 켜짐 */
+          }
+          applyVolume();
+          paintVolume();
+          try { localStorage.setItem(VOL_KEY, String(volPct)); } catch (err) {}
+        });
+      }
+      if (btnMute) {
+        btnMute.addEventListener("click", () => {
+          if (muted || volPct === 0) {
+            muted = false;
+            if (volPct === 0) volPct = lastVolPct || 100;
+          } else {
+            muted = true; /* 막대 값은 그대로 두어 켜면 원래 크기로 돌아옴 */
+          }
+          applyVolume();
+          paintVolume();
+          if (!muted) {
+            try { localStorage.setItem(VOL_KEY, String(volPct)); } catch (err) {}
+          }
+        });
+      }
+      applyVolume();
+      paintVolume();
     })();
 
     /* ==========================================================
