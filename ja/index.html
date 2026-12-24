@@ -363,28 +363,27 @@
       border: none; background: #ffe6a8; color: #2c3157; font-family: inherit;
       font-size: 15.5px; font-weight: 800; padding: 12px 24px; border-radius: 13px; cursor: pointer;
     }
-    .vol-row {
-      display: flex; align-items: center; gap: 10px;
-      margin-top: 13px; padding-top: 13px;
-      border-top: 1px dashed rgba(255, 255, 255, 0.28);
+    .vol-box {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 8px; border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.4); background: rgba(255, 255, 255, 0.14);
     }
     .vol-btn {
-      flex: 0 0 auto; width: 46px; height: 46px; padding: 0;
+      flex: 0 0 auto; width: 32px; height: 32px; padding: 0;
       display: inline-flex; align-items: center; justify-content: center;
-      border: 1px solid rgba(255, 255, 255, 0.4); background: rgba(255, 255, 255, 0.14);
-      border-radius: 13px; color: #fff; font-size: 22px; line-height: 1; cursor: pointer;
+      border: none; background: transparent; border-radius: 9px;
+      color: #fff; font-size: 18px; line-height: 1; cursor: pointer;
     }
-    .vol-label { flex: 0 0 auto; font-size: 14px; font-weight: 800; color: #ffe6a8; white-space: nowrap; }
-    .vol-bar { flex: 1 1 auto; min-width: 0; accent-color: #ffe6a8; height: 10px; cursor: pointer; }
+    .vol-bar { flex: 0 0 auto; width: 68px; min-width: 68px; accent-color: #ffe6a8; height: 8px; margin: 0; cursor: pointer; }
     .vol-bar:disabled { opacity: 0.45; cursor: default; }
     .vol-txt {
-      flex: 0 0 auto; min-width: 44px; text-align: right;
-      font-size: 13.5px; font-weight: 800; color: #e6eeff; font-variant-numeric: tabular-nums;
+      flex: 0 0 auto; min-width: 32px; text-align: right;
+      font-size: 12.5px; font-weight: 800; color: #e6eeff; font-variant-numeric: tabular-nums;
     }
     .vol-btn:focus-visible, .vol-bar:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
     .vol-note { margin: 9px 0 0; font-size: 13px; font-weight: 700; color: #ffe6a8; text-align: center; line-height: 1.6; }
-    @media (max-width: 400px) {
-      .vol-label { display: none; }
+    @media (max-width: 360px) {
+      .vol-bar { width: 60px; min-width: 60px; }
     }
 
     /* ---------- footer ---------- */
@@ -758,12 +757,11 @@
             <button class="skip-btn" id="btnBack5" type="button">⏪ 5秒戻る</button>
             <button class="play-btn" id="btnPlay" type="button">▶ 再生</button>
             <button class="skip-btn" id="btnFwd5" type="button">5秒進む ⏩</button>
-          </div>
-          <div class="vol-row" id="volRow">
-            <button class="vol-btn" id="btnMute" type="button" aria-label="音を消す">🔊</button>
-            <span class="vol-label" aria-hidden="true">音量</span>
-            <input class="vol-bar" id="volBar" type="range" min="0" max="100" value="100" step="1" aria-label="音量の調節" />
-            <span class="vol-txt" id="volTxt" aria-hidden="true">100&#37;</span>
+            <div class="vol-box" id="volBox">
+              <button class="vol-btn" id="btnMute" type="button" aria-label="音を消す">🔊</button>
+              <input class="vol-bar" id="volBar" type="range" min="0" max="100" value="100" step="1" aria-label="音量の調節" />
+              <span class="vol-txt" id="volTxt" aria-hidden="true">100&#37;</span>
+            </div>
           </div>
           <p class="vol-note" id="volNote" hidden>この端末では、スマートフォンの横の音量ボタンで調節できます。</p>
         </div>
