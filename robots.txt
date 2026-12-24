@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bluewave50.github.io/paranmulgyeol/sitemap.xml
