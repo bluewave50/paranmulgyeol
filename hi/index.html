@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Blue Wave Korea · हिंदी संस्करण</title>
+  <meta name="description" content="कोरिया आने वाले यात्रियों के लिए हिंदी पत्रिका: बुसान में आराम से समुद्र किनारे टहलने के रास्ते, बुसान और ग्योंगनाम के सर्दियों के महोत्सव, कोरिया यात्रा के व्यावहारिक सुझाव, और सोने से पहले कोरियाई लोककथाओं का एक शांत कोना।" />
+  <meta name="theme-color" content="#2f9fd4" />
+  <style>
+    :root {
+      --paper: #fffdf6;
+      --paper-2: #fff7e6;
+      --card: #ffffff;
+      --ink: #1b2a33;
+      --ink-2: #41525d;
+      --line: #e8e0cc;
+      --sky: #2f9fd4;
+      --sky-deep: #13648c;
+      --sky-tint: #e7f5fc;
+      --coral: #ef7355;
+      --coral-deep: #b8402a;
+      --coral-tint: #fdeee9;
+      --sun: #ffc94d;
+      --sand: #f7e9c8;
+      --mint: #e9f6f1;
+      --shadow: 0 8px 20px rgba(28, 58, 76, 0.07);
+      --shadow-soft: 0 2px 6px rgba(28, 58, 76, 0.05);
+      --fs: 1.06rem;
+      --display: "Bodoni Moda", "Pretendard", Georgia, serif;
+      --label: "Barlow Condensed", "Pretendard", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0f1b22;
+        --paper-2: #13232b;
+        --card: #172a34;
+        --ink: #eef7fb;
+        --ink-2: #b9cbd6;
+        --line: #28414e;
+        --sky: #64c6ee;
+        --sky-deep: #9adcf7;
+        --sky-tint: #123441;
+        --coral: #ff9877;
+        --coral-tint: #3a221a;
+        --sand: #3b3324;
+        --mint: #13322c;
+        --shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        --shadow-soft: 0 2px 6px rgba(0, 0, 0, 0.2);
+      }
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    /* ---------- Text drag · copy · right-click blocked (display behaviour only; fields, links, buttons and audio work as before) ---------- */
+    html, body {
+      -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none;
+      -webkit-touch-callout: none;
+    }
+    input, textarea, select, option, [contenteditable="true"] {
+      -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text;
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    html[data-font="b"] { --fs: 1.16rem; }
+    html[data-font="xl"] { --fs: 1.28rem; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 88% 4%, rgba(255, 214, 128, 0.28), rgba(255, 214, 128, 0) 34%),
+        linear-gradient(180deg, #f2fbff 0%, var(--paper) 260px, var(--paper) 100%);
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      padding-bottom: calc(104px + env(safe-area-inset-bottom));
+      overflow-wrap: break-word;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: var(--paper); }
+    }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 14px 16px 0; min-width: 0; }
+
+    /* ---------- top bar ---------- */
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 8px 10px; flex-wrap: wrap; padding: 6px 2px 12px;
+    }
+    .brand {
+      font-family: var(--display); font-weight: 700;
+      font-size: 28px; color: var(--sky-deep); letter-spacing: -0.2px;
+      display: flex; align-items: baseline; gap: 8px; line-height: 1.2;
+    }
+    .brand small {
+      font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2);
+    }
+
+    /* ---------- hero ---------- */
+    .hero {
+      position: relative; overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 12%, rgba(255, 226, 150, 0.95), rgba(255, 226, 150, 0) 42%),
+        linear-gradient(168deg, #e6f7ff 0%, #fdfaf0 58%, #fff2d9 100%);
+      border: 1px solid #f1e6c9;
+      border-radius: 26px;
+      padding: 24px 20px 0;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      margin: 0 0 8px; font-family: var(--label); font-size: 15px; font-weight: 700;
+      color: var(--coral-deep); letter-spacing: 0.1em; text-transform: uppercase;
+    }
+    .hero h1 {
+      font-family: var(--display); font-weight: 600;
+      font-size: 33px; line-height: 1.2; letter-spacing: -0.01em;
+      margin: 0 0 10px; color: #14384a;
+    }
+    .hero p.lead { margin: 0 0 16px; font-size: 16.5px; color: #35505e; max-width: 32em; }
+    .hero-art { display: block; width: 100%; height: 96px; margin-top: 2px; }
+    @media (prefers-color-scheme: dark) {
+      .hero { background: linear-gradient(168deg, #123241 0%, #16242c 60%, #2b2418 100%); border-color: var(--line); }
+      .hero h1 { color: #f3fbff; }
+      .hero p.lead { color: #c8dce6; }
+      .eyebrow { color: #ffb199; }
+    }
+
+    .fact-row {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+      margin: 0 0 18px;
+    }
+    @media (min-width: 620px) { .fact-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .fact-row span {
+      display: block; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 9px 12px; font-size: 13.5px; color: var(--ink-2);
+      box-shadow: var(--shadow-soft);
+    }
+    .fact-row b {
+      display: block; font-family: var(--display); font-size: 22px; line-height: 1.2;
+      color: var(--sky-deep); font-weight: 700;
+    }
+
+    /* ---------- picks ---------- */
+    .pick-title {
+      font-family: var(--label); font-size: 15px; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2);
+      margin: 0 0 10px; display: flex; align-items: center; gap: 8px;
+    }
+    .pick-title span.line { flex: 1; height: 2px; background: linear-gradient(90deg, var(--sun), rgba(255, 201, 77, 0)); border-radius: 2px; }
+    .pick-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 24px; }
+    @media (min-width: 700px) { .pick-grid { grid-template-columns: 1fr 1fr; } }
+    .pick {
+      display: flex; gap: 12px; align-items: flex-start; text-align: left;
+      background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--coral);
+      border-radius: 16px; padding: 14px 15px; font-family: inherit; color: var(--ink);
+      box-shadow: var(--shadow-soft); cursor: pointer;
+    }
+    .pick.blue { border-left-color: var(--sky); }
+    .pick .p-emoji { font-size: 24px; line-height: 1.2; }
+    .pick .p-body { display: block; }
+    .pick .p-kicker {
+      display: block; font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase; color: var(--coral-deep); margin-bottom: 2px;
+    }
+    .pick.blue .p-kicker { color: var(--sky-deep); }
+    .pick .p-strong { display: block; font-size: 16.5px; font-weight: 800; line-height: 1.45; }
+
+    /* ---------- section ---------- */
+    .section { display: none; animation: fadein 0.22s ease; }
+    .section.active { display: block; }
+    @keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    .sec-head { margin: 6px 0 16px; }
+    .sec-head h2 {
+      font-family: var(--display); font-size: 28px; font-weight: 700; line-height: 1.25;
+      margin: 0 0 4px; display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
+    }
+    .sec-head h2 .ico { font-family: "Pretendard", sans-serif; font-size: 23px; }
+    .sec-head p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+    .sec-head .swash { width: 62px; height: 5px; border-radius: 4px; background: var(--sun); margin-top: 9px; }
+
+    .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } }
+
+    .card {
+      display: flex; gap: 13px; align-items: flex-start; text-align: left; width: 100%;
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 16px; font-family: inherit; font-size: inherit; color: var(--ink);
+      box-shadow: var(--shadow-soft); cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .card:active { transform: scale(0.99); }
+    @media (hover: hover) { .card:hover { box-shadow: var(--shadow); } }
+    .thumb {
+      flex: 0 0 54px; width: 54px; height: 54px; border-radius: 15px;
+      background: var(--sky-tint); display: grid; place-items: center;
+    }
+    .thumb.warm { background: var(--coral-tint); }
+    .thumb.mint { background: var(--mint); }
+    .thumb svg { width: 34px; height: 34px; }
+    .card-main { min-width: 0; flex: 1; }
+    .chip {
+      display: inline-block; background: var(--sky-tint); color: var(--sky-deep);
+      font-family: var(--label); font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; padding: 2px 9px; border-radius: 999px; margin-bottom: 6px;
+      line-height: 1.55;
+    }
+    .chip.warm { background: var(--coral-tint); color: var(--coral-deep); }
+    .chip.sun { background: var(--sand); color: #8a5a10; }
+    @media (prefers-color-scheme: dark) { .chip.sun { color: #ffd98a; } }
+    .card-title {
+      display: block; margin: 0 0 5px; font-family: var(--display);
+      font-size: calc(var(--fs) * 1.1); line-height: 1.3; font-weight: 700; color: var(--ink);
+    }
+    .card-sub { display: block; margin: 0 0 8px; font-size: calc(var(--fs) * 0.95); color: var(--ink-2); line-height: 1.6; }
+    .card:focus-visible, .pick:focus-visible, .tab:focus-visible, .more-btn:focus-visible,
+    .back-btn:focus-visible, .font-btn:focus-visible, .to-top:focus-visible {
+      outline: 3px solid var(--sky); outline-offset: 2px;
+    }
+    .card .read {
+      font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--sky-deep);
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .card .read em { font-style: normal; }
+
+    /* ---------- calendar ---------- */
+    .cal-box {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 16px; margin-bottom: 16px; box-shadow: var(--shadow-soft);
+    }
+    .cal-box h3 { margin: 0 0 10px; font-family: var(--display); font-weight: 700; font-size: 22px; }
+    .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+    .cal .dow { font-family: var(--label); font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em; color: var(--ink-2); padding-bottom: 3px; }
+    .cal .dow.sun { color: var(--coral-deep); }
+    .cal .day {
+      font-size: 14.5px; font-weight: 700; padding: 7px 0; border-radius: 10px;
+      color: var(--ink); background: transparent;
+    }
+    .cal .day.empty { color: transparent; }
+    .cal .day.mark { background: var(--sun); color: #5c3b04; }
+    .cal .day.mark-soft { background: var(--sky-tint); color: var(--sky-deep); }
+    .cal .day.today { outline: 2px solid var(--coral); outline-offset: -2px; }
+    .cal-guide { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; font-size: 13.5px; color: var(--ink-2); }
+    .cal-guide span { display: inline-flex; align-items: flex-start; gap: 6px; }
+    .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; flex: 0 0 11px; margin-top: 5px; }
+    .dot.sun { background: var(--sun); }
+    .dot.sky { background: var(--sky); }
+
+    /* ---------- audio room ---------- */
+    .audio-card {
+      position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #6d7fc6 0%, #4a5a97 46%, #2f3a63 100%);
+      color: #f7fbff; border-radius: 24px; padding: 22px 18px 20px;
+      box-shadow: 0 10px 26px rgba(38, 50, 92, 0.22);
+    }
+    .audio-card::before {
+      content: ""; position: absolute; right: -30px; top: -40px; width: 150px; height: 150px;
+      border-radius: 50%; background: radial-gradient(circle, rgba(255, 231, 168, 0.6), rgba(255, 231, 168, 0) 68%);
+      pointer-events: none;
+    }
+    .audio-card h2 {
+      font-family: var(--display); font-weight: 600; font-size: 25px; line-height: 1.3;
+      margin: 0 0 9px; color: #ffe6a8; position: relative;
+    }
+    #sec-audio .sec-head h2 { font-weight: 600; }
+    .audio-theme {
+      display: inline-block; margin: 0 0 11px; position: relative;
+      background: rgba(255, 231, 168, 0.16); border: 1px solid rgba(255, 231, 168, 0.5);
+      color: #ffe6a8; font-size: calc(var(--fs) * 0.85); font-weight: 800;
+      padding: 5px 12px; border-radius: 999px; line-height: 1.45;
+    }
+    .audio-card > p.audio-lead { font-size: calc(var(--fs) * 0.97); line-height: 1.7; color: #e2ebff; margin: 0 0 14px; position: relative; }
+    .reset-guide {
+      position: relative; background: #fff8e3; color: #2c3157;
+      border: 2px solid #ffe6a8; border-radius: 18px;
+      padding: 14px 15px 13px; margin: 0 0 14px;
+      box-shadow: 0 5px 14px rgba(20, 28, 64, 0.22);
+      font-size: calc(var(--fs) * 0.94); line-height: 1.65;
+    }
+    .reset-guide-title {
+      display: inline-block; margin: 0 0 9px; padding: 5px 12px;
+      background: #ffe6a8; color: #2c3157; border-radius: 999px;
+      font-family: var(--display); font-weight: 700; font-size: calc(var(--fs) * 1.02); line-height: 1.45;
+    }
+    .reset-guide p { margin: 0 0 5px; }
+    .reset-guide p.reset-key { color: #a33a1c; font-weight: 800; }
+    .reset-guide p.reset-tip {
+      margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed #e3c98b;
+      color: #7a4a00; font-weight: 800;
+    }
+    .bundle-label {
+      display: block; margin: 4px 0 6px; font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase; color: #cfdcf5; position: relative;
+    }
+    .story-list { display: grid; gap: 8px; margin-bottom: 14px; position: relative; }
+    .story-slot {
+      display: flex; align-items: center; gap: 11px; width: 100%; text-align: left;
+      border: 1px solid rgba(255, 255, 255, 0.26); background: rgba(255, 255, 255, 0.1);
+      color: #f4f8ff; padding: 11px 12px; border-radius: 15px; min-width: 0;
+    }
+    .story-slot .slot-no {
+      flex: 0 0 31px; width: 31px; height: 31px; border-radius: 50%;
+      display: grid; place-items: center; background: rgba(255, 231, 168, 0.92);
+      color: #2c3157; font-weight: 800; font-size: calc(var(--fs) * 0.85);
+    }
+    .story-slot .slot-main { flex: 1; min-width: 0; }
+    .story-slot .slot-title { display: block; font-size: calc(var(--fs) * 1.0); font-weight: 800; line-height: 1.4; }
+    .story-slot .slot-meta { display: block; font-size: calc(var(--fs) * 0.8); color: #cfdcf5; line-height: 1.5; margin-top: 2px; }
+    .story-slot .slot-state { flex: 0 0 auto; font-size: calc(var(--fs) * 0.78); font-weight: 800; color: #ffe6a8; white-space: nowrap; }
+    .story-slot.is-current { background: rgba(255, 231, 168, 0.2); border-color: #ffe6a8; }
+    .story-slot.is-locked { opacity: 0.62; }
+    .story-slot.is-locked .slot-no { background: rgba(255, 255, 255, 0.22); color: #f4f8ff; }
+    .story-slot.is-locked .slot-state { color: #cfdcf5; }
+    .player-box {
+      position: relative; background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 231, 168, 0.5); border-radius: 17px;
+      padding: 13px 14px 14px; margin: 0 0 14px;
+    }
+    .player-label {
+      display: block; margin: 0 0 8px; font-size: calc(var(--fs) * 0.92);
+      font-weight: 800; color: #ffe6a8; line-height: 1.45;
+    }
+    .player-box audio { display: block; width: 100%; max-width: 100%; height: 48px; border-radius: 12px; accent-color: #ffe6a8; }
+    .player-box audio:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .audio-card > p.audio-note { font-size: calc(var(--fs) * 0.82); color: #d8e2f7; margin: 12px 0 0; position: relative; line-height: 1.65; }
+    .story-box {
+      background: rgba(255, 255, 255, 0.1); border-radius: 15px; padding: 16px;
+      font-size: var(--fs); line-height: 1.95; color: #f2f7ff; position: relative;
+    }
+    .story-box p { margin: 0 0 13px; }
+    .story-box p:last-child { margin-bottom: 0; }
+    .story-kicker { display: block; margin: 0 0 11px; font-size: calc(var(--fs) * 0.85); font-weight: 800; color: #ffe6a8; letter-spacing: 0.02em; }
+    /* ---------- collapsible transcript ---------- */
+    details.transcript { margin: -6px 0 16px; position: relative; }
+    details.transcript > summary {
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      list-style: none; cursor: pointer; padding: 10px 14px; border-radius: 13px;
+      background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 231, 168, 0.45);
+      font-size: calc(var(--fs) * 0.9); font-weight: 600; color: #ffe6a8;
+      line-height: 1.45; user-select: none; -webkit-user-select: none;
+    }
+    details.transcript > summary::-webkit-details-marker { display: none; }
+    details.transcript > summary:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    details.transcript > summary .t-chev { display: inline-block; font-size: 0.82em; transition: transform 0.18s ease; }
+    details.transcript[open] > summary .t-chev { transform: rotate(180deg); }
+    details.transcript[open] > .story-box { margin-top: 10px; }
+    /* ---------- single-player story list & custom player ---------- */
+    .player-box audio { display: none; }
+    button.story-slot { font-family: inherit; font-size: inherit; line-height: inherit; cursor: pointer; appearance: none; }
+    button.story-slot:hover { background: rgba(255, 255, 255, 0.18); }
+    button.story-slot:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .story-slot.is-current .slot-state::before { content: "▶ "; }
+    .story-slot[disabled], .story-slot.is-locked { cursor: default; }
+    .story-box[hidden] { display: none; }
+    .seek-row { display: flex; align-items: center; gap: 10px; margin-bottom: 13px; }
+    .time-txt { font-size: 13.5px; font-weight: 800; color: #e6eeff; min-width: 44px; text-align: center; font-variant-numeric: tabular-nums; }
+    .seek-bar { flex: 1; min-width: 0; accent-color: #ffe6a8; height: 8px; cursor: pointer; }
+    .ctrl-row { display: flex; justify-content: center; align-items: center; gap: 9px; flex-wrap: wrap; }
+    .skip-btn {
+      border: 1px solid rgba(255, 255, 255, 0.4); background: rgba(255, 255, 255, 0.14);
+      color: #fff; font-family: inherit; font-size: 14px; font-weight: 700;
+      padding: 11px 14px; border-radius: 13px; cursor: pointer;
+    }
+    .play-btn {
+      border: none; background: #ffe6a8; color: #2c3157; font-family: inherit;
+      font-size: 15.5px; font-weight: 600; padding: 12px 24px; border-radius: 13px; cursor: pointer;
+    }
+    .vol-box {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 8px; border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.4); background: rgba(255, 255, 255, 0.14);
+    }
+    .vol-btn {
+      flex: 0 0 auto; width: 32px; height: 32px; padding: 0;
+      display: inline-flex; align-items: center; justify-content: center;
+      border: none; background: transparent; border-radius: 9px;
+      color: #fff; font-size: 18px; line-height: 1; cursor: pointer;
+    }
+    .vol-bar { flex: 0 0 auto; width: 68px; min-width: 68px; accent-color: #ffe6a8; height: 8px; margin: 0; cursor: pointer; }
+    .vol-bar:disabled { opacity: 0.45; cursor: default; }
+    .vol-txt {
+      flex: 0 0 auto; min-width: 32px; text-align: right;
+      font-size: 12.5px; font-weight: 800; color: #e6eeff; font-variant-numeric: tabular-nums;
+    }
+    .vol-btn:focus-visible, .vol-bar:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .vol-note { margin: 9px 0 0; font-size: 13px; font-weight: 700; color: #ffe6a8; text-align: center; line-height: 1.6; }
+    @media (max-width: 360px) {
+      .vol-bar { width: 60px; min-width: 60px; }
+    }
+
+    /* ---------- footer ---------- */
+    footer {
+      margin-top: 26px; padding: 18px 4px 10px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--ink-2); text-align: center; line-height: 1.8;
+    }
+    footer .foot-copy { font-weight: 700; color: var(--ink); }
+    footer .foot-note { margin-top: 4px; }
+    footer .foot-ai { margin-top: 4px; font-size: 12px; line-height: 1.7; }
+    .to-top {
+      display: inline-block; margin: 14px auto 0; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink-2); font-family: inherit; font-size: 13.5px;
+      font-weight: 800; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+    }
+
+    /* ---------- bottom tabs ---------- */
+    .tabbar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+      background: rgba(255, 253, 246, 0.96);
+      border-top: 1px solid var(--line);
+      padding: 7px 8px calc(7px + env(safe-area-inset-bottom));
+      backdrop-filter: blur(10px);
+    }
+    @media (prefers-color-scheme: dark) {
+      .tabbar { background: rgba(15, 27, 34, 0.96); }
+    }
+    .tabbar-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+    .tab {
+      border: none; background: transparent; font-family: inherit; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      padding: 7px 2px 6px; border-radius: 14px; color: var(--ink-2); min-width: 0;
+    }
+    .tab .t-icon { font-size: 20px; line-height: 1; }
+    .tab .t-label { font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: 0.03em; line-height: 1.2; text-align: center; }
+    .tab.active { background: var(--sky-tint); color: var(--sky-deep); }
+
+    /* ---------- reader ---------- */
+    .reader {
+      position: fixed; inset: 0; z-index: 40; background: var(--paper);
+      overflow-y: auto; -webkit-overflow-scrolling: touch;
+      padding-bottom: calc(34px + env(safe-area-inset-bottom));
+      display: none;
+    }
+    .reader.open { display: block; }
+    body.locked { overflow: hidden; }
+    .reader-bar {
+      position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px;
+      padding: 10px 12px; background: rgba(255, 253, 246, 0.97);
+      border-bottom: 1px solid var(--line); backdrop-filter: blur(8px);
+    }
+    @media (prefers-color-scheme: dark) { .reader-bar { background: rgba(15, 27, 34, 0.97); } }
+    .back-btn {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink);
+      font-family: inherit; font-size: 14.5px; font-weight: 800; padding: 9px 14px;
+      border-radius: 12px; cursor: pointer; white-space: nowrap;
+    }
+    .font-btns { margin-left: auto; display: flex; align-items: center; gap: 5px; }
+    .font-btns span { font-family: var(--label); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); font-weight: 700; }
+    .font-btn {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink-2);
+      font-family: var(--display); font-size: 14px; font-weight: 700; min-width: 34px;
+      padding: 7px 8px; border-radius: 10px; cursor: pointer; line-height: 1.2;
+    }
+    .font-btn[data-font="b"] { font-size: 17px; }
+    .font-btn[data-font="xl"] { font-size: 20px; }
+    .font-btn.on { background: var(--sky); border-color: var(--sky); color: #fff; }
+    .reader-inner { max-width: 720px; margin: 0 auto; padding: 18px 18px 0; }
+    .reader-art {
+      border-radius: 20px; height: 120px; margin-bottom: 16px; position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #e3f6ff, #fff5e0);
+    }
+    .reader-art.warm { background: linear-gradient(160deg, #ffe9e0, #fff6e2); }
+    .reader-art.mint { background: linear-gradient(160deg, #e4f6ef, #f2fbfc); }
+    .reader-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .reader-kicker {
+      font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: 0.07em;
+      text-transform: uppercase; color: var(--coral-deep); margin: 0 0 6px;
+    }
+    .reader h1 {
+      font-family: var(--display); font-weight: 700;
+      font-size: 30px; line-height: 1.22; margin: 0 0 10px; letter-spacing: -0.01em;
+    }
+    .reader-meta {
+      display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 13px; color: var(--ink-2);
+      font-weight: 700; padding-bottom: 14px; border-bottom: 1px dashed var(--line); margin-bottom: 16px;
+    }
+    .reader .body p { font-size: var(--fs); line-height: 1.8; margin: 0 0 1.05em; color: var(--ink); }
+    .reader .body p.lead-p { font-weight: 700; color: var(--ink); background: var(--paper-2); border-radius: 14px; padding: 14px 15px; }
+    .info-box { background: var(--sky-tint); border-radius: 16px; padding: 15px 16px; margin: 18px 0; }
+    .info-box h3 {
+      font-family: var(--display); font-weight: 700; font-size: 20px;
+      margin: 0 0 8px; color: var(--sky-deep);
+    }
+    .info-box dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 15px; }
+    .info-box dt { font-weight: 800; color: var(--ink); }
+    .info-box dd { margin: 0; color: var(--ink-2); }
+    @media (max-width: 430px) {
+      .info-box dl { grid-template-columns: 1fr; gap: 2px; }
+      .info-box dd { margin-bottom: 8px; }
+    }
+    .tip-box {
+      border-left: 5px solid var(--coral); background: var(--coral-tint);
+      border-radius: 0 14px 14px 0; padding: 13px 15px; margin: 18px 0 10px; font-size: 15.5px; line-height: 1.7;
+    }
+    .tip-box strong { color: var(--coral-deep); }
+    .check-note {
+      display: flex; gap: 9px; align-items: flex-start; background: var(--sand);
+      border-radius: 14px; padding: 12px 14px; margin: 14px 0; font-size: 14.5px; line-height: 1.7; color: var(--ink);
+    }
+    @media (prefers-color-scheme: dark) { .check-note { color: #ffe2b0; } }
+    .check-note b { color: var(--coral-deep); }
+    .photo-gallery { display: grid; gap: 14px; margin: 18px 0 6px; }
+    @media (min-width: 620px) { .photo-gallery { grid-template-columns: 1fr 1fr; } }
+    .photo-gallery figure { margin: 0; }
+    .photo-gallery img {
+      display: block; width: 100%; height: auto; border-radius: 16px;
+      background: var(--paper-2); box-shadow: var(--shadow);
+    }
+    .photo-gallery figcaption { font-size: 13.5px; line-height: 1.6; color: var(--ink-2); margin: 7px 3px 0; }
+    .photo-gallery .wide { grid-column: 1 / -1; }
+    .photo-gallery .wide img { max-height: 520px; object-fit: cover; }
+    .reader-foot { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); text-align: center; line-height: 1.7; }
+    .reader-more { margin-top: 18px; }
+    .reader-more h3 { font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 8px; color: var(--ink-2); }
+    .more-btn {
+      display: block; width: 100%; text-align: left; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink); font-family: inherit; font-size: 15px;
+      font-weight: 700; padding: 12px 14px; border-radius: 13px; margin-bottom: 8px; cursor: pointer;
+    }
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J0VTBJP15F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-J0VTBJP15F');
+  </script>
+  <style>
+    /* Hindi edition: Devanagari system fonts right after Pretendard so Hindi glyphs render cleanly. */
+    body, .topbar, .card, .tab, .reader, button, input, select, textarea {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Noto Sans Devanagari", "Noto Sans Devanagari UI", "Kohinoor Devanagari", "Mangal", sans-serif;
+    }
+    :root {
+      --display: "Bodoni Moda", "Pretendard", "Noto Serif Devanagari", "Noto Sans Devanagari", Georgia, serif;
+      --label: "Barlow Condensed", "Pretendard", "Noto Sans Devanagari", sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">🌊 Blue Wave Korea <small>हिंदी संस्करण</small></div>
+    </div>
+
+    <section class="hero">
+      <p class="eyebrow">यात्रा · सैर · सर्दियों के महोत्सव · कोरिया टिप्स</p>
+      <h1>बुसान के नीले समुद्र तट पर धीरे-धीरे टहलिए</h1>
+      <p class="lead">आराम से चलने योग्य समुद्र किनारे के रास्ते, दिसंबर और जनवरी में बुसान और ग्योंगनाम के आसपास होने वाले कार्यक्रम, और कोरिया यात्रा के काम के सुझाव — सब आसान हिंदी में।</p>
+      <svg class="hero-art" viewBox="0 0 900 100" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <circle cx="770" cy="30" r="25" fill="#ffcf5c" opacity="0.92" />
+        <circle cx="770" cy="30" r="35" fill="#ffe6a8" opacity="0.5" />
+        <path d="M690 46 q16 -13 32 0 M699 37 q7 -7 14 0" stroke="#8fcbe4" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.9" />
+        <path d="M0 66 q28 -12 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#bfe9fb" />
+        <path d="M0 78 q28 -11 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#8fd6f2" opacity="0.95" />
+        <path d="M0 90 q28 -9 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#5cc0e6" opacity="0.75" />
+        <g opacity="0.95">
+          <path d="M370 60 h34 l-7 9 h-20 z" fill="#ffffff" />
+          <path d="M387 60 v-16 l14 16 z" fill="#ffffff" />
+        </g>
+      </svg>
+    </section>
+
+    <div class="fact-row" aria-label="इस अंक में">
+      <span><b>5</b>समुद्र किनारे सैर के रास्ते</span>
+      <span><b>13</b>सर्दियों के कार्यक्रम</span>
+      <span><b>4</b>कोरिया यात्रा टिप्स</span>
+      <span><b>6 मिनट</b>सोने से पहले की लोककथाएँ</span>
+    </div>
+
+    <h2 class="pick-title">इस हफ़्ते की खास बातें <span class="line"></span></h2>
+    <div class="pick-grid">
+      <button class="pick" type="button" data-open="lucce">
+        <span class="p-emoji" aria-hidden="true">🏮</span>
+        <span class="p-body">
+          <span class="p-kicker">ग्वांगाली के पास · 10 जनवरी तक</span>
+          <span class="p-strong">मिल्लाक वॉटरफ़्रंट पार्क में कैमेलिया आकार की रोशनी चमक रही है</span>
+        </span>
+      </button>
+      <button class="pick blue" type="button" data-open="drone">
+        <span class="p-emoji" aria-hidden="true">✨</span>
+        <span class="p-body">
+          <span class="p-kicker">शनिवार, 26 दिसंबर · शाम 7 और 9 बजे</span>
+          <span class="p-strong">ग्वांगाली ड्रोन शो: सांता और उनके साथी आसमान में</span>
+        </span>
+      </button>
+    </div>
+
+    <section id="sec-travel" class="section active" aria-label="यात्रा और सैर">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🌊</span>यात्रा और सैर</h2>
+        <p>आराम के दिनों के लिए चुने हुए, समुद्र किनारे के आसान रास्ते। हर गाइड में यातायात, शौचालय और सीढ़ियों की जानकारी है।</p>
+        <div class="swash"></div>
+      </div>
+      <div class="grid" id="list-travel"></div>
+    </section>
+
+    <section id="sec-festival" class="section" aria-label="महोत्सव और कार्यक्रम">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🎉</span>महोत्सव और कार्यक्रम</h2>
+        <p>दिसंबर 2026 से जनवरी 2027 तक बुसान और ग्योंगनाम के रोशनी महोत्सव और सर्दियों के कार्यक्रम। निकलने से पहले तारीख़ एक बार फिर जाँच लें।</p>
+        <div class="swash"></div>
+      </div>
+
+      <div class="cal-box">
+        <h3>दिसंबर एक नज़र में</h3>
+        <div class="cal" data-year="2026" data-month="12">
+          <div class="dow sun">रवि</div>
+          <div class="dow">सोम</div>
+          <div class="dow">मंगल</div>
+          <div class="dow">बुध</div>
+          <div class="dow">गुरु</div>
+          <div class="dow">शुक्र</div>
+          <div class="dow">शनि</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day mark-soft">4</div>
+          <div class="day">5</div>
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day mark-soft">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day">15</div>
+          <div class="day">16</div>
+          <div class="day">17</div>
+          <div class="day mark">18</div>
+          <div class="day mark">19</div>
+          <div class="day mark">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day mark">24</div>
+          <div class="day mark">25</div>
+          <div class="day mark">26</div>
+          <div class="day mark">27</div>
+          <div class="day">28</div>
+          <div class="day">29</div>
+          <div class="day">30</div>
+          <div class="day mark">31</div>
+        </div>
+        <div class="cal-guide">
+          <span><i class="dot sun"></i>कार्यक्रम के दिन (18, 19, 20, 24, 25, 26, 27, 31 दिसंबर)</span>
+          <span><i class="dot sky"></i>नई शुरुआत (4 दिसंबर: रोशनी महोत्सव; 10 दिसंबर: ओन्नुरी विशेष छूट)</span>
+        </div>
+      </div>
+
+      <div class="cal-box">
+        <h3>जनवरी एक नज़र में</h3>
+        <div class="cal" data-year="2027" data-month="1">
+          <div class="dow sun">रवि</div>
+          <div class="dow">सोम</div>
+          <div class="dow">मंगल</div>
+          <div class="dow">बुध</div>
+          <div class="dow">गुरु</div>
+          <div class="dow">शुक्र</div>
+          <div class="dow">शनि</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day mark">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day">4</div>
+          <div class="day">5</div>
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day mark-soft">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day mark">15</div>
+          <div class="day mark">16</div>
+          <div class="day mark">17</div>
+          <div class="day">18</div>
+          <div class="day">19</div>
+          <div class="day">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day">24</div>
+          <div class="day">25</div>
+          <div class="day">26</div>
+          <div class="day">27</div>
+          <div class="day">28</div>
+          <div class="day">29</div>
+          <div class="day">30</div>
+          <div class="day mark-soft">31</div>
+        </div>
+        <div class="cal-guide">
+          <span><i class="dot sun"></i>सूर्योदय और महोत्सव के दिन (1 जनवरी: नए साल का सूर्योदय और आतिशबाज़ी; 15–17 जनवरी: हामान ख़ुरमा महोत्सव और हैउंडे पोलर बेयर महोत्सव)</span>
+          <span><i class="dot sky"></i>रोशनी महोत्सव समाप्त (10 जनवरी: मिल्लाक लुच्चे और हैउंडे की रोशनी; 31 जनवरी: ग्वांगबोक-रो और गोसोंग)</span>
+        </div>
+      </div>
+
+      <div class="grid" id="list-festival"></div>
+    </section>
+
+    <section id="sec-tips" class="section" aria-label="कोरिया यात्रा टिप्स">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🧭</span>कोरिया यात्रा टिप्स</h2>
+        <p>यात्रियों के काम की जानकारी: कहाँ-कैसे घूमें, बाज़ार में खरीदारी, सर्दियों का मौसम और मदद के लिए किसे फ़ोन करें।</p>
+        <div class="swash"></div>
+      </div>
+      <div class="grid" id="list-tips"></div>
+    </section>
+
+    <section id="sec-audio" class="section" aria-label="सोने से पहले की कोरियाई लोककथाएँ">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🛏️</span>सोने से पहले की कोरियाई लोककथाएँ</h2>
+        <p>दिन के आख़िरी पलों के लिए एक शांत कोना — कोरिया की कहानी कहने की परंपरा की एक छोटी खिड़की।</p>
+        <div class="swash"></div>
+      </div>
+
+      <div class="audio-card">
+        <h2>🛏️ सोने से पहले की कोरियाई लोककथाएँ</h2>
+        <span class="audio-theme">हिंदी ऑडियो · तैयारी चल रही है</span>
+        <p class="audio-lead">पारंपरिक कोरियाई लोककथाओं का एक शांत ऑडियो कमरा, बच्चों और रात में सुकून चाहने वालों के लिए धीरे-धीरे सुनाने के लिए। फ़िलहाल हिंदी ऑडियो की तैयारी चल रही है।</p>
+
+        <div class="reset-guide" role="note" aria-label="इस ऑडियो रूम के बारे में">
+          <div class="reset-guide-title">🛏️ इस ऑडियो रूम के बारे में</div>
+          <p>हिंदी ऑडियो तैयार होते ही यहीं इस पन्ने पर चालू हो जाएगा। तब तक यहाँ सुनने के लिए कोई ऑडियो फ़ाइल नहीं है।</p>
+        </div>
+
+        <p class="audio-note">हिंदी ऑडियो अभी तैयार किया जा रहा है — इस समय कोई ऑडियो फ़ाइल उपलब्ध नहीं है। कृपया बाद में दोबारा देखें।</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-copy">© 2026 Blue Wave Korea · अनधिकृत नकल और AI प्रशिक्षण वर्जित।</div>
+      <div class="foot-note">Blue Wave Korea</div>
+      <div class="foot-ai">इस वेबसाइट के कुछ चित्र और सोने से पहले की कोरियाई लोककथाओं का ऑडियो AI तकनीक से बनाए गए हैं।</div>
+      <button class="to-top" type="button" id="btnTop">↑ पन्ने के ऊपर</button>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="कोई हिस्सा चुनें">
+    <div class="tabbar-inner">
+      <button class="tab active" type="button" data-sec="travel" aria-current="page">
+        <span class="t-icon" aria-hidden="true">🌊</span><span class="t-label">सैर</span>
+      </button>
+      <button class="tab" type="button" data-sec="festival">
+        <span class="t-icon" aria-hidden="true">🎉</span><span class="t-label">महोत्सव</span>
+      </button>
+      <button class="tab" type="button" data-sec="tips">
+        <span class="t-icon" aria-hidden="true">🧭</span><span class="t-label">टिप्स</span>
+      </button>
+      <button class="tab" type="button" data-sec="audio">
+        <span class="t-icon" aria-hidden="true">🛏️</span><span class="t-label">लोककथाएँ</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-bar">
+      <button class="back-btn" type="button" id="btnBack">← वापस</button>
+      <div class="font-btns" role="group" aria-label="अक्षर का आकार">
+        <span>अक्षर</span>
+        <button class="font-btn" type="button" data-font="m" aria-label="सामान्य अक्षर आकार">A</button>
+        <button class="font-btn" type="button" data-font="b" aria-label="थोड़ा बड़ा अक्षर आकार">A</button>
+        <button class="font-btn" type="button" data-font="xl" aria-label="सबसे बड़ा अक्षर आकार">A</button>
+      </div>
+    </div>
+    <div class="reader-inner" id="readerInner"></div>
+  </div>
+
+  <script>
+    /* ==========================================================
+       Block dragging, copying and right-clicking on the article text.
+       Display behaviour only: the HTML text stays intact for search and AI,
+       and input/textarea, links, buttons and audio controls work as before.
+       ========================================================== */
+    (function () {
+      var okSel = 'input, textarea, select, option, a, button, audio, video, [contenteditable="true"]';
+      function allowed(el) {
+        return !!(el && el.closest && el.closest(okSel));
+      }
+      document.addEventListener("contextmenu", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("selectstart", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("copy", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+    })();
+
+    /* ==========================================================
+       Articles (ARTICLES)
+       ========================================================== */
+    const ARTICLES = [{"id": "millak", "cat": "travel", "chip": "आसपास की सैर", "title": "मिल्लाक वॉटरफ़्रंट पार्क: ग्वांगानदेग्यो पुल के सामने समतल समुद्र तट की सैर", "sub": "लगभग बिना सीढ़ियों वाला और ढेरों बेंचों वाला वॉटरफ़्रंट पार्क — अब कैमेलिया आकार की रोशनी से जगमगाता हुआ।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["मिल्लाक वॉटरफ़्रंट पार्क सुयोंग-गु के मिल्लाक-डोंग में ठीक पानी के किनारे पर है और ग्वांगाली बीच के पूर्वी सिरे से जुड़ा है। चौड़े लॉन और अच्छी तरह सँभाले गए रास्तों के कारण सुबह या शाम की सैर के लिए यह आसान जगह है।", "रास्ता लगभग पूरा समतल है। लकड़ी के बोर्डवॉक और पक्के रास्ते आपस में जुड़ते हैं, और प्रवेश द्वारों पर ढलान होने से यहाँ बच्चों की प्रैम और व्हीलचेयर से भी आना-जाना आसान है। कोरिया टूरिज़्म ऑर्गनाइज़ेशन की सुलभ-यात्रा गाइड में भी यहाँ ढलान और सुलभ शौचालय होने का ज़िक्र है।", "यहाँ-वहाँ बेंच और छायादार शेड हैं, इसलिए आप जितनी बार चाहें बैठकर आराम कर सकते हैं। पार्क का एक चक्कर लगाने में 20–30 मिनट लगते हैं; रेत के सहारे ग्वांगाली बीच तक चलें तो लगभग 10 मिनट और लगते हैं।", "अभी तीसरा मिल्लाक लुच्चे फ़ेस्टा चल रहा है, जो 10 जनवरी 2027 तक कैमेलिया थीम की रोशनी वाली मूर्तियों से पूरे पार्क को रोशन कर रहा है। अँधेरा होने पर ग्वांगानदेग्यो पुल की रोशनी के सामने ये बहुत सुंदर दिखती हैं।", "समुद्र की हवा ठंडी है, इसलिए स्कार्फ़ और दस्ताने साथ रखें और ऐसे जूते पहनें जिनकी पकड़ अच्छी हो। पार्क जुलाई 2023 से शराब-मुक्त क्षेत्र है, इसलिए पीने की चीज़ें अंदर नहीं लाई जा सकतीं।"], "info": [{"k": "कैसे पहुँचें", "v": "ग्वांगान स्टेशन (लाइन 2) के गेट नंबर 3 से 20 मिनट पैदल / बस 41, 83-1 या 210 से मिल्लाक वॉटरफ़्रंट पार्क स्टॉप"}, {"k": "शौचालय", "v": "पार्क के अंदर सुलभ शौचालय"}, {"k": "छाया और आराम", "v": "कई जगहों पर बेंच और छायादार शेड"}, {"k": "प्रवेश", "v": "कोई शुल्क नहीं · 24 घंटे खुला"}], "tip": "दोपहर 4 से 5 बजे के बीच पहुँचें, तो उजाले में सैर कर सकेंगे और फिर रोशनी जलते देख पाएँगे।", "check": "ग्वांगान स्टेशन से 20 मिनट की पैदल दूरी ज़्यादा लगे तो बस आसान है। रूट और आख़िरी बस का समय बदल सकते हैं, इसलिए सवारी से पहले स्टॉप का बोर्ड देख लें।"}, {"id": "dongbaek", "cat": "travel", "chip": "छोटी सैर", "title": "हैउंडे का डोंगबेकसेओम द्वीप: समुद्र के साथ 30 मिनट का चक्कर", "sub": "छायादार जंगल के रास्ते नूरिमारू ऑब्ज़र्वेटरी तक ले जाते हैं, और प्रवेश नि:शुल्क है। कुछ सीढ़ियाँ हैं, इसलिए आरामदायक जूते पहनें।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["डोंगबेकसेओम हैउंडे बीच के पश्चिमी सिरे से, वेस्टिन चोसुन होटल के ठीक आगे शुरू होता है। द्वीप के चारों ओर तटीय रास्ता लगभग 950 मीटर का है; जंगल के रास्ते को मिलाकर पूरा चक्कर 30–40 मिनट में लगता है।", "रास्ता ज़्यादातर समतल है, बीच में थोड़ी चट्टानी ढलान और कुछ सीढ़ियाँ हैं। रेलिंग पकड़कर धीरे-धीरे चढ़ें। साइकिल और इलेक्ट्रिक स्कूटर यहाँ मना हैं, इसलिए सैर शांत रहती है।", "आधे रास्ते पर नूरिमारू APEC हाउस है, जहाँ 2005 का APEC शिखर सम्मेलन हुआ था। यह सुबह 9 से शाम 6 बजे तक बिना शुल्क खुला रहता है, और सामने की छत से ग्वांगानदेग्यो पुल तथा मरीन सिटी का खुला नज़ारा मिलता है।", "रास्ते में एक छोटा झूला पुल और एक सफ़ेद लाइटहाउस भी आता है। पुल छोटा है और ऊँचा नहीं, इसलिए ऊँचाई से डरने वाले भी आराम से निकल सकते हैं।", "अगर और लंबी सैर करनी हो, तो बीच के रास्ते को मिपो की ओर आगे बढ़ाते जाइए।"], "info": [{"k": "कैसे पहुँचें", "v": "डोंगबेक स्टेशन (लाइन 2) के गेट नंबर 1 से 20 मिनट पैदल / बस 139, 307 या 1003 से डोंगबेकसेओम एंट्रेंस स्टॉप"}, {"k": "प्रवेश", "v": "डोंगबेकसेओम और नूरिमारू दोनों में कोई शुल्क नहीं"}, {"k": "नूरिमारू APEC हाउस", "v": "09:00–18:00"}, {"k": "सैर की दूरी", "v": "तटीय रास्ता 950 मीटर · पूरा चक्कर 30–40 मिनट"}], "tip": "सीढ़ियों की चिंता हो तो वेस्टिन चोसुन होटल के प्रवेश द्वार से नूरिमारू तक का जंगल वाला रास्ता सबसे आसान है।", "check": "सर्दियों में सूरज जल्दी डूबता है और शाम 4 बजे के बाद रास्ता अँधेरा हो जाता है। सुबह या दोपहर की शुरुआत में जाएँ।"}, {"id": "beachtrain", "cat": "travel", "chip": "नज़ारों वाली ट्रेन", "title": "हैउंडे बीच ट्रेन: समुद्र के किनारे मिपो से सोंगजोंग तक की सवारी", "sub": "सर्दियों में यह सुबह 9 से शाम 7 बजे तक चलती है और एक तरफ़ लगभग 25 मिनट लगते हैं। 65 वर्ष और उससे अधिक उम्र के यात्रियों को 20% छूट है।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["पुरानी रेल लाइन पर बनी बीच ट्रेन मिपो से चोंगसापो होते हुए सोंगजोंग तक 4.8 किमी की धीमी सवारी कराती है। एक तरफ़ लगभग 25 मिनट लगते हैं और हर घंटे लगभग तीन फेरियाँ होती हैं।", "सर्दियों (नवंबर–फ़रवरी) का समय सुबह 9 से शाम 7 बजे तक है। सूरज डूबने से पहले सवारी करनी हो तो शाम 5 बजे से पहले चढ़ें।", "एक बार की टिकट मिपो या सोंगजोंग से 10,000 वॉन और चोंगसापो से 8,000 वॉन है। दो बार की टिकट 14,000 वॉन है, और हर स्टेशन पर एक बार चढ़ने-उतरने वाली टिकट 16,000 वॉन है।", "65 वर्ष और उससे अधिक उम्र के यात्री पहचान पत्र दिखाकर 20% छूट पाते हैं — एक बार की टिकट 8,000 वॉन पड़ती है। छूट वाली टिकटें केवल मौके के टिकट काउंटर पर, और उस दिन की सीटें बची हों तभी मिलती हैं।", "खुला नज़ारा देखने के लिए समुद्र वाली तरफ़ बैठें। मिपो स्टॉप जुंगडोंग स्टेशन के गेट नंबर 7 से 15 मिनट पैदल है; सोंगजोंग स्टॉप डोंगहे लाइन के सोंगजोंग स्टेशन के गेट नंबर 2 से 12 मिनट पैदल है।"], "info": [{"k": "समय", "v": "09:00–19:00 (नवंबर–फ़रवरी)"}, {"k": "किराया", "v": "एक फेरी 10,000 वॉन (चोंगसापो 8,000 वॉन) · दो फेरी 14,000 वॉन · सभी स्टेशन 16,000 वॉन"}, {"k": "65+ छूट", "v": "65 वर्ष और उससे अधिक के लिए 20% (काउंटर पर पहचान पत्र दिखाएँ)"}, {"k": "सवारी का समय", "v": "एक तरफ़ लगभग 25 मिनट"}], "tip": "अग्रिम टिकट चार सप्ताह पहले तक खुलती हैं; उसी दिन सिर्फ़ बची सीटें बिकती हैं। सप्ताहांत में पहले से बुक करना बेहतर है।", "check": "किराया और समय नवंबर 2026 की जानकारी पर आधारित हैं। बदल सकते हैं, इसलिए सवारी से पहले हैउंडे ब्लू लाइन पार्क की सूचनाएँ देख लें।"}, {"id": "taejongdae", "cat": "travel", "chip": "बस से", "title": "तेजोंडे और ओर्युकडो: बिना कार समुद्र की चट्टानों तक", "sub": "तेजोंडे का प्रवेश और शटल बस दोनों नि:शुल्क हैं। लेकिन दानुबी पर्यटक ट्रेन सुरक्षा जाँच के कारण ठप है।", "date": "17 दिसंबर 2026", "minutes": 4, "body": ["तेजोंडे, योंगदो के दक्षिणी सिरे पर, बिना प्रवेश शुल्क है। सर्दियों में यह सुबह 5 बजे से आधी रात तक खुला रहता है।", "तटीय सड़क के चक्कर लगाने वाली दानुबी ट्रेन जुलाई 2026 से सुरक्षा जाँच के कारण बंद है और फिर शुरू होने की तारीख़ तय नहीं है। इसकी जगह बिना किराए की शटल बस बुधवार से रविवार तक सुबह 9:30 से शाम 5:30 बजे तक चलती है।", "शटल दानुबी प्लाज़ा से निकलती है और ऑब्ज़र्वेटरी, योंगदो लाइटहाउस और तेजोंगसा मंदिर होकर लौटती है। टिकट काउंटर से समय वाला बोर्डिंग पास लें (सुबह 9:10 से), किसी भी स्टॉप पर उतरें और अगली बस पकड़ें। हर फेरी भरते ही बंद हो जाती है।", "सोमवार और मंगलवार बस आराम करती है, इसलिए चक्कर पैदल लगाना होगा: पक्की सड़क पर 3.8 किमी, थोड़ी चढ़ाई-उतराई के साथ — लगभग 1 घंटा 30 मिनट रखें।", "इसे ओर्युकडो स्काईवॉक के साथ जोड़ें, जो चट्टानों से 35 मीटर ऊपर काँच का रास्ता है। यह सुबह 9 से शाम 6 बजे तक (आख़िरी प्रवेश 5:50 बजे) बिना प्रवेश शुल्क खुला रहता है, और आपको जूते पर कवर पहनना होता है। अंदर छड़ी, छाता, धूपछत्ता और सेल्फ़ी स्टिक मना हैं।"], "info": [{"k": "तेजोंडे प्रवेश", "v": "कोई शुल्क नहीं (सर्दियों में 05:00–24:00)"}, {"k": "शटल बस", "v": "बुध–रवि 09:30–17:30 · सोम और मंगल बंद · कोई शुल्क नहीं"}, {"k": "ओर्युकडो स्काईवॉक", "v": "09:00–18:00 · कोई प्रवेश शुल्क नहीं · जूता कवर ज़रूरी"}, {"k": "पूछताछ", "v": "तेजोंडे 051-405-8745"}], "tip": "बारिश या बहुत तेज़ हवा वाले दिनों में शटल बस और स्काईवॉक दोनों बंद रहते हैं। साफ़ मौसम वाला दिन चुनें।", "check": "ट्रेन कब से फिर चलेगी और शटल का समय दिसंबर 2026 की जानकारी पर आधारित है। जाने से पहले 051-405-8745 पर फ़ोन करके पक्का कर लें।"}, {"id": "maritime", "cat": "travel", "chip": "बरसात के दिन की योजना", "title": "बरसात का दिन: राष्ट्रीय समुद्री संग्रहालय, स्थायी प्रदर्शनी नि:शुल्क", "sub": "जहाज़, समुद्र की कहानियाँ और तीसरी मंज़िल पर एक्वेरियम, सब एक ही छत के नीचे। सिर्फ़ सोमवार बंद।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["योंगदो पर स्थित राष्ट्रीय समुद्री संग्रहालय जहाज़, नौवहन, समुद्री जीवन और ध्रुवीय खोज को एक ही इमारत में लाता है। स्थायी प्रदर्शनी और तीसरी मंज़िल का एक्वेरियम नि:शुल्क हैं।", "मंगलवार से शुक्रवार तक यह सुबह 9 से शाम 6 बजे तक खुला रहता है; शनिवार, रविवार और सार्वजनिक छुट्टियों में शाम 7 बजे तक। आख़िरी प्रवेश बंद होने से 30 मिनट पहले तक है।", "हर सोमवार बंद रहता है — अगर सोमवार छुट्टी हो तो अगले कार्यदिवस को बंद रहेगा।", "विशेष प्रदर्शनी “ब्लू हार्ट, मैंग्रोव” (Blue Heart, Mangrove) अभी बिना शुल्क चल रही है, 27 जून 2027 तक।", "4D थिएटर का अलग शुल्क है और टिकट सिर्फ़ उसी दिन मौके पर मिलती है। 100 सेमी से कम लंबे बच्चे अंदर नहीं जा सकते।"], "info": [{"k": "कैसे पहुँचें", "v": "नाम्पो स्टेशन (लाइन 1) से बस 186 या 66 में बदलकर राष्ट्रीय समुद्री संग्रहालय स्टॉप"}, {"k": "समय", "v": "मंगल–शुक्र 09:00–18:00 / शनि, रवि और छुट्टियाँ 09:00–19:00"}, {"k": "बंद", "v": "सोमवार (सोमवार छुट्टी हो तो अगला कार्यदिवस)"}, {"k": "प्रवेश", "v": "स्थायी प्रदर्शनी और एक्वेरियम: कोई शुल्क नहीं"}, {"k": "पूछताछ", "v": "051-309-1900"}], "tip": "संग्रहालय की वेबसाइट 28 दिसंबर तक बंद है। गतिविधियों की बुकिंग के लिए फ़ोन तेज़ रास्ता है।", "check": "कुछ स्रोतों में 4D थिएटर 4,000 वॉन लिखा है। टिकट खरीदने से पहले काउंटर पर पूछ लें।"}, {"id": "lucce", "cat": "festival", "chip": "आसपास का आयोजन", "title": "तीसरा मिल्लाक लुच्चे फ़ेस्टा: 10 जनवरी तक कैमेलिया की रोशनी", "sub": "मिल्लाक वॉटरफ़्रंट पार्क कैमेलिया आकार की रोशनी वाली मूर्तियों से भरा हुआ है। कोई प्रवेश शुल्क नहीं, और ग्वांगानदेग्यो पुल बिल्कुल पास में।", "date": "17 दिसंबर 2026", "minutes": 2, "body": ["तीसरा मिल्लाक लुच्चे फ़ेस्टा सुयोंग-गु के मिल्लाक वॉटरफ़्रंट पार्क में 14 नवंबर 2026 से 10 जनवरी 2027 तक चल रहा है।", "इस साल का थीम “कैमेलिया खिले हुए” है। कैमेलिया के आकार की रोशनी वाली मूर्तियाँ पूरे पार्क में फैली हैं, और ठीक पीछे ग्वांगानदेग्यो पुल ऊँचा उठा हुआ है।", "कोई प्रवेश शुल्क नहीं। पार्क 24 घंटे खुला रहता है, इसलिए आप कभी भी अंदर जाकर टहल सकते हैं — पर रोशनी अँधेरे होने पर ही अच्छी दिखती है। रोज शाम 6 बजे जलती है और रात 11:30 बजे बुझती है।", "मौके का नक़्शा बोर्ड रोशनी को आठ ज़ोन में बाँटता है: लाइटहाउस द्वीप का प्रवेश द्वार, वहाँ का कैमेलिया सुरंग, कैमेलिया छाया पथ, कैमेलिया फूलों का मैदान, दो फ़ेस्टिवल गेट, कैमेलिया लाइटहाउस और कैमेलिया गाँव।", "अंदर जाने पर प्रवेश मेहराब से कैमेलिया के फूलों जैसा रोशनी का सुरंग शुरू होता है, और रास्ते में क्रिसमस ट्री हाउस तथा कैमेलिया मैस्कॉट लगे हैं। ग्वांगानदेग्यो पुल की ओर जाने वाले रास्ते पर “मिल्लाक विंटर मार्केट” के स्टॉल क़तार में लगे हैं।", "स्टॉल शाम 5 बजे खुलते हैं और रात 11:30 बजे बंद होते हैं। सोमवार से गुरुवार तक ये हर आगंतुक के लिए खुला गर्म शेड होते हैं; शुक्रवार से रविवार तक विक्रेताओं का बाज़ार बन जाते हैं।", "तट के सहारे लगभग 10 मिनट और चलकर ग्वांगाली बीच पहुँचें — एक ही सैर में दोनों देख लें।"], "photos": [{"src": "../assets/images/millak-2026-12/feel-the-light-gwangandaegyo.jpg", "alt": "2026 विंटर ऑफ़ द ईयर लिखी रोशनी की इंस्टॉलेशन और पीछे जगमगाता ग्वांगानदेग्यो पुल", "cap": "“2026 विंटर ऑफ़ द ईयर”। इसके ठीक पीछे ग्वांगानदेग्यो पुल चमक रहा है — तस्वीर के लिए लोकप्रिय जगह।"}, {"src": "../assets/images/millak-2026-12/camellia-tunnel.jpg", "alt": "लाल और हरे कैमेलिया आकार की रोशनी वाली मूर्तियों से बनी छत वाला रास्ता", "cap": "कैमेलिया के फूलों और पत्तियों की छत वाला रास्ता। चलते हुए ऊपर देखिए — पूरी छत खिली हुई है।"}, {"src": "../assets/images/millak-2026-12/blossom-swing-photo-zone.jpg", "alt": "घास पर जगमगाता कैमेलिया का पेड़, फूलों का झूला और गुलाबी छत", "cap": "घास पर रोशन कैमेलिया का पेड़ और फूलों का झूला। पीछे की गुलाबी छत भी तस्वीर के लिए अच्छी जगह है।"}, {"src": "../assets/images/millak-2026-12/gwangandaegyo-santa-night.jpg", "alt": "क्रिसमस की रोशनी में ग्वांगानदेग्यो पुल, पुल पर छाया सांता की स्ले और MILLAK का साइन", "cap": "क्रिसमस की रोशनी में ग्वांगानदेग्यो पुल, पुल पर सांता की स्ले का चित्र और पानी के किनारे MILLAK का साइन।"}], "info": [{"k": "तारीख़ें", "v": "14 नवंबर 2026 – 10 जनवरी 2027"}, {"k": "जगह", "v": "मिल्लाक वॉटरफ़्रंट पार्क, सुयोंग-गु"}, {"k": "रोशनी का समय", "v": "रोज 18:00–23:30"}, {"k": "प्रवेश", "v": "कोई नहीं"}, {"k": "स्टॉल का समय", "v": "रोज 17:00–23:30 (सोम–गुरु: गर्म शेड / शुक्र–रवि: विक्रेताओं का बाज़ार)"}, {"k": "कैसे पहुँचें", "v": "ग्वांगान स्टेशन (लाइन 2) के गेट नंबर 3 से 20 मिनट पैदल / बस 41, 83-1, 210"}], "tip": "शाम 5:30 बजे के आसपास पहुँचें, स्टॉल देखें और 6 बजे एक साथ रोशनी जलने का नज़ारा लें। ठंडी शाम में सोमवार से गुरुवार तक चलने वाला गर्म शेड तापने के लिए अच्छी जगह है।", "check": "रोशनी का समय (18:00–23:30) और आठ ज़ोन मौके के नक़्शा बोर्ड से लिए हैं। कुछ रातों में रोशनी जल्दी बुझ सकती है, इसलिए देर से जा रहे हों तो थोड़ा समय ज़्यादा रखें।"}, {"id": "haeundae-light", "cat": "festival", "chip": "10 जनवरी तक", "title": "13वाँ हैउंडे लाइट फ़ेस्टिवल: हैउंडे समुद्र के नीचे डूबता है", "sub": "हैउंडे बीच और गुनाम-रो “Deep Dive Haeundae” थीम के साथ जगमगाते हैं। कोई प्रवेश शुल्क नहीं।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["13वाँ हैउंडे लाइट फ़ेस्टिवल 28 नवंबर 2026 से 10 जनवरी 2027 तक हैउंडे स्क्वायर (गुनाम-रो) और हैउंडे बीच के आसपास चल रहा है।", "इस साल का थीम “Deep Dive Haeundae — समुद्र के नीचे एक और दुनिया” है। महासागर, यात्राओं और गहरे समुद्र को दिखाती रोशनी वाली मूर्तियाँ और वीडियो कृतियाँ रेत और सड़कों पर सजी हैं।", "रोशनी रोज शाम 6 से रात 11 बजे तक जलती है, और कोई प्रवेश शुल्क नहीं है।", "रोशनी हैउंडे मार्केट और ओंचियोन-गिल के इलाक़े तक फैली है। बस गुनाम-रो पर धीरे-धीरे चलते जाइए।", "मेट्रो लाइन 2 से हैउंडे स्टेशन जाएँ और गुनाम-रो की ओर चलें — रोशनी वहीं से शुरू हो जाती है।"], "info": [{"k": "तारीख़ें", "v": "28 नवंबर 2026 – 10 जनवरी 2027"}, {"k": "जगह", "v": "हैउंडे स्क्वायर (गुनाम-रो) और हैउंडे बीच का इलाक़ा"}, {"k": "रोशनी का समय", "v": "18:00–23:00"}, {"k": "प्रवेश", "v": "कोई नहीं"}], "tip": "समुद्र की हवा तेज़ है, इसलिए स्कार्फ़ और दस्ताने साथ रखें और रेत पर ऐसे जूते पहनें जिनकी पकड़ अच्छी हो।", "check": "25 दिसंबर को बर्फ़ वाले एक कार्यक्रम का ज़िक्र है। संचालन की जानकारी के लिए हैउंडे-गु की सूचनाएँ देखें।"}, {"id": "gwangbok", "cat": "festival", "chip": "पुराने शहर का महोत्सव", "title": "ग्वांगबोक-रो विंटर लाइट ट्री फ़ेस्टिवल: 31 जनवरी तक हर शाम", "sub": "विशाल पेड़ और सड़क की रोशनी शाम 5:30 से रात 10:30 बजे तक जलती है। नाम्पो स्टेशन का गेट नंबर 3 लें।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["2026 ग्वांगबोक-रो विंटर लाइट ट्री फ़ेस्टिवल, जो बुसान के पुराने शहर की सर्दियों की परंपरा है, 4 दिसंबर 2026 से 31 जनवरी 2027 तक चलता है।", "यह जुंग-गु की ग्वांगबोक-रो और ग्वांगबोक जुंगांग-रो के साथ लगता है। एक विशाल क्रिसमस ट्री, सड़क की रोशनी और रोशनी वाली मूर्तियाँ रास्ते भर पाँच थीम में सजी हैं।", "रोशनी रोज शाम 5:30 से रात 10:30 बजे तक जलती है। यह सड़क पर चलने वाला महोत्सव है, इसलिए टिकट की ज़रूरत नहीं।", "24 और 25 दिसंबर को सांता ग्वांगबोक-रो पर टहलते हैं, और 25–26 दिसंबर को पेड़ सजाने के सामान बनाने की कार्यशालाएँ होती हैं। कार्यशालाओं के लिए पहले पंजीकरण ज़रूरी है।", "ऊपर की ओर सानबोकडोरो पर एक अलग “सानबोकडोरो लाइट स्ट्रीट” है, जो शहर के बीचों-बीच से बिल्कुल अलग, तारों भरी सैर कराती है।"], "info": [{"k": "तारीख़ें", "v": "4 दिसंबर 2026 – 31 जनवरी 2027"}, {"k": "जगह", "v": "ग्वांगबोक-रो और ग्वांगबोक जुंगांग-रो, जुंग-गु"}, {"k": "रोशनी का समय", "v": "17:30–22:30"}, {"k": "प्रवेश", "v": "कोई नहीं"}, {"k": "कैसे पहुँचें", "v": "नाम्पो स्टेशन (लाइन 1) का गेट नंबर 3"}], "tip": "ग्वांगबोक-रो का बीच वाला हिस्सा ज़्यादातर समतल है — सिर्फ़ वहीं चल लें तो सारे पेड़ दिख जाते हैं।", "check": "कार्यशालाओं के लिए पहले बुकिंग ज़रूरी है और सीटें सीमित हैं। जुंग-गु कार्यालय के संस्कृति और पर्यटन विभाग से 051-600-4085 पर पूछें।"}, {"id": "drone", "cat": "festival", "chip": "शनिवार की शाम", "title": "ग्वांगाली ड्रोन शो: दिसंबर में तीन और प्रस्तुतियाँ", "sub": "19 और 26 दिसंबर को शाम 7 और 9 बजे, साथ में 31 दिसंबर को रात 11:50 बजे काउंटडाउन शो।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["ग्वांगाली M ड्रोन × लेज़र शो पूरी सर्दियों में हर शनिवार शाम 7 और 9 बजे दो बार होता है, जिसमें 1,100 ड्रोन ग्वांगाली के रात के आकाश में चित्र बनाते हैं।", "19 दिसंबर को “Anpanman’s Winter Bread School in Gwangalli” में ड्रोन और लेज़र एक साथ होंगे।", "26 दिसंबर को “Santa and Friends: Mission Clear!” सिर्फ़ ड्रोन की रोशनी से होगा।", "31 दिसंबर अलग है। रात 11:50 बजे, सिर्फ़ एक बार, 3,000 ड्रोन और लेज़र “2027 Countdown” शो के साथ नए साल का स्वागत करेंगे। शाम 7 या 9 बजे पहुँचने से यह शो नहीं दिखेगा।", "देखने के लिए कोई शुल्क नहीं। ग्वांगाली बीच या तटीय सड़क पर कहीं से भी देख सकते हैं।"], "info": [{"k": "बाक़ी तारीख़ें", "v": "19 दिसंबर (शनि) और 26 दिसंबर (शनि) 19:00, 21:00 / 31 दिसंबर (गुरु) 23:50"}, {"k": "जगह", "v": "ग्वांगाली बीच के आसपास"}, {"k": "प्रवेश", "v": "कोई नहीं"}], "tip": "बीच के दोनों सिरों पर भीड़ सबसे कम होती है — पर हवा रोकने को कोई इमारत न होने से वहाँ ज़्यादा ठंड लगती है।", "check": "बारिश, तेज़ हवा या नेटवर्क की गड़बड़ी के कारण शो एक दिन पहले या उसी दिन रद्द हो सकता है — 5 दिसंबर का शो रद्द हुआ था। निकलने से पहले ग्वांगाली M ड्रोन लाइट शो की वेबसाइट देखें।"}, {"id": "xmas", "cat": "festival", "chip": "टिकट · पहले बुक करें", "title": "क्रिसमस विलेज बुसान 2026: इस साल टिकट वाला आयोजन", "sub": "बुसान सिनेमा सेंटर का खुला मैदान सांता के गाँव में बदल जाता है, 25 दिसंबर तक। टिकट 5,900 वॉन से।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["क्रिसमस विलेज बुसान 2026 ने सेंटम सिटी में बुसान सिनेमा सेंटर के खुले मैदान में 26 नवंबर से 25 दिसंबर 2026 तक जगह ले ली है।", "यहाँ विशाल क्रिसमस ट्री, फ़ोटो स्पॉट, खाना, हाथ से करने वाली गतिविधियाँ और प्रस्तुतियाँ हैं।", "इस साल पूरा आयोजन टिकट वाला है और पहले बुक करना ज़रूरी है: कार्यदिवस और सप्ताहांत के दिन में 5,900 वॉन, सप्ताहांत की शाम को 7,900 वॉन, और 24–25 दिसंबर को 14,900 वॉन।", "कार्यदिवस में शाम 4 से रात 10 बजे तक; सप्ताहांत में सुबह 11 से रात 10 बजे तक।", "गेट पर खरीदने से हर टिकट 2,000 वॉन महँगी पड़ती है। मार्केट चांगगो की वेबसाइट या YES24 टिकट से बुक करें।"], "info": [{"k": "तारीख़ें", "v": "26 नवंबर – 25 दिसंबर 2026"}, {"k": "जगह", "v": "खुला मैदान, बुसान सिनेमा सेंटर (सेंटम सिटी)"}, {"k": "टिकट", "v": "5,900 – 14,900 वॉन"}, {"k": "समय", "v": "कार्यदिवस 16:00–22:00 / सप्ताहांत 11:00–22:00"}], "tip": "20 दिसंबर तक सिर्फ़ गुरुवार से रविवार खुला है; 21 से 25 दिसंबर तक हर दिन खुलेगा।", "check": "क़ीमतें, समय और खुलने के दिन बुकिंग साइट के हिसाब से अलग हो सकते हैं। खरीदने से पहले बुकिंग पेज पर तारीख़ और समय देख लें।"}, {"id": "other-lights", "cat": "festival", "chip": "और भी मोहल्ले की रोशनी", "title": "सोम्योन और ओंचियोनचियोन भी सर्दियों में जगमगाते हैं", "sub": "सोम्योन लाइट फ़ेस्टिवल 14 फ़रवरी तक चलता है; ओंचियोनचियोन लाइट फ़ेस्टिवल 18 दिसंबर से 10 फ़रवरी तक।", "date": "17 दिसंबर 2026", "minutes": 2, "body": ["सोम्योन लाइट फ़ेस्टिवल 14 फ़रवरी 2027 तक चलता है, जिसकी रोशनी सोम्योन के आसपास टहलते हुए देखी जा सकती है।", "चौथा ओंचियोनचियोन लाइट फ़ेस्टिवल 18 दिसंबर 2026 से 10 फ़रवरी 2027 तक, मेट्रो के डोंगने स्टेशन के गेट नंबर 4 के नीचे बहने वाली ओंचियोनचियोन धारा के किनारे चलता है।", "दोनों ऐसे महोत्सव हैं जिन्हें चलते हुए देखा जाता है। रोशनी के विस्तृत समय और कार्यक्रम के लिए ज़िला कार्यालय की सूचनाएँ देखें।"], "info": [{"k": "सोम्योन लाइट फ़ेस्टिवल", "v": "14 फ़रवरी 2027 तक"}, {"k": "ओंचियोनचियोन लाइट फ़ेस्टिवल", "v": "18 दिसंबर 2026 – 10 फ़रवरी 2027, डोंगने स्टेशन के गेट नंबर 4 के नीचे"}], "tip": "धारा के किनारे का रास्ता समतल और चलने में आसान है। रात में कुछ हिस्से अँधेरे रहते हैं, इसलिए छोटी टॉर्च साथ रखें।", "check": "दोनों महोत्सवों का समय और प्रवेश शुल्क आधिकारिक सूचनाओं में पक्का नहीं हुआ। जाने से पहले बुसान शहर या ज़िले की वेबसाइट देखें।"}, {"id": "changwon-snow", "cat": "festival", "chip": "चांगवॉन, ग्योंगनाम · 31 दिसंबर तक", "title": "चांगडोंग स्नो फ़्लावर फ़ेस्टिवल: 31 दिसंबर तक शाम की बर्फ़", "sub": "मासान में चांगडोंग चौराहे पर हर घंटे ठीक समय पर 15 मिनट कृत्रिम बर्फ़ गिरती है। कोई प्रवेश शुल्क नहीं, और चांगवॉन लाइट स्ट्रीट 28 फ़रवरी तक चलती है।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["सातवाँ चांगडोंग स्नो फ़्लावर फ़ेस्टिवल ग्योंगनाम के चांगवॉन में मासानहाप्पो-गु के चांगडोंग चौराहे के आसपास 31 दिसंबर तक चल रहा है। हर साल चांगडोंग की सड़कें बर्फ़ के फूलों, सर्दियों की रोशनी और मूर्तियों से सजती हैं।", "संचालन वाले दिनों में शाम 6 से रात 9 बजे तक हर घंटे ठीक समय पर 15 मिनट कृत्रिम बर्फ़ गिरती है। क्रिसमस ईव, गुरुवार 24 दिसंबर को भी बर्फ़ गिरती है; बाक़ी सिर्फ़ शुक्रवार, शनिवार और रविवार। कार्यदिवस पर आपको सिर्फ़ रोशनी और मूर्तियाँ दिखेंगी।", "17 दिसंबर तक बर्फ़ वाले बाक़ी दिन हैं 18, 19 और 20 दिसंबर; 24, 25, 26 और 27 दिसंबर; तथा 31 दिसंबर।", "कोई प्रवेश शुल्क नहीं। चांगवॉन की लाइट स्ट्रीट भी 28 फ़रवरी 2027 तक चलती है, जिसमें चांगवॉन, मासान और जिनहे के सात शहर-केंद्र ठिकानों पर सर्दियों की रोशनी है — जिनमें मासान ओडोंग-डोंग सांस्कृतिक चौक, बुलजोंग स्ट्रीट और चांगडोंग सांगसांग-गिल शामिल हैं।", "चांगडोंग छोटी सड़कों का ज़्यादातर समतल जाल है, चलने में आसान। आयोजन स्थल के पास सार्वजनिक पार्किंग का उपयोग करें; सही जगह के लिए मौके के संकेत देखें।"], "info": [{"k": "तारीख़ें", "v": "30 अक्टूबर – 31 दिसंबर 2026 (बर्फ़ शुक्र, शनि, रवि और क्रिसमस ईव)"}, {"k": "समय", "v": "18:00–21:00, हर घंटे ठीक समय पर 15 मिनट"}, {"k": "जगह", "v": "चांगडोंग चौराहे के आसपास, मासानहाप्पो-गु, चांगवॉन"}, {"k": "प्रवेश", "v": "कोई नहीं (सड़क का आयोजन)"}, {"k": "चांगवॉन लाइट स्ट्रीट", "v": "30 अक्टूबर 2026 – 28 फ़रवरी 2027, चांगवॉन, मासान और जिनहे के सात शहर-केंद्र ठिकाने"}, {"k": "पूछताछ", "v": "चांगवॉन विशेष नगर क्षेत्रीय अर्थव्यवस्था विभाग 055-225-3222"}], "tip": "ठीक शाम 7 बजे का लक्ष्य रखें — 6 बजे आकाश अभी उजला रहता है और बर्फ़ ठीक से नहीं दिखती। समय से 10 मिनट पहले जगह ख़ाली कर लें।", "check": "ख़राब मौसम में बर्फ़ के प्रभाव बदले जा सकते हैं। जाने से पहले चांगवॉन शहर की सूचनाएँ देखें या 055-225-3222 पर फ़ोन करें। चांगवॉन लाइट स्ट्रीट का कोई आधिकारिक समय नहीं मिला।"}, {"id": "geoje-fireworks", "cat": "festival", "chip": "जियोजे, ग्योंगनाम · सिर्फ़ क्रिसमस के दिन", "title": "जियोजे जांगसुंगपो नए साल की पूर्व संध्या की आतिशबाज़ी: इस साल क्रिसमस के दिन", "sub": "मेरेडिथ विक्ट्री के आगमन की वर्षगाँठ के साथ जुड़ी है। शाम 7 बजे ड्रोन शो, 7:20 पर आतिशबाज़ी। आमतौर पर 31 दिसंबर — इस साल 25 दिसंबर।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["जांगसुंगपो बंदरगाह की साल के अंत की आतिशबाज़ी, जो हर साल 31 दिसंबर को ग्योंगनाम के जियोजे में होती है, इस साल क्रिसमस के दिन, शुक्रवार 25 दिसंबर को है। जियोजे शहर इसे मेरेडिथ विक्ट्री के आगमन के आयोजन “जियोजे, क्रिसमस का चमत्कार” के साथ जोड़ता है, जो इस साल हुंगनाम निकासी स्मारक पार्क के खुलने के उपलक्ष्य में दोपहर 2 बजे से रात 8:30 बजे तक चलेगा।", "जगह हुंगनाम निकासी स्मारक पार्क और जांगसुंगपो बंदरगाह वॉटरफ़्रंट पार्क के आसपास है। दिन में शरणार्थी गाँव और शरणार्थी बाज़ार होते हैं, और संगीत अभिनेता जियोंग योंग-जू वाला नया म्यूज़िकल “मिरैकल क्रिसमस” मंच पर आता है।", "शाम 7 बजे स्मारक पार्क के मैदान में 1,000 ड्रोन प्रस्तुति देते हैं; शाम 7:20 बजे जांगसुंगपो बंदरगाह वॉटरफ़्रंट पार्क में हनवा ओशन के साथ साल के अंत की आतिशबाज़ी होती है।", "स्मारक भवन की पहली मंज़िल पर पुराने जांगसुंगपो की तस्वीरों की प्रदर्शनी “जांगसुंगपो, समय को याद करते हुए” 31 दिसंबर तक चलती है।", "यह क्रिसमस 1950 में जांगसुंगपो बंदरगाह पर लगभग 14,000 शरणार्थियों को लेकर पहुँचे जहाज़ SS मेरेडिथ विक्ट्री के आगमन का सम्मान भी करता है। सभी — स्थानीय और यात्री, दोनों — स्वागत हैं।"], "info": [{"k": "तारीख़ और समय", "v": "25 दिसंबर 2026 (शुक्र) 14:00–20:30"}, {"k": "जगह", "v": "हुंगनाम निकासी स्मारक पार्क और जांगसुंगपो बंदरगाह वॉटरफ़्रंट पार्क, जियोजे"}, {"k": "ड्रोन शो", "v": "19:00, स्मारक पार्क का मैदान (1,000 ड्रोन)"}, {"k": "आतिशबाज़ी", "v": "19:20, जांगसुंगपो बंदरगाह वॉटरफ़्रंट पार्क"}, {"k": "फ़ोटो प्रदर्शनी", "v": "स्मारक भवन की पहली मंज़िल, 31 दिसंबर तक"}, {"k": "पूछताछ", "v": "जियोजे शहर 055-639-3000"}], "tip": "ड्रोन शो और आतिशबाज़ी में सिर्फ़ 20 मिनट का अंतर है, इसलिए दोनों के बीच पहुँचना मुश्किल है। आतिशबाज़ी देखनी हो तो शुरू से ही जांगसुंगपो बंदरगाह वॉटरफ़्रंट पार्क में जगह बना लें। सूरज डूबने के बाद समुद्र की हवा ठंडी है — स्कार्फ़ और दस्ताने साथ रखें।", "check": "कुछ सार्वजनिक डेटा में अब भी 31 दिसंबर लिखा है, पर जियोजे शहर की 4, 12 और 16 दिसंबर की विज्ञप्तियों में 25 दिसंबर ही है। प्रवेश शुल्क का ज़िक्र नहीं मिला। बारिश या तेज़ हवा से शो बदल या रद्द हो सकते हैं।"}, {"id": "goseong-light", "cat": "festival", "chip": "गोसोंग, ग्योंगनाम · 31 जनवरी तक", "title": "गोसोंग डोंगवे प्लाज़ा का क्रिसमस ट्री: 31 जनवरी तक रोशनी", "sub": "गोसोंग क़स्बे के डोंगवे प्लाज़ा में क्रिसमस ट्री, रोशनी वाली मूर्तियाँ और फ़ोटो स्पॉट — शहर के बीच में, दांघांगपो में नहीं।", "date": "17 दिसंबर 2026", "minutes": 2, "body": ["ग्योंगनाम के गोसोंग-गुन में गोसोंग-एउप के डोंगवे प्लाज़ा (डोंगवे चौराहा) पर क्रिसमस ट्री, रोशनी वाली मूर्तियाँ और फ़ोटो स्पॉट लगे हैं। गोसोंग ज़िला इस प्रदर्शन को सार्वजनिक डेटा में “रोशनी के ज़रिए मिलता सांस्कृतिक उत्सव” लिखता है, जो 25 नवंबर 2026 से 31 जनवरी 2027 तक चलता है।", "ट्री की रोशनी जलाने का समारोह 25 नवंबर को शाम 6:30 बजे हुआ; तब से यह अँधेरे के बाद का खुला प्रदर्शन है। यह गोसोंग की सर्दियों की परंपरा है जो 2017 में शुरू हुई।", "एक बात ध्यान रखें — जगह: यह रोशनी का प्रदर्शन गोसोंग क़स्बे के बीच डोंगवे प्लाज़ा में है, दांघांगपो में नहीं। अच्छी योजना यह है कि दिन में दांघांगपो पर्यटन स्थल का सर्दियों का कार्यक्रम देखें (सुबह 9 से शाम 5 बजे, आख़िरी प्रवेश 4 बजे, 27 दिसंबर तक), फिर शाम को रोशनी के लिए डोंगवे प्लाज़ा पहुँचें। दांघांगपो पर्यटन स्थल सोमवार को बंद रहता है।"], "info": [{"k": "तारीख़ें", "v": "25 नवंबर 2026 – 31 जनवरी 2027"}, {"k": "जगह", "v": "डोंगवे प्लाज़ा (डोंगवे चौराहा), गोसोंग-एउप, गोसोंग-गुन"}, {"k": "रोशनी समारोह", "v": "25 नवंबर 2026, 18:30 (हो चुका)"}, {"k": "दिन का विकल्प", "v": "दांघांगपो पर्यटन स्थल सर्दी का मौसम 5–27 दिसंबर, 09:00–17:00 (सोमवार बंद)"}, {"k": "पूछताछ", "v": "दांघांगपो पर्यटन स्थल 055-670-7400"}], "tip": "डोंगवे प्लाज़ा शहर के बीच में है, आसपास ढेरों रेस्टोरेंट और दुकानें हैं। रोशनी का आधिकारिक समय नहीं लिखा है — सूरज डूबने के बाद शाम 6 से 8 बजे के बीच जाएँ।", "check": "रोज की रोशनी का समय और प्रवेश शुल्क आधिकारिक सामग्री में नहीं लिखे हैं। गोसोंग ज़िला या गोसोंग संस्कृति और पर्यटन फ़ाउंडेशन की वेबसाइट एक बार और देख लें।"}, {"id": "newyear-busan", "cat": "festival", "chip": "डोंग-गु, बुसान · 1 जनवरी की भोर", "title": "2027 का पहला सूर्योदय डोंग-गु बुखांग वॉटरफ़्रंट पार्क में", "sub": "सूर्योदय कार्यक्रम 1 जनवरी को सुबह 6:30 बजे बुखांग वॉटरफ़्रंट पार्क के व्यूइंग डेक पर शुरू होता है — ढोल, पॉप ओपेरा और पहला सूर्योदय।", "date": "17 दिसंबर 2026", "minutes": 2, "body": ["बुसान का डोंग-गु अपनी 70वीं वर्षगाँठ “2027 डोंग-गु बुखांग, नए साल की शुरुआत” सूर्योदय कार्यक्रम से मनाता है, जो शुक्रवार 1 जनवरी 2027 को सुबह 6:30 बजे से बुखांग वॉटरफ़्रंट पार्क के व्यूइंग डेक पर है।", "सूर्योदय सुबह 7:32 बजे अपेक्षित है। कार्यक्रम की शुरुआत मीडिया ड्रम प्रस्तुति से होती है, फिर पॉप ओपेरा, नववर्ष की शुभकामनाएँ, सूर्योदय काउंटडाउन और फिर सूर्योदय।", "360 डिग्री फ़ोटो बूथ, राशि के अनुसार भविष्यफल की गतिविधियाँ, गर्म चाय और फ़ूड ट्रक भी होंगे। डोंग-गु के निवासियों के अलावा बुसान का कोई भी व्यक्ति स्वागत योग्य है।", "नए साल के दिन का भोर है और तापमान कम है। टोपी, दस्ताने और हैंड वार्मर साथ रखें — कंबल भी काम आएगा, क्योंकि सूर्योदय से पहले हवा रोकने के लिए बहुत कम आड़ है।"], "info": [{"k": "तारीख़ और समय", "v": "1 जनवरी 2027 (शुक्र) 06:30 (सूर्योदय 07:32)"}, {"k": "जगह", "v": "व्यूइंग डेक, बुखांग वॉटरफ़्रंट पार्क, डोंग-गु, बुसान"}, {"k": "कौन शामिल हो", "v": "बुसान का हर व्यक्ति, डोंग-गु के निवासी भी"}, {"k": "कार्यक्रम", "v": "मीडिया ड्रम, पॉप ओपेरा, कामनाएँ, सूर्योदय काउंटडाउन, फ़ोटो बूथ, चाय"}], "tip": "सुबह 7:32 के सूर्योदय से लगभग 30 मिनट पहले पहुँचें, तो ड्रम प्रस्तुति और पॉप ओपेरा शुरू से देख पाएँगे।", "check": "समय और कार्यक्रम बदल सकते हैं। जाने से पहले डोंग-गु कार्यालय की सूचनाएँ देखें।"}, {"id": "newyear-gyeongnam", "cat": "festival", "chip": "तोंगयोंग और नामहे, ग्योंगनाम · 1 जनवरी", "title": "नए साल की सुबह तोंगयोंग यी सून-सिन पार्क और नामहे संगजू बीच में", "sub": "तोंगयोंग का सूर्योदय कार्यक्रम 1 जनवरी को सुबह 6 बजे यी सून-सिन पार्क में शुरू होता है; नामहे 31 दिसंबर को सूर्यास्त की आतिशबाज़ी और फिर 1 जनवरी को संगजू बीच पर सूर्योदय करता है।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["ग्योंगनाम का तोंगयोंग 1 जनवरी 2027, शुक्रवार को सुबह 6 से 8:20 बजे तक जोंगन्यांग-डोंग के यी सून-सिन पार्क में सूर्योदय कार्यक्रम रखता है। कामनाओं की पर्चियाँ लिखकर टाँगना, एलईडी कामना दीप जलाना, सूर्योदय के लिए ढोल बजाना और सूर्योदय देखना — एक के बाद एक होता है।", "तोंगयोंग का यी सून-सिन पार्क खुले समुद्र की ओर मुँह किए है। 1,100 मीटर का सुलभ बोर्डवॉक और 17 सुलभ पार्किंग स्थान व्हीलचेयर और धीमे चलने वालों के लिए आरामदायक हैं।", "नामहे-गुन 23वाँ संगजू सूर्यास्त और सूर्योदय महोत्सव (म्यूल मछली महोत्सव के साथ) गुरुवार 31 दिसंबर से शुक्रवार 1 जनवरी 2027 तक संगजू ऊनमोरे बीच के आसपास रखता है। 31 दिसंबर को दोपहर 4 बजे से प्रस्तुतियाँ शुरू होती हैं, आधी रात को आतिशबाज़ी नए साल का स्वागत करती है, और 1 जनवरी को संगजू समुद्री मनोरंजन स्टेशन और बाँध के आसपास सूर्योदय कार्यक्रम होता है।", "उस दिन नामहे के संगजू में सूर्योदय लगभग 7:36 बजे अपेक्षित है। महोत्सव के दौरान म्यूल मछली का सूप, म्यूल मछली का पैनकेक, म्यूल मछली का साशिमी और नामहे की खास चीज़ें बेचने वाले स्टॉल खुलते हैं, और लगभग 200 कारों की पार्किंग है।", "तोंगयोंग में तोंगयोंग केबल कार 31 दिसंबर और 1 जनवरी को सूर्यास्त और सूर्योदय की विशेष सवारियाँ चलाती है। 1 जनवरी को टिकट सुबह 5:30 बजे से बिकते हैं और केबल कार सुबह 6 बजे से चलती है।"], "info": [{"k": "तोंगयोंग सूर्योदय", "v": "1 जनवरी 2027, 06:00–08:20, यी सून-सिन पार्क, जोंगन्यांग-डोंग"}, {"k": "नामहे महोत्सव", "v": "31 दिसंबर 2026, 16:00 – 1 जनवरी 2027, संगजू बीच के आसपास"}, {"k": "नामहे सूर्योदय", "v": "1 जनवरी को लगभग 07:36 अपेक्षित"}, {"k": "तोंगयोंग केबल कार", "v": "31 दिसंबर और 1 जनवरी विशेष सवारी / 1 जनवरी टिकट 05:30, चलेगी 06:00"}, {"k": "प्रवेश", "v": "खुले आयोजन; दोनों में प्रवेश शुल्क का ज़िक्र नहीं"}], "tip": "तोंगयोंग बुसान से कार से एक घंटे से ज़्यादा दूर है। सूरज उगने से पहले निकलना भारी लगे तो 31 दिसंबर की शाम से शुरू होने वाले नामहे संगजू महोत्सव को एक दिन की सैर बना लें।", "check": "केबल कार की विशेष सवारियाँ मौसम और संचालन पर निर्भर हैं — जाने से पहले तोंगयोंग पर्यटन विकास निगम की सूचनाएँ देखें। तोंगयोंग और नामहे सूर्योदय आयोजनों का विस्तृत समय शहर या ज़िले की सूचनाओं से पक्का करें।"}, {"id": "haman-persimmon", "cat": "festival", "chip": "हामान, ग्योंगनाम · 15–17 जनवरी", "title": "16वाँ हामान ख़ुरमा महोत्सव: हामान जिमनैज़ियम में तीन दिन", "sub": "15–17 जनवरी 2027। ख़ुरमा की सीधी बिक्री का बाज़ार रोज सुबह 11 से शाम 5 बजे तक; ख़ुरमा चाय का स्वाद और हस्तशिल्प गतिविधियाँ नि:शुल्क।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["ग्योंगनाम का हामान-गुन 16वाँ हामान ख़ुरमा महोत्सव शुक्रवार 15 जनवरी से रविवार 17 जनवरी 2027 तक हामान जिमनैज़ियम के आसपास रखता है। आयोजक हामान ख़ुरमा महोत्सव समिति है, और थीम है “ख़ुरमा से प्यार, हामान से प्यार!”", "इनडोर स्थल पर लगभग 30 स्थानीय फ़ार्म रोज सुबह 11 से शाम 5 बजे तक ख़ुरमा सीधे बेचते हैं। साथ में ख़ुरमा चाय का स्वाद, बिना शुल्क लकड़ी का हस्तशिल्प और कंगन बनाने की कार्यशालाएँ, तथा फ़ूड ट्रक होते हैं। सामग्री ख़त्म होते ही गतिविधियाँ जल्दी बंद हो जाती हैं।", "पहले दिन 15 जनवरी को राजदूत और गायिका ली जू-उन की प्रारंभिक प्रस्तुति के बाद उद्घाटन समारोह है; 16 जनवरी को ख़ुरमा की नीलामी और ख़ुरमा गीत प्रतियोगिता का प्रारंभिक दौर है। 17 जनवरी को प्रतियोगिता का फ़ाइनल और गायक शिन सुंग-ते की जश्न वाली प्रस्तुति है।", "हामान जिमनैज़ियम इनडोर है, इसलिए बर्फ़ या हवा बाधा नहीं डालेगी। 2027 का चंद्र नववर्ष 7 फ़रवरी को है — तोहफ़े के लिए ख़ुरमा जल्दी ख़रीदने की अच्छी वजह।"], "info": [{"k": "तारीख़ें", "v": "15 जनवरी (शुक्र) – 17 जनवरी (रवि), 2027"}, {"k": "जगह", "v": "हामान जिमनैज़ियम के आसपास (619-4 Haman-daero, Gaya-eup, Haman-gun, Gyeongnam)"}, {"k": "बाज़ार का समय", "v": "रोज 11:00–17:00"}, {"k": "गतिविधियाँ", "v": "बिना शुल्क लकड़ी का हस्तशिल्प और कंगन बनाना (सामग्री ख़त्म होने तक), ख़ुरमा चाय का स्वाद"}, {"k": "पूछताछ", "v": "हामान ख़ुरमा महोत्सव समिति 055-584-2122"}], "tip": "सीधी बिक्री का बाज़ार शाम 5 बजे बंद होता है और तोहफ़े स्टॉक ख़त्म होते ही बंद। आराम से घूमने के लिए सुबह जाएँ।", "check": "दिसंबर की शुरुआत की असामान्य गर्मी से कुछ फ़ार्मों के ख़ुरमे ख़राब हुए, इसलिए समिति ने सिर्फ़ अच्छी तरह सूखे फल बेचने का फ़ैसला किया। ख़रीदते समय गुणवत्ता देखें। समय-सारिणी बदल सकती है।"}, {"id": "polar-bear", "cat": "festival", "chip": "हैउंडे, बुसान · 16–17 जनवरी", "title": "40वाँ हैउंडे पोलर बेयर फ़ेस्टिवल: सर्दियों में समुद्र की तैराकी के दो दिन", "sub": "16–17 जनवरी 2027, हैउंडे बीच पर। 17 जनवरी को सुबह 8 बजे 1 किमी की सामूहिक तैराकी; पंजीकरण 28 दिसंबर को बंद।", "date": "17 दिसंबर 2026", "minutes": 2, "body": ["40वाँ हैउंडे पोलर बेयर फ़ेस्टिवल शनिवार 16 और रविवार 17 जनवरी 2027 को हैउंडे बीच के आसपास है। इसे बुसान इल्बो बुसान महानगर और हैउंडे-गु के सहयोग से आयोजित करता है।", "पहले दिन 16 जनवरी को महोत्सव से पहले की शाम और बाज़ार है। दूसरे दिन 17 जनवरी को मुख्य कार्यक्रम और सुबह 8 से 10 बजे तक 1 किमी की सामूहिक तैराकी है।", "जो भी सर्दियों के समुद्र में उतरना चाहे, उसे पहले पंजीकरण कराना होगा। व्यक्तिगत पंजीकरण सोमवार 28 दिसंबर को शाम 6 बजे बंद होता है; शुल्क 30,000 वॉन है।", "हैउंडे लाइट फ़ेस्टिवल 10 जनवरी को ख़त्म होता है, इसलिए पोलर बेयर वाले सप्ताहांत तक सर्दियों की रोशनी हट चुकी होती है।"], "info": [{"k": "तारीख़ें", "v": "16 जनवरी (शनि) – 17 जनवरी (रवि), 2027"}, {"k": "जगह", "v": "हैउंडे बीच के आसपास"}, {"k": "सामूहिक तैराकी", "v": "17 जनवरी (रवि) 08:00–10:00 (1 किमी)"}, {"k": "पंजीकरण", "v": "30,000 वॉन प्रति व्यक्ति · ऑनलाइन 28 दिसंबर, 18:00 तक"}, {"k": "पूछताछ", "v": "051-914-1325"}], "tip": "बीच पर पार्किंग नहीं है। हैउंडे स्टेशन (लाइन 2) से पैदल जाएँ या सार्वजनिक वाहन लें। सिर्फ़ देखने वालों के लिए भी गर्म कोट और हैंड वार्मर ज़रूरी हैं।", "check": "समय और तैराकी होगी या नहीं, मौसम पर निर्भर है। जाने से पहले हैउंडे पोलर बेयर फ़ेस्टिवल का पंजीकरण पेज या बुसान इल्बो की सूचनाएँ देखें।"}, {"id": "transit", "cat": "tips", "chip": "इधर-उधर घूमना", "title": "बुसान की मेट्रो और बसें: किराया, ट्रांज़िट कार्ड और ट्रांसफ़र", "sub": "ट्रांज़िट कार्ड से ज़ोन 1 की मेट्रो सवारी 1,600 वॉन पड़ती है और यह शहर की बसों में भी चलता है। 30 मिनट के भीतर टैप करें तो ट्रांसफ़र लगभग एक सवारी भर का पड़ता है।", "date": "17 दिसंबर 2026", "minutes": 4, "body": ["बुसान की मेट्रो लाइन 1–4 मुख्य दर्शनीय स्थलों को जोड़ती हैं: लाइन 1 नाम्पो और जागलची तक, लाइन 2 ग्वांगान, हैउंडे और डोंगबेक तक, और लाइन 3 तथा 4 उत्तरी ज़िलों तक जाती हैं। स्टेशनों पर अंग्रेज़ी में साइन और घोषणाएँ होती हैं।", "मेट्रो का वयस्क किराया ट्रांज़िट कार्ड या मोबाइल टिकट से ज़ोन 1 (10 किमी तक) के लिए 1,600 वॉन और ज़ोन 2 (10 किमी से ज़्यादा) के लिए 1,800 वॉन है। स्टेशन की मशीन से मिलने वाली एक बार वाली QR टिकट 1,700 या 1,900 वॉन की है।", "सबसे आसान तरीका T-money या Cashbee जैसा संग्रहित-मूल्य वाला ट्रांज़िट कार्ड है, जो सुविधा स्टोर और स्टेशन की मशीनों पर मिलता है। स्टेशन की मशीन पर 1,000 वॉन के चरण में रीचार्ज करें। वही कार्ड शहर की बसों, गाँव की बसों, बुसान–गिमहे लाइट रेल और डोंगहे लाइन में भी चलता है।", "विदेशी कॉन्टैक्टलेस बैंक कार्ड मेट्रो के गेट पर नहीं पढ़े जाते — ट्रांज़िट कार्ड, QR एक-बार टिकट या मेट्रो ऐप इस्तेमाल करें। कई टिकट मशीनें विदेशी Visa, Mastercard और JCB कार्ड लेती हैं; मशीन पर लगा स्टिकर देख लें।", "ट्रांज़िट कार्ड से ट्रांसफ़र में सचमुच बचत होती है। 30 मिनट के भीतर मेट्रो और शहर की बस के बीच बदलें तो सिर्फ़ ज़्यादा किराया देना पड़ता है — जैसे 1,600 वॉन की मेट्रो और बुसान शहर की बस (वयस्क किराया 1,550 वॉन) मिलाकर 1,600 वॉन। आप दो बार तक ट्रांसफ़र कर सकते हैं।", "विदेश से आने वाले यात्रियों के लिए एक बात: 65 वर्ष और उससे अधिक उम्र को मेट्रो में बिना शुल्क यात्रा की सुविधा सिर्फ़ उन्हीं के लिए है जो पात्र हैं, बुसान में पंजीकृत हैं और उनके पास विशेष ट्रांज़िट कार्ड है। यात्री सामान्य किराया देते हैं। हैउंडे बीच ट्रेन में 65 वर्ष से अधिक को 20% छूट अलग योजना है और पहचान पत्र दिखाने पर सबके लिए खुली है।"], "info": [{"k": "मेट्रो किराया", "v": "ज़ोन 1: 1,600 वॉन (कार्ड) / 1,700 वॉन (QR) · ज़ोन 2: 1,800 / 1,900 वॉन"}, {"k": "शहर की बस", "v": "वयस्क किराया 1,550 वॉन (कार्ड)"}, {"k": "ट्रांज़िट कार्ड", "v": "T-money या Cashbee, सुविधा स्टोर या स्टेशन मशीन से; 1,000 वॉन के चरण में रीचार्ज"}, {"k": "ट्रांसफ़र", "v": "30 मिनट के भीतर, दो बार तक, ट्रांज़िट कार्ड से"}, {"k": "पूछताछ", "v": "बुसान ट्रांसपोर्टेशन कॉर्पोरेशन 1544-5005"}], "tip": "मेट्रो की टिकट मशीनों में अंग्रेज़ी मेन्यू है। अगर मशीन आपका कार्ड न ले, तो सुविधा स्टोर से ट्रांज़िट कार्ड खरीदकर रीचार्ज करा सकते हैं।", "check": "किराए और ट्रांसफ़र के नियम बुसान ट्रांसपोर्टेशन कॉर्पोरेशन की 2026 की किराया गाइड पर आधारित हैं और बदल सकते हैं। जाने से पहले स्टेशन का किराया बोर्ड या humetro.busan.kr देखें।"}, {"id": "onnuri", "cat": "tips", "chip": "बाज़ार में खरीदारी", "title": "ओन्नुरी गिफ़्ट सर्टिफ़िकेट: पारंपरिक बाज़ारों में 7% छूट", "sub": "10% की विशेष छूट 14 दिसंबर को जल्दी ख़त्म हो गई। सामान्य 7% अभी भी चल रही है — 100,000 वॉन के सर्टिफ़िकेट 93,000 वॉन में।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["ओन्नुरी गिफ़्ट सर्टिफ़िकेट कोरिया के प्रीपेड वाउचर हैं जो पारंपरिक बाज़ारों और मोहल्ले की छोटी दुकानों में चलते हैं। दिसंबर 2026 के लिए सरकार ने 10 से 31 दिसंबर तक डिजिटल ओन्नुरी सर्टिफ़िकेट पर 10% विशेष छूट की योजना बनाई थी, पर बजट ख़त्म हो गया और 14 दिसंबर को सुबह लगभग 10 बजे बिक्री जल्दी बंद हो गई — पाँच दिन में 390 अरब वॉन की बिक्री के बाद।", "इसलिए छूट सामान्य 7% पर लौट आई है। अगर आपका दिसंबर का कोटा (प्रति व्यक्ति 1 मिलियन वॉन) बचा है, तो आप 100,000 वॉन के सर्टिफ़िकेट 93,000 वॉन में खरीद सकते हैं।", "जो सर्टिफ़िकेट आपने 10% छूट पर खरीद लिए हैं, उनका मूल्य पूरा बना रहता है। पहले खरीदी गई राशि पर कोई असर नहीं।", "रखने की सीमा 2 मिलियन वॉन है। अगर आपके पास पहले से 2 मिलियन वॉन हैं, तो कुछ ख़र्च करने के बाद ही और खरीदें।", "31 दिसंबर को बैंकों के सालाना रखरखाव के कारण बिक्री रात 11:30 बजे बंद हो जाती है। 7% ही सही, साल ख़त्म होने से पहले खरीदने से पैसे बचते हैं।"], "info": [{"k": "मौजूदा छूट", "v": "7% (दिसंबर में प्रति व्यक्ति 1 मिलियन वॉन की सीमा)"}, {"k": "10% विशेष छूट", "v": "10 दिसंबर – 14 दिसंबर सुबह; बजट ख़त्म होते ही जल्दी बंद"}, {"k": "रखने की सीमा", "v": "2 मिलियन वॉन"}, {"k": "कहाँ ख़र्च करें", "v": "पारंपरिक बाज़ार और छोटी शॉपिंग सड़कें जो ओन्नुरी गिफ़्ट सर्टिफ़िकेट लेती हैं"}], "tip": "इस महीने विशेष छूट फिर खुलने की कोई सूचना नहीं है। जितनी ज़रूरत हो 7% में खरीदें, और बचा कोटा Digital Onnuri ऐप में देखें।", "check": "छूट दर और बचा कोटा Digital Onnuri ऐप की सूचनाओं में देखें।"}, {"id": "hotline", "cat": "tips", "chip": "आपातकाल और मदद", "title": "कोरिया में किसे फ़ोन करें: यात्रा मदद के लिए 1330, 119, 112 और 1345", "sub": "अंग्रेज़ी में यात्रा सहायता के लिए 24 घंटे 1330 मिलता है। पुलिस 112, फ़ायर और एम्बुलेंस 119, और वीज़ा तथा इमिग्रेशन के सवालों के लिए 1345।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["यात्रा से पहले ये नंबर सेव कर लें। कोरिया में कोरिया ट्रैवल हॉटलाइन 1330 कोरिया टूरिज़्म ऑर्गनाइज़ेशन द्वारा चलाया जाने वाला 24 घंटे, 365 दिन की मदद सेवा है। कर्मचारी अंग्रेज़ी (मेन्यू में 2 दबाएँ), जापानी, चीनी, कोरियाई और कई अन्य भाषाओं में जवाब देते हैं, और दर्शनीय स्थल, यातायात, आवास, खरीदारी और महोत्सव में मदद करते हैं — यहाँ तक कि दूसरी सेवाओं से भी जोड़ सकते हैं।", "कोरिया के किसी भी फ़ोन से 1330 मिलाएँ (एरिया कोड की ज़रूरत नहीं); विदेश से +82-2-1330 मिलाएँ। स्थानीय कॉल शुल्क लगेगा।", "आपात स्थिति में: पुलिस 112, फ़ायर और एम्बुलेंस 119। चिकित्सा आपातकाल में 1339 आपको नज़दीकी अस्पताल से जोड़ने में मदद करता है; 1330 भी आपको 119 या 1345 से जोड़ सकता है।", "1345 इमिग्रेशन कॉन्टैक्ट सेंटर है, जो वीज़ा और कोरिया में ठहरने के बारे में बहुभाषी सलाह देता है। समय कार्यदिवस सुबह 9 से रात 10 बजे तक है (शाम 6 बजे के बाद कोरियाई, अंग्रेज़ी और चीनी में); कोरिया में कहीं से भी 1345 मिलाएँ।", "अगर तय नहीं कर पा रहे कि किसे फ़ोन करें, तो 1330 से शुरू करें। क्लिनिक या दुकान पर दुभाषिए की ज़रूरत हो तो 1330 फ़ोन पर मदद कर सकता है।"], "info": [{"k": "यात्रा मदद", "v": "1330 · 24 घंटे, 7 दिन (अंग्रेज़ी: 2 दबाएँ) · विदेश से +82-2-1330"}, {"k": "आपातकाल", "v": "पुलिस 112 · फ़ायर और एम्बुलेंस 119 · चिकित्सा 1339"}, {"k": "इमिग्रेशन", "v": "1345 · कार्यदिवस 09:00–22:00"}, {"k": "टिप", "v": "समझ न आए कि किसे फ़ोन करें, तो 1330 जोड़ सकता है।"}], "tip": "पहले ही दिन 112, 119 और 1330 को फ़ोन के संपर्कों में जोड़ लें। दुभाषिए की ज़रूरत हो तो होटल का स्टाफ़ भी आपके लिए 1330 मिला सकता है।", "check": "1330 का मेन्यू और 1345 का समय कोरिया टूरिज़्म ऑर्गनाइज़ेशन और इमिग्रेशन सेवा की आधिकारिक सूचनाओं पर आधारित हैं, जो दिसंबर 2026 में जाँची गईं। दोनों बदल सकते हैं।"}, {"id": "winter", "cat": "tips", "chip": "मौसम के हिसाब से सलाह", "title": "बुसान में सर्दी: जल्दी सूर्यास्त, समुद्र की हवा और क्या साथ रखें", "sub": "दिसंबर के मध्य में सूरज लगभग शाम 5:13 बजे डूबता है और जनवरी के अंत तक सिर्फ़ लगभग 5:50 बजे तक। सुबह लगभग 7:25–7:32 बजे शुरू होती है।", "date": "17 दिसंबर 2026", "minutes": 3, "body": ["बुसान की सर्दी कोरिया के ज़्यादातर हिस्सों से हल्की है, पर दिन छोटा होता है। 17 दिसंबर को सूरज सुबह 7:25 बजे उगता है और शाम 5:13 बजे डूबता है; 31 दिसंबर तक सूर्यास्त 5:21 बजे और जनवरी के अंत तक लगभग 5:50 बजे होता है। बाहर की सैर दिन के बीच में रखें, और समुद्र किनारे की सैर अँधेरा होने से पहले पूरी करें।", "समुद्र से चलने वाली हवा के कारण तट पर मौसम के अनुमानित तापमान से कहीं ज़्यादा ठंड लगती है। स्कार्फ़, दस्ताने, बुनी टोपी और गर्म कोट सचमुच फ़र्क़ डालते हैं, ख़ासकर ग्वांगाली ड्रोन शो या बीच पर सूर्योदय जैसे रात के आयोजनों में।", "हैंड वार्मर लगभग हर सुविधा स्टोर पर मिलते हैं। रेतीले बीच और बोर्डवॉक के लिए ऐसे जूते पहनें जिनकी पकड़ अच्छी हो — चिकनी तल्ली वाले बूट न पहनें।", "अंदर आराम करने की जगहें आसानी से मिल जाती हैं: राष्ट्रीय समुद्री संग्रहालय, बुसान सिनेमा सेंटर और शहर के ढेरों कैफ़े तथा फ़िश-केक की दुकानें आपको गर्म जगह देती हैं।", "और याद रखें, सर्दियों के महोत्सवों की रोशनी सूरज डूबने के तुरंत बाद जल जाती है — दिसंबर में बुसान में यह लगभग शाम 5:15 बजे है, इसलिए रोशनी की शाम आपकी सोच से जल्दी शुरू होती है।"], "info": [{"k": "बुसान में सूर्यास्त", "v": "17 दिसंबर: 17:13 · 31 दिसंबर: 17:21 · 15 जनवरी: 17:34 · जनवरी का अंत: लगभग 17:50"}, {"k": "सूर्योदय", "v": "लगभग 07:25–07:32 (दिसंबर–जनवरी)"}, {"k": "साथ रखें", "v": "गर्म कोट, स्कार्फ़, दस्ताने, बुनी टोपी, हैंड वार्मर, अच्छी पकड़ वाले जूते"}, {"k": "बाहर निकलने का समय", "v": "देर सुबह से दोपहर के बीच"}], "tip": "मिल्लाक की कैमेलिया रोशनी या हैउंडे की रोशनी के लिए ठीक सूर्यास्त के समय पहुँचें: आख़िरी उजाला भी मिल जाता है और रोशनी भी थोड़ी ही देर में जल जाती है।", "check": "सूर्योदय और सूर्यास्त के समय उन तारीख़ों के लिए बुसान के हैं (timeanddate.com और sunrise-sunset.org, 17 दिसंबर 2026 को जाँचे गए)। हर साल समय थोड़ा बदलता है।"}];
+
+        const CAT_LABEL = {"travel": "यात्रा और सैर", "festival": "महोत्सव और कार्यक्रम", "tips": "कोरिया यात्रा टिप्स"};
+    const CAT_STYLE = { travel: "blue", festival: "warm", tips: "mint" };
+
+    const THUMBS = {
+      travel: '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="33" cy="14" r="7" fill="#ffc94d"/><path d="M0 32q8-6 16 0t16 0 16 0v16H0z" fill="#7fd2f0"/><path d="M0 38q8-5 16 0t16 0 16 0v10H0z" fill="#2f9fd4"/><path d="M10 28h14l-3 5H13z" fill="#fff"/></svg>',
+      festival: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l3.6 8.4L36 18l-8.4 3.6L24 30l-3.6-8.4L12 18l8.4-3.6z" fill="#ffc94d"/><rect x="14" y="30" width="20" height="12" rx="3" fill="#ef7355"/><rect x="20" y="33" width="8" height="6" rx="2" fill="#fff"/></svg>',
+      tips: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="11" width="30" height="26" rx="5" fill="#3cb98f"/><circle cx="24" cy="24" r="9" fill="#fff"/><path d="M24 17l3.4 6.6L24 31l-3.4-7.4z" fill="#2f9fd4"/><circle cx="24" cy="24" r="2.2" fill="#ffc94d"/></svg>'
+    };
+
+    /* ==========================================================
+       Rendering
+       ========================================================== */
+    const byId = Object.fromEntries(ARTICLES.map((a) => [a.id, a]));
+
+    function esc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function cardHTML(a) {
+      return (
+        '<button class="card" type="button" data-open="' + a.id + '">' +
+          '<span class="thumb ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' + THUMBS[a.cat] + '</span>' +
+          '<span class="card-main">' +
+            '<span class="chip ' + (a.cat === "festival" ? "warm" : a.cat === "tips" ? "sun" : "") + '">' + a.chip + '</span>' +
+            '<span class="card-title">' + a.title + '</span>' +
+            '<span class="card-sub">' + a.sub + '</span>' +
+            '<span class="read"><em>पढ़ें</em> →</span>' +
+          '</span>' +
+        '</button>'
+      );
+    }
+
+    function renderLists() {
+      ["travel", "festival", "tips"].forEach((cat) => {
+        const box = document.getElementById("list-" + cat);
+        if (!box) return;
+        box.innerHTML = ARTICLES.filter((a) => a.cat === cat).map(cardHTML).join("");
+      });
+    }
+
+    /* ==========================================================
+       Reader
+       ========================================================== */
+    const reader = document.getElementById("reader");
+    const readerInner = document.getElementById("readerInner");
+    let lastFocus = null;
+
+    function artHTML(a) {
+      const info = a.info && a.info.length
+        ? '<div class="info-box"><h3>घूमने से पहले</h3><dl>' +
+          a.info.map((it) => "<dt>" + it.k + "</dt><dd>" + it.v + "</dd>").join("") +
+          "</dl></div>"
+        : "";
+      const check = a.check ? '<div class="check-note"><span aria-hidden="true">🔎</span><span><b>दोबारा जाँच लें</b> ' + a.check + "</span></div>" : "";
+      const tip = a.tip ? '<div class="tip-box"><strong>एक बात और</strong> ' + a.tip + "</div>" : "";
+      const body = a.body.map((p, i) => '<p' + (i === 0 ? ' class="lead-p"' : "") + ">" + p + "</p>").join("");
+      const photos = a.photos && a.photos.length
+        ? '<div class="photo-gallery">' +
+          a.photos.map((p) => '<figure>' +
+            '<img src="' + p.src + '" alt="' + p.alt + '" loading="lazy" decoding="async">' +
+            '<figcaption>' + p.cap + "</figcaption></figure>").join("") +
+          "</div>"
+        : "";
+      const moreList = ARTICLES.filter((x) => x.cat === a.cat && x.id !== a.id).slice(0, 3);
+      const more = moreList.length
+        ? '<div class="reader-more"><h3>इस भाग की और कहानियाँ</h3>' +
+          moreList.map((x) => '<button class="more-btn" type="button" data-open="' + x.id + '">' + x.title + " →</button>").join("") +
+          "</div>"
+        : "";
+      return (
+        '<div class="reader-art ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' +
+          '<svg viewBox="0 0 900 120" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">' +
+            '<circle cx="800" cy="32" r="24" fill="#ffcf5c" opacity="0.88"/>' +
+            '<circle cx="800" cy="32" r="34" fill="#ffe6a8" opacity="0.45"/>' +
+            '<path d="M0 74q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#bfe9fb"/>' +
+            '<path d="M0 88q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#8fd6f2" opacity="0.9"/>' +
+            '<path d="M0 102q30-10 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#5cc0e6" opacity="0.7"/>' +
+          "</svg>" +
+        "</div>" +
+        '<p class="reader-kicker">' + CAT_LABEL[a.cat] + " · " + a.chip + "</p>" +
+        '<h1 id="readerTitle">' + a.title + "</h1>" +
+        '<div class="reader-meta"><span>Blue Wave Korea</span><span>' + a.date + "</span><span>लगभग " + a.minutes + " मिनट पढ़ें</span></div>" +
+        '<div class="body">' + body + photos + check + info + tip + "</div>" +
+        more +
+        '<div class="reader-foot">तारीख़, क़ीमत और खुलने का समय बदल सकते हैं — जाने से पहले आयोजक से पुष्टि कर लें।<br />© 2026 Blue Wave Korea · अनधिकृत नकल और AI प्रशिक्षण वर्जित।</div>'
+      );
+    }
+
+    function openArticle(id) {
+      const a = byId[id];
+      if (!a) return;
+      lastFocus = document.activeElement;
+      readerInner.innerHTML = artHTML(a);
+      reader.classList.add("open");
+      document.body.classList.add("locked");
+      reader.scrollTop = 0;
+      document.getElementById("btnBack").focus({ preventScroll: true });
+    }
+
+    function closeArticle() {
+      reader.classList.remove("open");
+      document.body.classList.remove("locked");
+      if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+    }
+
+    document.addEventListener("click", (e) => {
+      const opener = e.target.closest("[data-open]");
+      if (opener) {
+        openArticle(opener.getAttribute("data-open"));
+        return;
+      }
+      if (e.target.closest("#btnBack")) closeArticle();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && reader.classList.contains("open")) closeArticle();
+    });
+
+    /* ==========================================================
+       Tabs
+       ========================================================== */
+    const tabs = Array.from(document.querySelectorAll(".tab"));
+    /* Move the screen to the top of the chosen section (its heading). */
+    function scrollToSection(sec, behavior) {
+      const el = document.getElementById("sec-" + sec);
+      if (!el) return;
+      /* offsetTop is used so the fade-in animation (translateY) cannot shift it. */
+      let top = 0;
+      let node = el;
+      while (node) { top += node.offsetTop; node = node.offsetParent; }
+      window.scrollTo({ top: Math.max(0, top - 8), behavior: behavior || "smooth" });
+    }
+    /* fromTab: only a real tap on a bottom tab scrolls to the section.
+       Restoring the last tab on load keeps the screen where it was (top). */
+    function showSection(sec, fromTab) {
+      tabs.forEach((t) => {
+        const on = t.dataset.sec === sec;
+        t.classList.toggle("active", on);
+        if (on) t.setAttribute("aria-current", "page");
+        else t.removeAttribute("aria-current");
+      });
+      document.querySelectorAll(".section").forEach((s) => {
+        s.classList.toggle("active", s.id === "sec-" + sec);
+      });
+      if (fromTab) scrollToSection(sec);
+      else window.scrollTo({ top: 0, behavior: "auto" });
+      try { sessionStorage.setItem("bwk-tab", sec); } catch (err) {}
+    }
+    tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec, true)));
+
+    /* ==========================================================
+       Screen name in the address (#audio, #folktales, ?tab=audio)
+       So a link from another site opens that screen straight away.
+       ========================================================== */
+    const SEC_ALIAS = {
+      audio: "audio", folktales: "audio", "folktales-audio": "audio",
+      travel: "travel", festival: "festival", festivals: "festival", tips: "tips",
+    };
+    function sectionFromAddress() {
+      let key = "";
+      try {
+        key = decodeURIComponent((location.hash || "").replace(/^#!?\/?/, "")).trim();
+      } catch (err) { key = (location.hash || "").replace(/^#/, "").trim(); }
+      if (!key) {
+        try { key = (new URLSearchParams(location.search).get("tab") || "").trim(); } catch (err) { key = ""; }
+      }
+      const sec = SEC_ALIAS[key] || SEC_ALIAS[key.toLowerCase()];
+      return sec && document.getElementById("sec-" + sec) ? sec : "";
+    }
+
+    document.getElementById("btnTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    /* ==========================================================
+       Text size
+       ========================================================== */
+    const fontBtns = Array.from(document.querySelectorAll(".font-btn"));
+    function applyFont(mode) {
+      if (mode !== "b" && mode !== "xl") mode = "m";
+      document.documentElement.dataset.font = mode;
+      fontBtns.forEach((b) => b.classList.toggle("on", b.dataset.font === mode));
+      try { localStorage.setItem("bwk-font", mode); } catch (err) {}
+    }
+    fontBtns.forEach((b) => b.addEventListener("click", () => applyFont(b.dataset.font)));
+
+    /* ==========================================================
+       Bedtime audio room — story list + single player
+       (one story selected at a time; transcript stays collapsed)
+       ========================================================== */
+    (function () {
+      const audio = document.getElementById("storyAudio");
+      if (!audio) return;
+      const L = { play: "▶ चलाएँ", pause: "⏸ रोकें", again: "▶ फिर चलाएँ", muteOn: "आवाज़ चालू करें", muteOff: "आवाज़ बंद करें" };
+      const slots = Array.from(document.querySelectorAll(".story-slot[data-src]"));
+      const panels = Array.from(document.querySelectorAll(".story-panel"));
+      const box = document.getElementById("playerBox");
+      const label = document.getElementById("playerLabel");
+      const seekBar = document.getElementById("seekBar");
+      const curTime = document.getElementById("curTime");
+      const durTime = document.getElementById("durTime");
+      const btnPlay = document.getElementById("btnPlay");
+      const btnBack5 = document.getElementById("btnBack5");
+      const btnFwd5 = document.getElementById("btnFwd5");
+      const volBar = document.getElementById("volBar");
+      const btnMute = document.getElementById("btnMute");
+      const volTxt = document.getElementById("volTxt");
+      const volNote = document.getElementById("volNote");
+      const details = document.getElementById("transcriptBox");
+      let dragging = false;
+      let selected = audio.getAttribute("src") || "";
+
+      function fmt(sec) {
+        if (!isFinite(sec) || sec < 0) return "0:00";
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        return m + ":" + String(s).padStart(2, "0");
+      }
+
+      function selectStory(slot) {
+        const src = slot.dataset.src;
+        if (!src || src === selected) return;
+        const kicker = slot.dataset.kicker || "";
+        try { audio.pause(); } catch (err) {}
+        slots.forEach((s) => {
+          const on = s === slot;
+          s.classList.toggle("is-current", on);
+          if (on) s.setAttribute("aria-current", "true"); else s.removeAttribute("aria-current");
+        });
+        const id = slot.dataset.story;
+        panels.forEach((p) => {
+          if (p.dataset.story === id) p.removeAttribute("hidden");
+          else p.setAttribute("hidden", "");
+        });
+        if (details) details.open = false;
+        if (label) label.textContent = "▶ " + kicker;
+        if (box && kicker) box.setAttribute("aria-label", kicker);
+        selected = src;
+        audio.src = src;
+        audio.load();
+        seekBar.max = 0;
+        seekBar.value = 0;
+        curTime.textContent = "0:00";
+        durTime.textContent = "0:00";
+        btnPlay.textContent = L.play;
+        applyVolume();
+      }
+
+      slots.forEach((s) => s.addEventListener("click", () => selectStory(s)));
+
+      btnPlay.addEventListener("click", () => {
+        if (audio.paused) {
+          const p = audio.play();
+          if (p && p.catch) p.catch(() => {});
+        } else {
+          audio.pause();
+        }
+      });
+      btnBack5.addEventListener("click", () => {
+        audio.currentTime = Math.max(0, audio.currentTime - 5);
+      });
+      btnFwd5.addEventListener("click", () => {
+        const max = isFinite(audio.duration) ? audio.duration : (Number(seekBar.max) || 0);
+        audio.currentTime = Math.min(max, audio.currentTime + 5);
+      });
+      audio.addEventListener("play", () => { btnPlay.textContent = L.pause; });
+      audio.addEventListener("pause", () => { btnPlay.textContent = L.play; });
+      audio.addEventListener("ended", () => { btnPlay.textContent = L.again; });
+      audio.addEventListener("loadedmetadata", () => {
+        if (isFinite(audio.duration) && audio.duration > 0) {
+          seekBar.max = audio.duration;
+          durTime.textContent = fmt(audio.duration);
+        }
+        applyVolume();
+      });
+      audio.addEventListener("timeupdate", () => {
+        if (!dragging) {
+          seekBar.value = audio.currentTime;
+          curTime.textContent = fmt(audio.currentTime);
+        }
+      });
+      seekBar.addEventListener("input", () => {
+        dragging = true;
+        curTime.textContent = fmt(Number(seekBar.value));
+      });
+      seekBar.addEventListener("change", () => {
+        audio.currentTime = Number(seekBar.value);
+        dragging = false;
+      });
+
+      /* ---- volume (remembered for the next visit and the next day) ---- */
+      const VOL_KEY = "bwk-vol";
+      let volPct = 100;
+      let lastVolPct = 100;
+      let muted = false;
+      let canSetVolume = true;
+
+      try {
+        const raw = localStorage.getItem(VOL_KEY);
+        const saved = raw === null ? NaN : Number(raw);
+        if (isFinite(saved) && saved >= 0 && saved <= 100) {
+          volPct = Math.round(saved);
+          if (volPct > 0) lastVolPct = volPct;
+        }
+      } catch (err) {}
+
+      /* Some phones (e.g. iPhone Safari) keep audio.volume read-only. */
+      try {
+        const before = audio.volume;
+        audio.volume = 0.5;
+        canSetVolume = Math.abs(audio.volume - 0.5) < 0.01;
+        audio.volume = before;
+      } catch (err) {
+        canSetVolume = false;
+      }
+      if (!canSetVolume) {
+        if (volBar) volBar.disabled = true;
+        if (volNote) volNote.hidden = false;
+      }
+
+      function applyVolume() {
+        if (canSetVolume) {
+          try { audio.volume = volPct / 100; } catch (err) {}
+        }
+        try { audio.muted = muted; } catch (err) {}
+      }
+
+      function paintVolume() {
+        if (volBar) volBar.value = String(volPct);
+        if (volTxt) volTxt.textContent = volPct + "%";
+        if (!btnMute) return;
+        const silent = muted || volPct === 0;
+        btnMute.textContent = silent ? "🔇" : (volPct < 50 ? "🔈" : "🔊");
+        btnMute.setAttribute("aria-label", silent ? L.muteOn : L.muteOff);
+      }
+
+      if (volBar) {
+        volBar.addEventListener("input", () => {
+          volPct = Math.max(0, Math.min(100, Number(volBar.value) || 0));
+          if (volPct > 0) {
+            lastVolPct = volPct;
+            if (muted) muted = false;
+          }
+          applyVolume();
+          paintVolume();
+          try { localStorage.setItem(VOL_KEY, String(volPct)); } catch (err) {}
+        });
+      }
+      if (btnMute) {
+        btnMute.addEventListener("click", () => {
+          if (muted || volPct === 0) {
+            muted = false;
+            if (volPct === 0) volPct = lastVolPct || 100;
+          } else {
+            muted = true;
+          }
+          applyVolume();
+          paintVolume();
+          if (!muted) {
+            try { localStorage.setItem(VOL_KEY, String(volPct)); } catch (err) {}
+          }
+        });
+      }
+      applyVolume();
+      paintVolume();
+    })();
+
+    /* ==========================================================
+       Start
+       ========================================================== */
+    renderLists();
+
+    /* Highlight today's date (only when the matching calendar is on the page) */
+    (function markToday() {
+      const now = new Date();
+      const y = String(now.getFullYear());
+      const m = String(now.getMonth() + 1);
+      const cal = document.querySelector('.cal[data-year="' + y + '"][data-month="' + m + '"]');
+      if (!cal) return;
+      const want = String(now.getDate());
+      Array.from(cal.querySelectorAll(".day")).forEach((cell) => {
+        if (cell.textContent.trim() === want) cell.classList.add("today");
+      });
+    })();
+
+    let wantSec = "";
+    try {
+      applyFont(localStorage.getItem("bwk-font") || "m");
+      wantSec = sectionFromAddress();
+      const savedTab = sessionStorage.getItem("bwk-tab");
+      if (wantSec) {
+        /* A screen name in the address: open that screen and move to its heading.
+           Scroll position is set by us, not restored by the browser afterwards. */
+        try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (err) {}
+        showSection(wantSec);
+        scrollToSection(wantSec, "auto");
+      } else if (savedTab && document.getElementById("sec-" + savedTab)) showSection(savedTab);
+      else applyFont(localStorage.getItem("bwk-font") || "m");
+    } catch (err) {
+      applyFont("m");
+    }
+
+    /* Photos may load late and push the layout down; line the heading up once more. */
+    if (wantSec) {
+      window.addEventListener("load", () => scrollToSection(wantSec, "auto"));
+      window.addEventListener("load", () => setTimeout(() => scrollToSection(wantSec, "auto"), 250));
+    }
+
+    /* Moving to an address such as #audio inside the page opens that screen too. */
+    window.addEventListener("hashchange", () => {
+      const sec = sectionFromAddress();
+      if (sec) {
+        showSection(sec);
+        scrollToSection(sec, "smooth");
+      }
+    });
+  </script>
+</body>
+</html>

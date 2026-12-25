@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Blue Wave Korea · Bản tiếng Việt</title>
+  <meta name="description" content="Tạp chí tiếng Việt cho du khách đến Hàn Quốc: những tuyến đi bộ ven biển dễ dàng ở Busan, lễ hội mùa đông ở Busan và Gyeongnam, mẹo du lịch Hàn Quốc thực tế, cùng góc truyện cổ tích Hàn Quốc trước giờ đi ngủ." />
+  <meta name="theme-color" content="#2f9fd4" />
+  <style>
+    :root {
+      --paper: #fffdf6;
+      --paper-2: #fff7e6;
+      --card: #ffffff;
+      --ink: #1b2a33;
+      --ink-2: #41525d;
+      --line: #e8e0cc;
+      --sky: #2f9fd4;
+      --sky-deep: #13648c;
+      --sky-tint: #e7f5fc;
+      --coral: #ef7355;
+      --coral-deep: #b8402a;
+      --coral-tint: #fdeee9;
+      --sun: #ffc94d;
+      --sand: #f7e9c8;
+      --mint: #e9f6f1;
+      --shadow: 0 8px 20px rgba(28, 58, 76, 0.07);
+      --shadow-soft: 0 2px 6px rgba(28, 58, 76, 0.05);
+      --fs: 1.06rem;
+      --display: "Bodoni Moda", "Pretendard", Georgia, serif;
+      --label: "Barlow Condensed", "Pretendard", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0f1b22;
+        --paper-2: #13232b;
+        --card: #172a34;
+        --ink: #eef7fb;
+        --ink-2: #b9cbd6;
+        --line: #28414e;
+        --sky: #64c6ee;
+        --sky-deep: #9adcf7;
+        --sky-tint: #123441;
+        --coral: #ff9877;
+        --coral-tint: #3a221a;
+        --sand: #3b3324;
+        --mint: #13322c;
+        --shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        --shadow-soft: 0 2px 6px rgba(0, 0, 0, 0.2);
+      }
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    /* ---------- Text drag · copy · right-click blocked (display behaviour only; fields, links, buttons and audio work as before) ---------- */
+    html, body {
+      -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none;
+      -webkit-touch-callout: none;
+    }
+    input, textarea, select, option, [contenteditable="true"] {
+      -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text;
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    html[data-font="b"] { --fs: 1.16rem; }
+    html[data-font="xl"] { --fs: 1.28rem; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 88% 4%, rgba(255, 214, 128, 0.28), rgba(255, 214, 128, 0) 34%),
+        linear-gradient(180deg, #f2fbff 0%, var(--paper) 260px, var(--paper) 100%);
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      padding-bottom: calc(104px + env(safe-area-inset-bottom));
+      overflow-wrap: break-word;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: var(--paper); }
+    }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 14px 16px 0; min-width: 0; }
+
+    /* ---------- top bar ---------- */
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 8px 10px; flex-wrap: wrap; padding: 6px 2px 12px;
+    }
+    .brand {
+      font-family: var(--display); font-weight: 700;
+      font-size: 28px; color: var(--sky-deep); letter-spacing: -0.2px;
+      display: flex; align-items: baseline; gap: 8px; line-height: 1.2;
+    }
+    .brand small {
+      font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2);
+    }
+
+    /* ---------- hero ---------- */
+    .hero {
+      position: relative; overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 12%, rgba(255, 226, 150, 0.95), rgba(255, 226, 150, 0) 42%),
+        linear-gradient(168deg, #e6f7ff 0%, #fdfaf0 58%, #fff2d9 100%);
+      border: 1px solid #f1e6c9;
+      border-radius: 26px;
+      padding: 24px 20px 0;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      margin: 0 0 8px; font-family: var(--label); font-size: 15px; font-weight: 700;
+      color: var(--coral-deep); letter-spacing: 0.1em; text-transform: uppercase;
+    }
+    .hero h1 {
+      font-family: var(--display); font-weight: 600;
+      font-size: 33px; line-height: 1.2; letter-spacing: -0.01em;
+      margin: 0 0 10px; color: #14384a;
+    }
+    .hero p.lead { margin: 0 0 16px; font-size: 16.5px; color: #35505e; max-width: 32em; }
+    .hero-art { display: block; width: 100%; height: 96px; margin-top: 2px; }
+    @media (prefers-color-scheme: dark) {
+      .hero { background: linear-gradient(168deg, #123241 0%, #16242c 60%, #2b2418 100%); border-color: var(--line); }
+      .hero h1 { color: #f3fbff; }
+      .hero p.lead { color: #c8dce6; }
+      .eyebrow { color: #ffb199; }
+    }
+
+    .fact-row {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+      margin: 0 0 18px;
+    }
+    @media (min-width: 620px) { .fact-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .fact-row span {
+      display: block; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 9px 12px; font-size: 13.5px; color: var(--ink-2);
+      box-shadow: var(--shadow-soft);
+    }
+    .fact-row b {
+      display: block; font-family: var(--display); font-size: 22px; line-height: 1.2;
+      color: var(--sky-deep); font-weight: 700;
+    }
+
+    /* ---------- picks ---------- */
+    .pick-title {
+      font-family: var(--label); font-size: 15px; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2);
+      margin: 0 0 10px; display: flex; align-items: center; gap: 8px;
+    }
+    .pick-title span.line { flex: 1; height: 2px; background: linear-gradient(90deg, var(--sun), rgba(255, 201, 77, 0)); border-radius: 2px; }
+    .pick-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 24px; }
+    @media (min-width: 700px) { .pick-grid { grid-template-columns: 1fr 1fr; } }
+    .pick {
+      display: flex; gap: 12px; align-items: flex-start; text-align: left;
+      background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--coral);
+      border-radius: 16px; padding: 14px 15px; font-family: inherit; color: var(--ink);
+      box-shadow: var(--shadow-soft); cursor: pointer;
+    }
+    .pick.blue { border-left-color: var(--sky); }
+    .pick .p-emoji { font-size: 24px; line-height: 1.2; }
+    .pick .p-body { display: block; }
+    .pick .p-kicker {
+      display: block; font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase; color: var(--coral-deep); margin-bottom: 2px;
+    }
+    .pick.blue .p-kicker { color: var(--sky-deep); }
+    .pick .p-strong { display: block; font-size: 16.5px; font-weight: 800; line-height: 1.45; }
+
+    /* ---------- section ---------- */
+    .section { display: none; animation: fadein 0.22s ease; }
+    .section.active { display: block; }
+    @keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    .sec-head { margin: 6px 0 16px; }
+    .sec-head h2 {
+      font-family: var(--display); font-size: 28px; font-weight: 700; line-height: 1.25;
+      margin: 0 0 4px; display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
+    }
+    .sec-head h2 .ico { font-family: "Pretendard", sans-serif; font-size: 23px; }
+    .sec-head p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+    .sec-head .swash { width: 62px; height: 5px; border-radius: 4px; background: var(--sun); margin-top: 9px; }
+
+    .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } }
+
+    .card {
+      display: flex; gap: 13px; align-items: flex-start; text-align: left; width: 100%;
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 16px; font-family: inherit; font-size: inherit; color: var(--ink);
+      box-shadow: var(--shadow-soft); cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .card:active { transform: scale(0.99); }
+    @media (hover: hover) { .card:hover { box-shadow: var(--shadow); } }
+    .thumb {
+      flex: 0 0 54px; width: 54px; height: 54px; border-radius: 15px;
+      background: var(--sky-tint); display: grid; place-items: center;
+    }
+    .thumb.warm { background: var(--coral-tint); }
+    .thumb.mint { background: var(--mint); }
+    .thumb svg { width: 34px; height: 34px; }
+    .card-main { min-width: 0; flex: 1; }
+    .chip {
+      display: inline-block; background: var(--sky-tint); color: var(--sky-deep);
+      font-family: var(--label); font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; padding: 2px 9px; border-radius: 999px; margin-bottom: 6px;
+      line-height: 1.55;
+    }
+    .chip.warm { background: var(--coral-tint); color: var(--coral-deep); }
+    .chip.sun { background: var(--sand); color: #8a5a10; }
+    @media (prefers-color-scheme: dark) { .chip.sun { color: #ffd98a; } }
+    .card-title {
+      display: block; margin: 0 0 5px; font-family: var(--display);
+      font-size: calc(var(--fs) * 1.1); line-height: 1.3; font-weight: 700; color: var(--ink);
+    }
+    .card-sub { display: block; margin: 0 0 8px; font-size: calc(var(--fs) * 0.95); color: var(--ink-2); line-height: 1.6; }
+    .card:focus-visible, .pick:focus-visible, .tab:focus-visible, .more-btn:focus-visible,
+    .back-btn:focus-visible, .font-btn:focus-visible, .to-top:focus-visible {
+      outline: 3px solid var(--sky); outline-offset: 2px;
+    }
+    .card .read {
+      font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--sky-deep);
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .card .read em { font-style: normal; }
+
+    /* ---------- calendar ---------- */
+    .cal-box {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 16px; margin-bottom: 16px; box-shadow: var(--shadow-soft);
+    }
+    .cal-box h3 { margin: 0 0 10px; font-family: var(--display); font-weight: 700; font-size: 22px; }
+    .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+    .cal .dow { font-family: var(--label); font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em; color: var(--ink-2); padding-bottom: 3px; }
+    .cal .dow.sun { color: var(--coral-deep); }
+    .cal .day {
+      font-size: 14.5px; font-weight: 700; padding: 7px 0; border-radius: 10px;
+      color: var(--ink); background: transparent;
+    }
+    .cal .day.empty { color: transparent; }
+    .cal .day.mark { background: var(--sun); color: #5c3b04; }
+    .cal .day.mark-soft { background: var(--sky-tint); color: var(--sky-deep); }
+    .cal .day.today { outline: 2px solid var(--coral); outline-offset: -2px; }
+    .cal-guide { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; font-size: 13.5px; color: var(--ink-2); }
+    .cal-guide span { display: inline-flex; align-items: flex-start; gap: 6px; }
+    .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; flex: 0 0 11px; margin-top: 5px; }
+    .dot.sun { background: var(--sun); }
+    .dot.sky { background: var(--sky); }
+
+    /* ---------- audio room ---------- */
+    .audio-card {
+      position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #6d7fc6 0%, #4a5a97 46%, #2f3a63 100%);
+      color: #f7fbff; border-radius: 24px; padding: 22px 18px 20px;
+      box-shadow: 0 10px 26px rgba(38, 50, 92, 0.22);
+    }
+    .audio-card::before {
+      content: ""; position: absolute; right: -30px; top: -40px; width: 150px; height: 150px;
+      border-radius: 50%; background: radial-gradient(circle, rgba(255, 231, 168, 0.6), rgba(255, 231, 168, 0) 68%);
+      pointer-events: none;
+    }
+    .audio-card h2 {
+      font-family: var(--display); font-weight: 600; font-size: 25px; line-height: 1.3;
+      margin: 0 0 9px; color: #ffe6a8; position: relative;
+    }
+    #sec-audio .sec-head h2 { font-weight: 600; }
+    .audio-theme {
+      display: inline-block; margin: 0 0 11px; position: relative;
+      background: rgba(255, 231, 168, 0.16); border: 1px solid rgba(255, 231, 168, 0.5);
+      color: #ffe6a8; font-size: calc(var(--fs) * 0.85); font-weight: 800;
+      padding: 5px 12px; border-radius: 999px; line-height: 1.45;
+    }
+    .audio-card > p.audio-lead { font-size: calc(var(--fs) * 0.97); line-height: 1.7; color: #e2ebff; margin: 0 0 14px; position: relative; }
+    .reset-guide {
+      position: relative; background: #fff8e3; color: #2c3157;
+      border: 2px solid #ffe6a8; border-radius: 18px;
+      padding: 14px 15px 13px; margin: 0 0 14px;
+      box-shadow: 0 5px 14px rgba(20, 28, 64, 0.22);
+      font-size: calc(var(--fs) * 0.94); line-height: 1.65;
+    }
+    .reset-guide-title {
+      display: inline-block; margin: 0 0 9px; padding: 5px 12px;
+      background: #ffe6a8; color: #2c3157; border-radius: 999px;
+      font-family: var(--display); font-weight: 700; font-size: calc(var(--fs) * 1.02); line-height: 1.45;
+    }
+    .reset-guide p { margin: 0 0 5px; }
+    .reset-guide p.reset-key { color: #a33a1c; font-weight: 800; }
+    .reset-guide p.reset-tip {
+      margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed #e3c98b;
+      color: #7a4a00; font-weight: 800;
+    }
+    .bundle-label {
+      display: block; margin: 4px 0 6px; font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase; color: #cfdcf5; position: relative;
+    }
+    .story-list { display: grid; gap: 8px; margin-bottom: 14px; position: relative; }
+    .story-slot {
+      display: flex; align-items: center; gap: 11px; width: 100%; text-align: left;
+      border: 1px solid rgba(255, 255, 255, 0.26); background: rgba(255, 255, 255, 0.1);
+      color: #f4f8ff; padding: 11px 12px; border-radius: 15px; min-width: 0;
+    }
+    .story-slot .slot-no {
+      flex: 0 0 31px; width: 31px; height: 31px; border-radius: 50%;
+      display: grid; place-items: center; background: rgba(255, 231, 168, 0.92);
+      color: #2c3157; font-weight: 800; font-size: calc(var(--fs) * 0.85);
+    }
+    .story-slot .slot-main { flex: 1; min-width: 0; }
+    .story-slot .slot-title { display: block; font-size: calc(var(--fs) * 1.0); font-weight: 800; line-height: 1.4; }
+    .story-slot .slot-meta { display: block; font-size: calc(var(--fs) * 0.8); color: #cfdcf5; line-height: 1.5; margin-top: 2px; }
+    .story-slot .slot-state { flex: 0 0 auto; font-size: calc(var(--fs) * 0.78); font-weight: 800; color: #ffe6a8; white-space: nowrap; }
+    .story-slot.is-current { background: rgba(255, 231, 168, 0.2); border-color: #ffe6a8; }
+    .story-slot.is-locked { opacity: 0.62; }
+    .story-slot.is-locked .slot-no { background: rgba(255, 255, 255, 0.22); color: #f4f8ff; }
+    .story-slot.is-locked .slot-state { color: #cfdcf5; }
+    .player-box {
+      position: relative; background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 231, 168, 0.5); border-radius: 17px;
+      padding: 13px 14px 14px; margin: 0 0 14px;
+    }
+    .player-label {
+      display: block; margin: 0 0 8px; font-size: calc(var(--fs) * 0.92);
+      font-weight: 800; color: #ffe6a8; line-height: 1.45;
+    }
+    .player-box audio { display: block; width: 100%; max-width: 100%; height: 48px; border-radius: 12px; accent-color: #ffe6a8; }
+    .player-box audio:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .audio-card > p.audio-note { font-size: calc(var(--fs) * 0.82); color: #d8e2f7; margin: 12px 0 0; position: relative; line-height: 1.65; }
+    .story-box {
+      background: rgba(255, 255, 255, 0.1); border-radius: 15px; padding: 16px;
+      font-size: var(--fs); line-height: 1.95; color: #f2f7ff; position: relative;
+    }
+    .story-box p { margin: 0 0 13px; }
+    .story-box p:last-child { margin-bottom: 0; }
+    .story-kicker { display: block; margin: 0 0 11px; font-size: calc(var(--fs) * 0.85); font-weight: 800; color: #ffe6a8; letter-spacing: 0.02em; }
+    /* ---------- collapsible transcript ---------- */
+    details.transcript { margin: -6px 0 16px; position: relative; }
+    details.transcript > summary {
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      list-style: none; cursor: pointer; padding: 10px 14px; border-radius: 13px;
+      background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 231, 168, 0.45);
+      font-size: calc(var(--fs) * 0.9); font-weight: 600; color: #ffe6a8;
+      line-height: 1.45; user-select: none; -webkit-user-select: none;
+    }
+    details.transcript > summary::-webkit-details-marker { display: none; }
+    details.transcript > summary:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    details.transcript > summary .t-chev { display: inline-block; font-size: 0.82em; transition: transform 0.18s ease; }
+    details.transcript[open] > summary .t-chev { transform: rotate(180deg); }
+    details.transcript[open] > .story-box { margin-top: 10px; }
+    /* ---------- single-player story list & custom player ---------- */
+    .player-box audio { display: none; }
+    button.story-slot { font-family: inherit; font-size: inherit; line-height: inherit; cursor: pointer; appearance: none; }
+    button.story-slot:hover { background: rgba(255, 255, 255, 0.18); }
+    button.story-slot:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .story-slot.is-current .slot-state::before { content: "▶ "; }
+    .story-slot[disabled], .story-slot.is-locked { cursor: default; }
+    .story-box[hidden] { display: none; }
+    .seek-row { display: flex; align-items: center; gap: 10px; margin-bottom: 13px; }
+    .time-txt { font-size: 13.5px; font-weight: 800; color: #e6eeff; min-width: 44px; text-align: center; font-variant-numeric: tabular-nums; }
+    .seek-bar { flex: 1; min-width: 0; accent-color: #ffe6a8; height: 8px; cursor: pointer; }
+    .ctrl-row { display: flex; justify-content: center; align-items: center; gap: 9px; flex-wrap: wrap; }
+    .skip-btn {
+      border: 1px solid rgba(255, 255, 255, 0.4); background: rgba(255, 255, 255, 0.14);
+      color: #fff; font-family: inherit; font-size: 14px; font-weight: 700;
+      padding: 11px 14px; border-radius: 13px; cursor: pointer;
+    }
+    .play-btn {
+      border: none; background: #ffe6a8; color: #2c3157; font-family: inherit;
+      font-size: 15.5px; font-weight: 600; padding: 12px 24px; border-radius: 13px; cursor: pointer;
+    }
+    .vol-box {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 8px; border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.4); background: rgba(255, 255, 255, 0.14);
+    }
+    .vol-btn {
+      flex: 0 0 auto; width: 32px; height: 32px; padding: 0;
+      display: inline-flex; align-items: center; justify-content: center;
+      border: none; background: transparent; border-radius: 9px;
+      color: #fff; font-size: 18px; line-height: 1; cursor: pointer;
+    }
+    .vol-bar { flex: 0 0 auto; width: 68px; min-width: 68px; accent-color: #ffe6a8; height: 8px; margin: 0; cursor: pointer; }
+    .vol-bar:disabled { opacity: 0.45; cursor: default; }
+    .vol-txt {
+      flex: 0 0 auto; min-width: 32px; text-align: right;
+      font-size: 12.5px; font-weight: 800; color: #e6eeff; font-variant-numeric: tabular-nums;
+    }
+    .vol-btn:focus-visible, .vol-bar:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .vol-note { margin: 9px 0 0; font-size: 13px; font-weight: 700; color: #ffe6a8; text-align: center; line-height: 1.6; }
+    @media (max-width: 360px) {
+      .vol-bar { width: 60px; min-width: 60px; }
+    }
+
+    /* ---------- footer ---------- */
+    footer {
+      margin-top: 26px; padding: 18px 4px 10px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--ink-2); text-align: center; line-height: 1.8;
+    }
+    footer .foot-copy { font-weight: 700; color: var(--ink); }
+    footer .foot-note { margin-top: 4px; }
+    footer .foot-ai { margin-top: 4px; font-size: 12px; line-height: 1.7; }
+    .to-top {
+      display: inline-block; margin: 14px auto 0; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink-2); font-family: inherit; font-size: 13.5px;
+      font-weight: 800; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+    }
+
+    /* ---------- bottom tabs ---------- */
+    .tabbar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+      background: rgba(255, 253, 246, 0.96);
+      border-top: 1px solid var(--line);
+      padding: 7px 8px calc(7px + env(safe-area-inset-bottom));
+      backdrop-filter: blur(10px);
+    }
+    @media (prefers-color-scheme: dark) {
+      .tabbar { background: rgba(15, 27, 34, 0.96); }
+    }
+    .tabbar-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+    .tab {
+      border: none; background: transparent; font-family: inherit; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      padding: 7px 2px 6px; border-radius: 14px; color: var(--ink-2); min-width: 0;
+    }
+    .tab .t-icon { font-size: 20px; line-height: 1; }
+    .tab .t-label { font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: 0.03em; line-height: 1.2; text-align: center; }
+    .tab.active { background: var(--sky-tint); color: var(--sky-deep); }
+
+    /* ---------- reader ---------- */
+    .reader {
+      position: fixed; inset: 0; z-index: 40; background: var(--paper);
+      overflow-y: auto; -webkit-overflow-scrolling: touch;
+      padding-bottom: calc(34px + env(safe-area-inset-bottom));
+      display: none;
+    }
+    .reader.open { display: block; }
+    body.locked { overflow: hidden; }
+    .reader-bar {
+      position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px;
+      padding: 10px 12px; background: rgba(255, 253, 246, 0.97);
+      border-bottom: 1px solid var(--line); backdrop-filter: blur(8px);
+    }
+    @media (prefers-color-scheme: dark) { .reader-bar { background: rgba(15, 27, 34, 0.97); } }
+    .back-btn {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink);
+      font-family: inherit; font-size: 14.5px; font-weight: 800; padding: 9px 14px;
+      border-radius: 12px; cursor: pointer; white-space: nowrap;
+    }
+    .font-btns { margin-left: auto; display: flex; align-items: center; gap: 5px; }
+    .font-btns span { font-family: var(--label); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); font-weight: 700; }
+    .font-btn {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink-2);
+      font-family: var(--display); font-size: 14px; font-weight: 700; min-width: 34px;
+      padding: 7px 8px; border-radius: 10px; cursor: pointer; line-height: 1.2;
+    }
+    .font-btn[data-font="b"] { font-size: 17px; }
+    .font-btn[data-font="xl"] { font-size: 20px; }
+    .font-btn.on { background: var(--sky); border-color: var(--sky); color: #fff; }
+    .reader-inner { max-width: 720px; margin: 0 auto; padding: 18px 18px 0; }
+    .reader-art {
+      border-radius: 20px; height: 120px; margin-bottom: 16px; position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #e3f6ff, #fff5e0);
+    }
+    .reader-art.warm { background: linear-gradient(160deg, #ffe9e0, #fff6e2); }
+    .reader-art.mint { background: linear-gradient(160deg, #e4f6ef, #f2fbfc); }
+    .reader-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .reader-kicker {
+      font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: 0.07em;
+      text-transform: uppercase; color: var(--coral-deep); margin: 0 0 6px;
+    }
+    .reader h1 {
+      font-family: var(--display); font-weight: 700;
+      font-size: 30px; line-height: 1.22; margin: 0 0 10px; letter-spacing: -0.01em;
+    }
+    .reader-meta {
+      display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 13px; color: var(--ink-2);
+      font-weight: 700; padding-bottom: 14px; border-bottom: 1px dashed var(--line); margin-bottom: 16px;
+    }
+    .reader .body p { font-size: var(--fs); line-height: 1.8; margin: 0 0 1.05em; color: var(--ink); }
+    .reader .body p.lead-p { font-weight: 700; color: var(--ink); background: var(--paper-2); border-radius: 14px; padding: 14px 15px; }
+    .info-box { background: var(--sky-tint); border-radius: 16px; padding: 15px 16px; margin: 18px 0; }
+    .info-box h3 {
+      font-family: var(--display); font-weight: 700; font-size: 20px;
+      margin: 0 0 8px; color: var(--sky-deep);
+    }
+    .info-box dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 15px; }
+    .info-box dt { font-weight: 800; color: var(--ink); }
+    .info-box dd { margin: 0; color: var(--ink-2); }
+    @media (max-width: 430px) {
+      .info-box dl { grid-template-columns: 1fr; gap: 2px; }
+      .info-box dd { margin-bottom: 8px; }
+    }
+    .tip-box {
+      border-left: 5px solid var(--coral); background: var(--coral-tint);
+      border-radius: 0 14px 14px 0; padding: 13px 15px; margin: 18px 0 10px; font-size: 15.5px; line-height: 1.7;
+    }
+    .tip-box strong { color: var(--coral-deep); }
+    .check-note {
+      display: flex; gap: 9px; align-items: flex-start; background: var(--sand);
+      border-radius: 14px; padding: 12px 14px; margin: 14px 0; font-size: 14.5px; line-height: 1.7; color: var(--ink);
+    }
+    @media (prefers-color-scheme: dark) { .check-note { color: #ffe2b0; } }
+    .check-note b { color: var(--coral-deep); }
+    .photo-gallery { display: grid; gap: 14px; margin: 18px 0 6px; }
+    @media (min-width: 620px) { .photo-gallery { grid-template-columns: 1fr 1fr; } }
+    .photo-gallery figure { margin: 0; }
+    .photo-gallery img {
+      display: block; width: 100%; height: auto; border-radius: 16px;
+      background: var(--paper-2); box-shadow: var(--shadow);
+    }
+    .photo-gallery figcaption { font-size: 13.5px; line-height: 1.6; color: var(--ink-2); margin: 7px 3px 0; }
+    .photo-gallery .wide { grid-column: 1 / -1; }
+    .photo-gallery .wide img { max-height: 520px; object-fit: cover; }
+    .reader-foot { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); text-align: center; line-height: 1.7; }
+    .reader-more { margin-top: 18px; }
+    .reader-more h3 { font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 8px; color: var(--ink-2); }
+    .more-btn {
+      display: block; width: 100%; text-align: left; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink); font-family: inherit; font-size: 15px;
+      font-weight: 700; padding: 12px 14px; border-radius: 13px; margin-bottom: 8px; cursor: pointer;
+    }
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J0VTBJP15F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-J0VTBJP15F');
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">🌊 Blue Wave Korea <small>Bản tiếng Việt</small></div>
+    </div>
+
+    <section class="hero">
+      <p class="eyebrow">Du lịch · Tản bộ · Lễ hội mùa đông · Mẹo Hàn Quốc</p>
+      <h1>Đi bộ chậm rãi dọc bờ biển xanh của Busan</h1>
+      <p class="lead">Những tuyến dạo ven biển có thể đi thong thả, chương trình diễn ra quanh Busan và Gyeongnam trong tháng 12 và tháng 1, cùng những mẹo thiết thực cho chuyến đi Hàn Quốc — tất cả bằng tiếng Việt dễ đọc.</p>
+      <svg class="hero-art" viewBox="0 0 900 100" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <circle cx="770" cy="30" r="25" fill="#ffcf5c" opacity="0.92" />
+        <circle cx="770" cy="30" r="35" fill="#ffe6a8" opacity="0.5" />
+        <path d="M690 46 q16 -13 32 0 M699 37 q7 -7 14 0" stroke="#8fcbe4" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.9" />
+        <path d="M0 66 q28 -12 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#bfe9fb" />
+        <path d="M0 78 q28 -11 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#8fd6f2" opacity="0.95" />
+        <path d="M0 90 q28 -9 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#5cc0e6" opacity="0.75" />
+        <g opacity="0.95">
+          <path d="M370 60 h34 l-7 9 h-20 z" fill="#ffffff" />
+          <path d="M387 60 v-16 l14 16 z" fill="#ffffff" />
+        </g>
+      </svg>
+    </section>
+
+    <div class="fact-row" aria-label="Trong số này">
+      <span><b>5</b>tuyến đi bộ ven biển</span>
+      <span><b>13</b>sự kiện mùa đông</span>
+      <span><b>4</b>mẹo du lịch Hàn Quốc</span>
+      <span><b>6 phút</b>truyện cổ tích trước giờ ngủ</span>
+    </div>
+
+    <h2 class="pick-title">Đáng chú ý tuần này <span class="line"></span></h2>
+    <div class="pick-grid">
+      <button class="pick" type="button" data-open="lucce">
+        <span class="p-emoji" aria-hidden="true">🏮</span>
+        <span class="p-body">
+          <span class="p-kicker">Gần Gwangalli · đến hết ngày 10/1</span>
+          <span class="p-strong">Đèn tạo hình hoa sơn trà rực sáng tại Công viên ven biển Millak</span>
+        </span>
+      </button>
+      <button class="pick blue" type="button" data-open="drone">
+        <span class="p-emoji" aria-hidden="true">✨</span>
+        <span class="p-body">
+          <span class="p-kicker">Thứ Bảy, 26/12 · 19 giờ và 21 giờ</span>
+          <span class="p-strong">Drone Show Gwangalli: Ông già Noel và bạn bè bay lên bầu trời</span>
+        </span>
+      </button>
+    </div>
+
+    <section id="sec-travel" class="section active" aria-label="Du lịch và Tản bộ">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🌊</span>Du lịch và Tản bộ</h2>
+        <p>Những tuyến đi bộ ven biển nhẹ nhàng, chọn cho những ngày thong thả. Mỗi bài có thông tin đi lại, nhà vệ sinh và bậc thang.</p>
+        <div class="swash"></div>
+      </div>
+      <div class="grid" id="list-travel"></div>
+    </section>
+
+    <section id="sec-festival" class="section" aria-label="Lễ hội và Sự kiện">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🎉</span>Lễ hội và Sự kiện</h2>
+        <p>Lễ hội ánh sáng và sự kiện mùa đông ở Busan và Gyeongnam từ tháng 12/2026 đến tháng 1/2027. Hãy kiểm tra lại ngày giờ một lần nữa trước khi khởi hành.</p>
+        <div class="swash"></div>
+      </div>
+
+      <div class="cal-box">
+        <h3>Tháng 12 trong một cái nhìn</h3>
+        <div class="cal" data-year="2026" data-month="12">
+          <div class="dow sun">CN</div>
+          <div class="dow">T2</div>
+          <div class="dow">T3</div>
+          <div class="dow">T4</div>
+          <div class="dow">T5</div>
+          <div class="dow">T6</div>
+          <div class="dow">T7</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day mark-soft">4</div>
+          <div class="day">5</div>
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day mark-soft">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day">15</div>
+          <div class="day">16</div>
+          <div class="day">17</div>
+          <div class="day mark">18</div>
+          <div class="day mark">19</div>
+          <div class="day mark">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day mark">24</div>
+          <div class="day mark">25</div>
+          <div class="day mark">26</div>
+          <div class="day mark">27</div>
+          <div class="day">28</div>
+          <div class="day">29</div>
+          <div class="day">30</div>
+          <div class="day mark">31</div>
+        </div>
+        <div class="cal-guide">
+          <span><i class="dot sun"></i>Ngày có sự kiện (18, 19, 20, 24, 25, 26, 27, 31/12)</span>
+          <span><i class="dot sky"></i>Bắt đầu mới (4/12: lễ hội ánh sáng; 10/12: ưu đãi đặc biệt Onnuri)</span>
+        </div>
+      </div>
+
+      <div class="cal-box">
+        <h3>Tháng 1 trong một cái nhìn</h3>
+        <div class="cal" data-year="2027" data-month="1">
+          <div class="dow sun">CN</div>
+          <div class="dow">T2</div>
+          <div class="dow">T3</div>
+          <div class="dow">T4</div>
+          <div class="dow">T5</div>
+          <div class="dow">T6</div>
+          <div class="dow">T7</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day mark">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day">4</div>
+          <div class="day">5</div>
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day mark-soft">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day mark">15</div>
+          <div class="day mark">16</div>
+          <div class="day mark">17</div>
+          <div class="day">18</div>
+          <div class="day">19</div>
+          <div class="day">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day">24</div>
+          <div class="day">25</div>
+          <div class="day">26</div>
+          <div class="day">27</div>
+          <div class="day">28</div>
+          <div class="day">29</div>
+          <div class="day">30</div>
+          <div class="day mark-soft">31</div>
+        </div>
+        <div class="cal-guide">
+          <span><i class="dot sun"></i>Ngày bình minh và lễ hội (1/1: bình minh năm mới và pháo hoa; 15–17/1: lễ hội hồng treo gió Haman và gấu Bắc Cực Haeundae)</span>
+          <span><i class="dot sky"></i>Lễ hội ánh sáng kết thúc (10/1: Millak Lucce và đèn Haeundae; 31/1: Gwangbok-ro và Goseong)</span>
+        </div>
+      </div>
+
+      <div class="grid" id="list-festival"></div>
+    </section>
+
+    <section id="sec-tips" class="section" aria-label="Mẹo du lịch Hàn Quốc">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🧭</span>Mẹo du lịch Hàn Quốc</h2>
+        <p>Những điều thực tế cho du khách: đi lại thế nào, mua sắm ở chợ, thời tiết mùa đông và gọi ai khi cần giúp đỡ.</p>
+        <div class="swash"></div>
+      </div>
+      <div class="grid" id="list-tips"></div>
+    </section>
+
+    <section id="sec-audio" class="section" aria-label="Truyện cổ tích Hàn Quốc trước giờ đi ngủ">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🛏️</span>Truyện cổ tích Hàn Quốc trước giờ đi ngủ</h2>
+        <p>Một góc yên tĩnh cho cuối ngày — ô cửa nhỏ nhìn vào truyền thống kể chuyện của Hàn Quốc.</p>
+        <div class="swash"></div>
+      </div>
+
+      <div class="audio-card">
+        <h2>🛏️ Truyện cổ tích Hàn Quốc trước giờ đi ngủ</h2>
+        <span class="audio-theme">Bộ hiện tại · Những câu chuyện ấm áp về lòng tốt và lòng biết ơn · Đêm 3: Mở câu 1–3</span>
+        <p class="audio-lead">Phòng nghe yên tĩnh với truyện dân gian truyền thống Hàn Quốc, được kể lại nhẹ nhàng bằng tiếng Việt cho trẻ em và bất cứ ai muốn thư giãn trước khi ngủ. Mỗi câu chuyện dài khoảng 5 phút. Hãy chọn một câu chuyện trong danh sách bên dưới để nghe.</p>
+
+        <div class="reset-guide" role="note" aria-label="Cách hoạt động của phòng âm thanh 3 đêm">
+          <div class="reset-guide-title">🛏️ Cách phòng âm thanh hoạt động</div>
+          <p>Đêm 1: mở câu 1. Đêm 2: mở thêm câu 2. Đêm 3: mở cả ba câu chuyện để nghe.</p>
+          <p class="reset-key">Vào nửa đêm của đêm thứ tư, ba câu chuyện sẽ được gỡ xuống và một bộ ba câu chuyện mới bắt đầu.</p>
+          <p class="reset-tip">💛 Nếu có câu chuyện nào làm bạn thích thú, hãy nghe trong ba đêm nhé.</p>
+        </div>
+
+        <span class="bundle-label">Bộ hiện tại</span>
+        <div class="story-list" aria-label="Chọn một câu chuyện">
+          <button type="button" class="story-slot is-current" data-story="1" data-src="../audio/vi/story_01.mp3" data-kicker="Câu 1 · Hai anh em thương nhau" aria-current="true">
+            <span class="slot-no">1</span>
+            <span class="slot-main"><span class="slot-title">Hai anh em thương nhau</span><span class="slot-meta">Giọng đọc tiếng Việt · khoảng 5 phút</span></span>
+            <span class="slot-state">Đang mở</span>
+          </button>
+          <button type="button" class="story-slot" data-story="2" data-src="../audio/vi/story_02.mp3" data-kicker="Câu 2 · Chim khách trả ơn">
+            <span class="slot-no">2</span>
+            <span class="slot-main"><span class="slot-title">Chim khách trả ơn</span><span class="slot-meta">Giọng đọc tiếng Việt · khoảng 5 phút</span></span>
+            <span class="slot-state">Đang mở</span>
+          </button>
+          <button type="button" class="story-slot" data-story="3" data-src="../audio/vi/story_03.mp3" data-kicker="Câu 3 · Cô dâu ốc">
+            <span class="slot-no">3</span>
+            <span class="slot-main"><span class="slot-title">Cô dâu ốc</span><span class="slot-meta">Giọng đọc tiếng Việt · khoảng 5 phút</span></span>
+            <span class="slot-state">Đang mở</span>
+          </button>
+        </div>
+
+        <div class="player-box" id="playerBox" aria-label="Câu 1 · Hai anh em thương nhau">
+          <span class="player-label" id="playerLabel">▶ Câu 1 · Hai anh em thương nhau</span>
+          <audio id="storyAudio" preload="metadata" src="../audio/vi/story_01.mp3"></audio>
+          <div class="seek-row">
+            <span class="time-txt" id="curTime">0:00</span>
+            <input class="seek-bar" id="seekBar" type="range" min="0" max="0" value="0" step="0.1" aria-label="Vị trí phát" />
+            <span class="time-txt" id="durTime">0:00</span>
+          </div>
+          <div class="ctrl-row">
+            <button class="skip-btn" id="btnBack5" type="button">⏪ Lùi 5 giây</button>
+            <button class="play-btn" id="btnPlay" type="button">▶ Phát</button>
+            <button class="skip-btn" id="btnFwd5" type="button">Tiến 5 giây ⏩</button>
+            <div class="vol-box" id="volBox">
+              <button class="vol-btn" id="btnMute" type="button" aria-label="Tắt tiếng">🔊</button>
+              <input class="vol-bar" id="volBar" type="range" min="0" max="100" value="100" step="1" aria-label="Điều chỉnh âm lượng" />
+              <span class="vol-txt" id="volTxt" aria-hidden="true">100&#37;</span>
+            </div>
+          </div>
+          <p class="vol-note" id="volNote" hidden>Trên thiết bị này, bạn có thể chỉnh âm lượng bằng nút âm lượng ở cạnh điện thoại.</p>
+        </div>
+
+        <details class="transcript" id="transcriptBox">
+          <summary>📖 Xem bản chép lời <span class="t-chev" aria-hidden="true">▼</span></summary>
+          <div class="story-box story-panel" data-story="1">
+            <span class="story-kicker">Câu 1 · Hai anh em thương nhau</span>
+            <p>Ngày xửa ngày xưa, ở rìa một ngôi làng nhỏ, có hai anh em trai thương nhau lắm. Người anh ở ngôi nhà bên trái, người em ở ngôi nhà bên phải. Giữa hai nhà không có bức tường nào, sân nhà mở ra thành một khoảng sân chung.</p>
+            <p>Mùa xuân, hoa dại nở vàng khắp sân; mùa hạ, hoa hướng dương vươn cao; mùa thu, những bó lúa xếp cao đến tận mái hiên. Bên cạnh hai ngôi nhà còn có bụi tre xanh vươn tán, chiếc võng nhỏ đung đưa trong gió.</p>
+            <p>Người anh có vợ và đàn con nhỏ, nên mâm cơm tối nào cũng rộn ràng tiếng cười. Sáng sớm, lũ trẻ chạy khắp sân; chiều về, tiếng cười của chúng bay lên tận vòm lá.</p>
+            <p>Người em sống một mình, đêm yên ắng thường ngồi trên hiên nhà đếm sao rồi ngủ thiếp đi lúc nào không hay.</p>
+            <p>Hai anh em từ nhỏ đã quấn quýt bên nhau. Mùa xuân cùng ra suối bắt cá, mùa hạ cùng nằm dưới gốc cây, mùa đông cùng sưởi ấm bên bếp lửa.</p>
+            <p>Khi mẹ gần đến lúc phải đi xa, bà đặt tay hai con lên nhau và dặn: “Hai con là nhà của nhau đấy.” Hai anh em ghi nhớ câu ấy suốt đời.</p>
+            <p>Năm nào đến mùa gặt, hai anh em cũng chia đôi số lúa trong ruộng nhà mình. Người anh lo phần lúa của em mình trông ít đi; người em lo nhà anh đông miệng ăn.</p>
+            <p>Nhưng chẳng ai nói ra, chỉ mỉm cười, khoác vai nhau và bảo: “Năm nay lại được mùa rồi.”</p>
+            <p>Một đêm thu nọ, trăng sáng vằng vặc, sân nhà lấp lánh như rắc bạc. Người em ngồi trên hiên, đếm những bó lúa của mình rồi thì thầm: “Nhà anh có đông con. Mình phải mang bớt sang cho anh một ít mới được.”</p>
+            <p>Nghĩ vậy, người em gom một bó lúa thật chắc, rón rén bước sang sân nhà anh. Em đặt nhẹ bó lúa lên đống lúa của anh rồi quay về nhà, ngủ một giấc ngon lành như chưa có chuyện gì.</p>
+            <p>Cùng đêm ấy, người anh cũng trằn trọc không ngủ được. Anh ngồi bên hiên nhà và thì thầm: “Em mình vẫn còn ở một mình. Mình phải mang sang cho em một ít.”</p>
+            <p>Thế rồi anh cũng vác một bó lúa, đặt nhẹ vào sân nhà em rồi trở về.</p>
+            <p>Sáng hôm sau, mỗi người thấy đống lúa nhà mình vẫn y như cũ. “Ủa? Sao không vơi đi chút nào?” Hai anh em nhìn nhau, phì cười rồi ăn sáng mà không nói một lời.</p>
+            <p>Đêm ấy, rồi đêm sau nữa, cả hai lại vác bó lúa ra đi. Trăng sáng đến nỗi in rõ bóng người trên sân, nhưng lần nào họ cũng đi lệch giờ nhau nên chẳng gặp được.</p>
+            <p>Đến đêm thứ ba, hai anh em gặp nhau ngay giữa sân nhà. Người anh vác một bó lúa, người em cũng vác một bó lúa. Họ nhìn nhau thật lâu, rồi cả hai cùng hiểu ra mọi chuyện.</p>
+            <p>Người em bật cười trước: “Anh ơi, anh cũng đang mang lúa sang nhà em à?” Người anh cũng cười theo: “Thì em cũng vậy còn gì.” Hai anh em cùng đặt bó lúa xuống và ôm chầm lấy nhau giữa sân trăng.</p>
+            <p>“Anh lúc nào cũng nghĩ cho em.” “Em đâu có khác gì anh. Hai anh em mình thương nhau thế này, còn gì phải ghen tị nữa đâu.”</p>
+            <p>Đêm ấy, hai anh em ngồi cạnh nhau ngắm sao thật lâu. Gió khẽ lướt qua những bó lúa. Cuối cùng chẳng có bó lúa nào được chuyển đi, nhưng lòng cả hai lại ấm áp hơn cả ngày mùa bội thu.</p>
+            <p>Khi mùa đông đến, câu chuyện lại có thêm vài điều thật đáng yêu. Một đêm tuyết trắng, người anh đang bên bếp lửa bỗng nhớ đến căn buồng của em: “Em mình ở một mình, chắc lạnh lắm.” Anh mang một bó củi đến trước cửa nhà em. Sáng ra, người em thấy củi, cười thật lâu.</p>
+            <p>Đêm hôm sau, người em lại để một giỏ củ cải tươi trước sân nhà anh. Lũ trẻ thấy vậy, vui sướng nhảy nhót quanh sân. Hai anh em chẳng ai nhắc đến chuyện ấy, sáng hôm sau chỉ hỏi nhau: “Tối qua anh ngủ ngon chứ?”</p>
+            <p>Mùa xuân về, hai anh em lại cùng ra đồng. Người anh cấy lúa thì người em dẫn nước vào ruộng; người em làm phẳng luống thì người anh phủ đất lên. Buổi trưa, hai người ngồi dưới bóng tre chia nhau cơm nắm, rồi cười: “Ngày mưa nhớ chia đôi chiếc nón mà ra thăm ruộng nhé.”</p>
+            <p>Đêm mùa hè, họ trải chiếu ngay giữa sân, nằm cạnh nhau đếm sao. Khi lũ trẻ nhà anh đếm “một, hai, ba” rồi ngủ thiếp đi, hai anh em nhẹ nhàng giăng màn che cho chúng khỏi muỗi. Ngoài vườn, những chú đom đóm lập lòe, tiếng dế kêu rỉ rả trong bụi cỏ.</p>
+            <p>Mùa thu năm sau, cả làng mở hội mừng mùa gặt. Hai anh em ngồi chung một mâm cơm, lũ trẻ hát vang quanh họ. Người anh xới thêm cơm vào bát cho em, người em rót nước vào chén cho anh. Dân làng nhìn thấy, ai cũng mỉm cười gật đầu.</p>
+            <p>Từ đó, hai anh em vẫn ngày ngày chăm sóc ruộng nhà nhau và chia nhau bữa cơm. Dù mùa đông tuyết phủ trắng xóa, giữa hai ngôi nhà vẫn có một lối mòn nhỏ in dấu chân qua lại. Người trong làng mỗi lần đi qua lại mỉm cười nói với nhau: “Đấy, nhà của hai anh em thương nhau nhất làng đấy.”</p>
+            <p>Bạn thân mến, câu chuyện đêm nay đến đây là hết rồi. Lòng muốn chia sẻ cứ lớn dần lên mỗi khi ta trao đi một chút gì đó. Hãy giữ câu chuyện ấy trong tim nhé. Chúc bạn một giấc ngủ thật ngon, và những giấc mơ đẹp như ánh trăng ngoài kia.</p>
+          </div>
+          <div class="story-box story-panel" data-story="2" hidden>
+            <span class="story-kicker">Câu 2 · Chim khách trả ơn</span>
+            <p>Ngày xửa ngày xưa, ở một thung lũng nhỏ tên là Thung lũng Chim Khách, có một chàng tiều phu trẻ hiền lành sống trong ngôi nhà tranh dưới chân núi. Trong thung lũng, cây nào cũng có chim khách làm tổ, tiếng hót ríu rít vang cả ngày. Sáng nào chàng cũng vác bó củi lên núi, chiều về lại ngồi trước hiên vừa ăn cơm vừa nghe chim hót. Dân làng mỉm cười gọi chàng là “chàng trai yêu chim”.</p>
+            <p>Bên hiên nhà chàng có chiếc võng nhỏ đung đưa trong gió, cạnh bụi tre xanh và ao sen hồng thơm ngát. Cây mai vàng trước sân năm nào cũng trổ hoa rực rỡ, chim khách kéo nhau về đậu kín cành, hót líu lo như kể chuyện vui.</p>
+            <p>Một ngày đầu xuân, chàng vào rừng kiếm củi, bỗng nghe tiếng chim kêu thảm thiết: “Két… két…” Nghe buồn quá, chàng dừng bước. Chàng men theo tiếng kêu vào bãi cỏ, thấy một chú chim khách nhỏ vừa rơi từ tổ xuống.</p>
+            <p>Chú chim con nằm co ro trong bụi cỏ, run lẩy bẩy. Một chân nhỏ bị gãy quặp sang một bên, cánh lấm lem bùn đất. Chàng quỳ xuống, nâng chim nhỏ lên bằng hai bàn tay thật nhẹ: “Chắc con sợ lắm. Không sao đâu, ta đưa con về nhà nhé.” Trên cành cao, chim mẹ đậu nhìn theo.</p>
+            <p>Chàng mang chim về nhà, đặt lên đống rơm ấm áp. Chàng nhặt một cành cây mảnh nẹp chỗ chân đau, rồi lấy lá cỏ mềm quấn quanh thật cẩn thận. “Nằm yên nghỉ nhé, rồi con sẽ lành thôi.” Chú chim tròn xoe đôi mắt, ngước lên nhìn chàng thật lâu.</p>
+            <p>Sáng nào chàng cũng rót nước cho chim uống, tối đến lại nhẹ nhàng xoa chỗ chân đau. Chim mẹ đậu trên mái nhà quan sát, thỉnh thoảng ngậm con sâu nhỏ đặt lên mép hiên. Chú chim con dần khỏe lại, đôi mắt mỗi ngày một sáng hơn.</p>
+            <p>Vài hôm sau, chú chim bắt đầu vỗ cánh tập bay. Rồi nửa tháng sau, vào buổi sáng đầy nắng, chim từ đống rơm bay lên, đậu trên lòng bàn tay chàng một lúc rồi vút lên bầu trời xanh. “Tạm biệt chim khách, nhớ giữ gìn sức khỏe nhé.” Chú chim đậu trên cành mai, kêu ba tiếng rồi bay về phía rừng sâu. Chàng đứng ngắm mãi, lòng ấm áp lạ thường.</p>
+            <p>Từ đó, mỗi độ xuân về, chú chim khách lại đậu trên cành mai trước sân, hót những bài ca dịu dàng. “Lại đến thăm ta rồi à?” Chú chim nghiêng đầu, kêu lên như đáp lại. Chàng đứng dưới gốc mai, lòng nhẹ nhõm như được xoa dịu sau ngày dài.</p>
+            <p>Mùa xuân năm sau, chim khách bay về với một vật nhỏ trong mỏ rồi nhả xuống giữa sân. Đó là một hạt bầu lớn. Chàng nâng hạt lên ngắm thật lâu rồi đem trồng ở chân bức tường đất cạnh nhà. “Hạt nhỏ ơi, lớn nhanh nhé.” Chú chim đậu trên bờ tường, nghiêng đầu nhìn chàng vun đất.</p>
+            <p>Mưa xuân tưới mát, nắng vàng vỗ về, dây bầu lớn rất nhanh. Dây bò qua bờ tường, leo lên tận mái nhà tranh, lá xanh rì rào trước gió. Mùa hè đi qua, ba quả bầu to đùng đung đưa dưới nắng, căng tròn như đang mỉm cười.</p>
+            <p>Mùa thu đến, chàng cắt thử một quả bầu. Trong quả thứ nhất là gạo trắng đầy ắp; quả thứ hai là vải bông mềm mại; còn quả thứ ba chứa đầy những đồng tiền đồng xưa lấp lánh. Chàng đứng lặng đi hồi lâu, không nói nên lời.</p>
+            <p>Trên cành mai trước sân, chú chim khách đậu yên lặng ngắm chàng. Chàng ngẩng lên: “Thì ra là con tặng ta. Cảm ơn chim khách nhé.” Chú chim kêu một tiếng, khẽ xòe đôi cánh rồi nghiêng đầu như chào.</p>
+            <p>Chiều hôm ấy, chàng đong một bao gạo đầy mang sang nhà hàng xóm nghèo. “Xin bác nhận cho. Năm nay nhà mình có cơm ấm no hơn nhé.” Trước khi trời trở lạnh, chàng may vải bông thành tấm chăn ấm. Còn tiền đồng, chàng dùng sửa lại giếng làng cho cả thôn có nước sạch.</p>
+            <p>Lũ trẻ nhà hàng xóm ôm bao gạo chạy khắp sân, vừa chạy vừa reo: “Tối nay nhà được ăn cơm trắng rồi.” Chàng nghe tiếng reo mà bước về nhà, gió chiều hơi se lạnh, nhưng lòng thì ấm như lửa bếp.</p>
+            <p>Tối hôm đó, chàng ngồi ăn cơm cùng nhà hàng xóm. Nồi cơm trắng thơm lừng, lũ trẻ ăn không sót một hạt nào. Chàng nhìn các bé mà mỉm cười: “Tất cả cũng nhờ chú chim khách đấy.”</p>
+            <p>Một ngày đầu đông, tuyết bắt đầu rơi. Chàng sờ tấm chăn bông mới, thấy mềm ấm vô cùng, liền nói khẽ: “Cảm ơn chim khách. Mùa đông này chẳng còn lạnh nữa đâu.”</p>
+            <p>Đêm đông, chàng cuộn mình trong tấm chăn ấm, ngủ một giấc thật yên bình. Ngoài khung cửa sổ, chú chim khách đậu trên cành cây phủ tuyết, hót khẽ như hát ru. Chàng nghe tiếng hót dịu dàng ấy rồi từ từ nhắm mắt.</p>
+            <p>Mùa xuân năm sau, chim khách lại trở về. Chàng trồng một cây mai nhỏ ở góc sân, nói với chim: “Cứ về đây nghỉ ngơi nhé.” Chú chim làm tổ trên cây mai ấy, mỗi mùa xuân lại hót cho chàng nghe.</p>
+            <p>Dân làng gọi chú chim ấy là “chim khách trả ơn”. Mỗi độ xuân về, nghe tiếng chim hót trên cành mai, mọi người lại bảo nhau: “Có một loài chim không bao giờ quên một chút ân tình bé nhỏ.”</p>
+            <p>Bạn thân mến, câu chuyện đêm nay đến đây là hết rồi. Một chút lòng tốt trao đi lặng lẽ, rồi một ngày xuân nào đó sẽ trở về nhẹ nhàng như hạt bầu chim khách mang đến. Hãy giữ câu chuyện ấy trong tim nhé. Chúc bạn một giấc ngủ thật ngon, và những giấc mơ đẹp như ánh trăng ngoài kia.</p>
+          </div>
+          <div class="story-box story-panel" data-story="3" hidden>
+            <span class="story-kicker">Câu 3 · Cô dâu ốc</span>
+            <p>Ngày xửa ngày xưa, ở một ngôi làng có những cánh đồng lúa rộng xanh mướt, có một chàng trai hiền lành sống một mình. Ngôi nhà tranh nhỏ xinh nằm cạnh bụi tre xanh, bên hiên có chiếc võng nhỏ đung đưa, đầu sân là ao sen hồng nở thơm ngát. Tinh mơ chàng ra đồng, chiều muộn vác gùi trở về, là một người chăm chỉ và dịu dàng.</p>
+            <p>Một ngày đầu xuân, chàng đang cày ruộng thì thấy giữa làn nước có ánh gì lấp lánh. Chàng đưa tay xuống mò, nhấc lên: một con ốc nước. Nước còn đọng long lanh trên chiếc vỏ xanh biếc, trông như một viên ngọc nhỏ.</p>
+            <p>Chàng trai đặt con ốc trên lòng bàn tay, ngắm thật lâu. Rồi chàng mỉm cười bảo: “Nếu để cháu ở ngoài ruộng, người ta sẽ giẫm lên mất. Về nhà với anh nhé.” Chàng đặt con ốc vào chiếc lu nước trong mát ở góc nhà.</p>
+            <p>Từ hôm đó, sáng nào chàng cũng thay nước trong lu cho ốc. “Đêm qua ngủ ngon không?” Con ốc chỉ nằm yên trong nước, nhưng mỗi lần thấy chiếc vỏ nhỏ lấp lánh, lòng chàng thấy vui vô cùng.</p>
+            <p>Thế rồi vài hôm sau, một chuyện lạ bắt đầu xảy ra. Chàng đi làm về, trên bàn đã có bữa cơm nóng hổi, khói bốc nghi ngút. Có cả canh nữa, và rau xanh được trộn bày biện gọn gàng.</p>
+            <p>“Ủa? Sáng nay mình nấu cơm rồi à?” Chàng nghiêng đầu ngơ ngác. Ngoài sân, quần áo phơi thành hàng ngay ngắn. Trong nhà quét dọn sạch sẽ. Bên bếp củi đã xếp gọn gàng.</p>
+            <p>Chàng sang hỏi nhà bên. “Hôm nay bác có qua nhà cháu nấu cơm giúp không?” Bác hàng xóm lắc đầu: “Không đâu, cả ngày nay bác ở ngoài ruộng mà.” Chàng càng tò mò hơn.</p>
+            <p>Đêm hôm đó, chàng ngồi bên mâm cơm bốc khói. Hơi ấm phả lên mặt, bao mệt mỏi cả ngày tan biến. “Ai đã làm giúp mình những việc này? Người ấy thật tốt bụng.”</p>
+            <p>Chàng quyết định: “Ngày mai mình về nhà sớm để xem.” Hôm sau, trời còn nắng cao, chàng đã làm xong việc rồi nhẹ nhàng về nhà. Chàng rón rén bước, ghé mắt qua khe cửa.</p>
+            <p>Thế là từ trong chiếc lu nước, một làn sương trắng dịu bay lên. Từ trong làn sương bước ra một cô gái mặc chiếc áo hanbok thật đẹp. Cô đeo tạp dề, vào bếp nấu cơm. Cô ra sân phơi quần áo, lau cửa sổ đến bóng loáng.</p>
+            <p>Chàng nín thở ngắm nhìn. Xong việc, cô gái ngồi nghỉ dưới mái hiên. Cô nhìn bầu trời ngoài cửa sổ và mỉm cười thật hiền. Nụ cười ấy đẹp dịu dàng.</p>
+            <p>Chàng chậm rãi mở cửa bước vào. “À, cho tôi xin lỗi.” Cô gái giật mình, đặt hai tay trước ngực. Cô vừa định lùi về phía lu nước, chàng vội nói khẽ: “Xin lỗi vì đã làm cô sợ. Tôi chỉ muốn nói lời cảm ơn thôi.”</p>
+            <p>Cô gái lặng im một lúc rồi chậm rãi thưa: “Tôi là con ốc mà anh nhặt được ngoài ruộng. Thấy anh chăm sóc tận tình, tôi muốn về đây để cảm ơn. Nấu cơm, giặt giũ là những việc tôi có thể làm.”</p>
+            <p>Cô nhìn quanh căn bếp rồi khẽ nói: “Tôi sống dưới nước lâu rồi nên còn vụng về chuyện bếp núc. Nhưng mỗi ngày tôi đang học thêm một chút.” Chàng lắc đầu: “Thế là đủ lắm rồi. Chỉ một bát cơm nóng đã làm tôi vui cả ngày.”</p>
+            <p>Chàng mỉm cười: “Vậy từ hôm nay, mình hãy cùng nhau sống trong ngôi nhà này nhé. Nấu cơm thì tôi phụ, sân vườn thì hai người cùng quét.” Cô gái cúi đầu, mỉm cười thật khẽ.</p>
+            <p>Từ đó, hai người sống bên nhau thật vui vẻ. Sáng sớm họ ngồi cạnh nhau trong bếp nấu cơm, ban ngày cùng ra đồng. Bàn tay cô gái khéo léo, việc đồng áng cô làm cũng giỏi. Chàng bảo cơm cô nấu là ngon nhất trên đời.</p>
+            <p>Chiều đến, hai người ngồi đối diện ngoài sân trò chuyện. Cô kể chuyện dưới nước: “Ngoài ruộng có những chú cá nhỏ bơi lội. Tối đến, ánh trăng trải con đường bạc trên mặt nước.” Chàng gật đầu chăm chú nghe.</p>
+            <p>Dân làng thấy ngôi nhà nhỏ lúc nào cũng nghi ngút khói bếp liền bàn tán: “Nhà ấy có phúc đấy.” Chàng nghe vậy chỉ mỉm cười. Một đêm Trung Thu, trăng tròn vành vạnh, những chiếc đèn ông sao vàng rực lấp lánh trước hiên; hai người ngồi bên nhau ngắm trăng, lòng ấm áp vô cùng.</p>
+            <p>Khi mùa đông đến, hai người ngồi cạnh bên bếp lửa rang hạt dẻ. Cô bóc một hạt đặt vào lòng bàn tay chàng: “Nóng đấy, anh cẩn thận nhé.” Chàng bảo hạt dẻ đó ngọt nhất trên đời. Ngoài cửa sổ, tuyết rơi nhè nhẹ.</p>
+            <p>Mùa thu về, sân nhà chất đầy những bó lúa vàng. Cô ngồi bên đống rơm hát khẽ một bài. Tiếng hát êm như tiếng sóng vỗ bờ. Chàng đặt chiếc gùi xuống, lắng nghe và ngước nhìn bầu trời.</p>
+            <p>Bạn thân mến, câu chuyện đêm nay đến đây là hết rồi. Một tấm lòng chăm sóc ai đó thật lòng rồi sẽ trở về như bát cơm nóng trên bàn. Hãy giữ câu chuyện ấy trong tim nhé. Chúc bạn một giấc ngủ thật ngon, và những giấc mơ đẹp như ánh trăng ngoài kia.</p>
+          </div>
+        </details>
+
+        <p class="audio-note">Cứ ba đêm, một bộ ba câu chuyện mới sẽ thay vào. Mỗi câu chuyện dài khoảng 5 phút. Câu chuyện mới sẽ được thêm vào khi có.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-copy">© 2026 Blue Wave Korea · Cấm sao chép và sử dụng cho huấn luyện AI.</div>
+      <div class="foot-note">Blue Wave Korea</div>
+      <div class="foot-ai">Một số hình minh họa và phần âm thanh Truyện cổ tích Hàn Quốc trước giờ đi ngủ trên trang này được tạo bằng công nghệ AI.</div>
+      <button class="to-top" type="button" id="btnTop">↑ Lên đầu trang</button>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="Chọn mục">
+    <div class="tabbar-inner">
+      <button class="tab active" type="button" data-sec="travel" aria-current="page">
+        <span class="t-icon" aria-hidden="true">🌊</span><span class="t-label">Tản bộ</span>
+      </button>
+      <button class="tab" type="button" data-sec="festival">
+        <span class="t-icon" aria-hidden="true">🎉</span><span class="t-label">Lễ hội</span>
+      </button>
+      <button class="tab" type="button" data-sec="tips">
+        <span class="t-icon" aria-hidden="true">🧭</span><span class="t-label">Mẹo</span>
+      </button>
+      <button class="tab" type="button" data-sec="audio">
+        <span class="t-icon" aria-hidden="true">🛏️</span><span class="t-label">Cổ tích</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-bar">
+      <button class="back-btn" type="button" id="btnBack">← Quay lại</button>
+      <div class="font-btns" role="group" aria-label="Cỡ chữ">
+        <span>Chữ</span>
+        <button class="font-btn" type="button" data-font="m" aria-label="Cỡ chữ chuẩn">A</button>
+        <button class="font-btn" type="button" data-font="b" aria-label="Cỡ chữ lớn hơn">A</button>
+        <button class="font-btn" type="button" data-font="xl" aria-label="Cỡ chữ lớn nhất">A</button>
+      </div>
+    </div>
+    <div class="reader-inner" id="readerInner"></div>
+  </div>
+
+  <script>
+    /* ==========================================================
+       Block dragging, copying and right-clicking on the article text.
+       Display behaviour only: the HTML text stays intact for search and AI,
+       and input/textarea, links, buttons and audio controls work as before.
+       ========================================================== */
+    (function () {
+      var okSel = 'input, textarea, select, option, a, button, audio, video, [contenteditable="true"]';
+      function allowed(el) {
+        return !!(el && el.closest && el.closest(okSel));
+      }
+      document.addEventListener("contextmenu", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("selectstart", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("copy", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+    })();
+
+    /* ==========================================================
+       Articles (ARTICLES)
+       ========================================================== */
+    const ARTICLES = [{"id": "millak", "cat": "travel", "chip": "Tản bộ quanh nhà", "title": "Công viên ven biển Millak: đường dạo ven biển bằng phẳng nhìn ra cầu Gwangandaegyo", "sub": "Công viên ven biển gần như không có bậc thang và nhiều ghế đá — giờ đang rực sáng với những tác phẩm đèn hoa sơn trà.", "date": "17/12/2026", "minutes": 3, "body": ["Công viên ven biển Millak nằm ngay sát mặt nước ở phường Millak, quận Suyeong, nối liền với đầu phía đông của bãi biển Gwangalli. Với bãi cỏ rộng và lối đi được chăm sóc kỹ càng, đây là chỗ dễ dàng cho một vòng dạo buổi sáng hoặc buổi tối.", "Lối đi gần như hoàn toàn bằng phẳng. Các lối lát gỗ và đường nhựa nối liền nhau, và đường dốc ở lối vào giúp xe đẩy và xe lăn đi lại thuận tiện. Cẩm nang du lịch không rào cản của Tổ chức Du lịch Hàn Quốc cũng ghi nhận nơi này có đường dốc và nhà vệ sinh tiếp cận được.", "Ghế đá và mái che nghỉ chân được bố trí rải rác khắp nơi, nên bạn có thể ngồi nghỉ bao lâu tùy thích. Đi một vòng quanh công viên mất 20–30 phút; đi tiếp dọc bãi cát tới bãi biển Gwangalli thì thêm chừng 10 phút.", "Hiện đang diễn ra Lễ hội Millak Lucce lần thứ 3, thắp sáng cả công viên bằng những tác phẩm đèn lấy chủ đề hoa sơn trà đến hết ngày 10/1/2027. Khi trời tối, chúng đẹp tuyệt khi soi bóng trước ánh đèn của cầu Gwangandaegyo.", "Gió biển khá lạnh, nên hãy mang khăn quàng và găng tay, đi giày có độ bám tốt. Công viên là khu vực cấm rượu bia từ tháng 7/2023, vì vậy không được mang đồ uống có cồn vào."], "info": [{"k": "Đường đi", "v": "Đi bộ 20 phút từ cửa ra số 3 ga Gwangan (Tuyến 2) / xe buýt 41, 83-1 hoặc 210 tới trạm Công viên ven biển Millak"}, {"k": "Nhà vệ sinh", "v": "Có nhà vệ sinh tiếp cận được trong công viên"}, {"k": "Bóng mát và nghỉ chân", "v": "Ghế đá và mái che nghỉ chân ở vài chỗ"}, {"k": "Vào cửa", "v": "Không thu phí · mở 24 giờ"}], "tip": "Đến vào khoảng 4–5 giờ chiều, bạn có thể dạo khi trời còn sáng rồi chờ ngắm đèn bật lên.", "check": "Nếu thấy đi bộ 20 phút từ ga Gwangan là hơi xa, đi xe buýt sẽ nhàn hơn. Tuyến xe và giờ chuyến cuối có thể thay đổi, nên hãy xem bảng ở trạm trước khi lên xe."}, {"id": "dongbaek", "cat": "travel", "chip": "Chuyến đi ngắn", "title": "Đảo Dongbaekseom, Haeundae: vòng đi bộ 30 phút bên cạnh biển", "sub": "Lối đi rợp bóng cây dẫn tới đài quan sát Nurimaru, hoàn toàn không mất phí vào cửa. Có vài bậc thang nên hãy đi giày thoải mái.", "date": "17/12/2026", "minutes": 3, "body": ["Dongbaekseom bắt đầu từ đầu phía tây của bãi biển Haeundae, ngay qua khách sạn Westin Chosun. Lối đi ven biển quanh đảo dài khoảng 950 m; tính cả đường rừng thì một vòng đầy đủ mất 30–40 phút.", "Lối đi phần lớn bằng phẳng, có một đoạn đá ngắn và vài bậc thang. Hãy nắm tay vịn và đi chậm. Xe đạp và xe scooter điện không được phép đi vào, nhờ vậy buổi dạo rất yên tĩnh.", "Đi nửa vòng là tới Nhà Nurimaru APEC, nơi tổ chức Hội nghị thượng đỉnh APEC năm 2005. Nơi đây mở từ 9 giờ sáng đến 6 giờ chiều, không thu phí, và sân hiên phía trước cho tầm nhìn bao quát cầu Gwangandaegyo và Marine City.", "Bạn cũng sẽ đi qua một cây cầu treo nhỏ và một ngọn hải đăng màu trắng. Cầu ngắn và không cao, nên vẫn đi được thoải mái dù bạn sợ độ cao.", "Nếu muốn đi bộ lâu hơn, hãy đi tiếp theo lối ven biển về phía Mipo."], "info": [{"k": "Đường đi", "v": "Đi bộ 20 phút từ cửa ra số 1 ga Dongbaek (Tuyến 2) / xe buýt 139, 307 hoặc 1003 tới trạm Lối vào Dongbaekseom"}, {"k": "Vào cửa", "v": "Không thu phí ở cả Dongbaekseom và Nurimaru"}, {"k": "Nhà Nurimaru APEC", "v": "09:00–18:00"}, {"k": "Quãng đường", "v": "Lối ven biển 950 m · cả vòng 30–40 phút"}], "tip": "Nếu lo về bậc thang, đường rừng từ lối vào khách sạn Westin Chosun tới Nurimaru là nhẹ nhàng nhất.", "check": "Mùa đông mặt trời lặn sớm và lối đi tối đi sau 4 giờ chiều. Hãy đi buổi sáng hoặc đầu giờ chiều."}, {"id": "beachtrain", "cat": "travel", "chip": "Tàu ngắm cảnh", "title": "Tàu biển Haeundae: đi từ Mipo tới Songjeong dọc theo bờ biển", "sub": "Mùa đông tàu chạy 9 giờ sáng–7 giờ tối, một chiều mất khoảng 25 phút. Hành khách từ 65 tuổi trở lên được giảm 20%.", "date": "17/12/2026", "minutes": 3, "body": ["Được xây trên tuyến đường sắt cũ, Tàu biển Haeundae chạy chậm rãi 4,8 km từ Mipo qua Cheongsapo tới Songjeong. Một chiều mất khoảng 25 phút, mỗi giờ có khoảng ba chuyến.", "Giờ mùa đông (tháng 11–tháng 2) là 9 giờ sáng–7 giờ tối. Nếu muốn đi trước khi mặt trời lặn, hãy lên tàu trước 5 giờ chiều.", "Vé một lượt là 10.000 won từ Mipo hoặc Songjeong, và 8.000 won từ Cheongsapo. Vé hai lượt là 14.000 won, còn vé được lên xuống một lần ở mỗi ga là 16.000 won.", "Hành khách từ 65 tuổi trở lên được giảm 20% khi xuất trình giấy tờ tùy thân — vé một lượt còn 8.000 won. Vé giảm giá chỉ bán tại phòng vé tại chỗ, và chỉ khi còn chỗ trong ngày.", "Hãy ngồi phía biển để có tầm nhìn thoáng. Trạm Mipo cách cửa ra số 7 ga Jungdong 15 phút đi bộ; trạm Songjeong cách cửa ra số 2 ga Songjeong tuyến Donghae 12 phút đi bộ."], "info": [{"k": "Giờ chạy", "v": "09:00–19:00 (tháng 11–2)"}, {"k": "Giá vé", "v": "1 lượt 10.000 won (Cheongsapo 8.000 won) · 2 lượt 14.000 won · mọi ga 16.000 won"}, {"k": "Giảm giá 65+", "v": "Giảm 20% cho người từ 65 tuổi trở lên (xuất trình giấy tờ tại phòng vé)"}, {"k": "Thời gian đi", "v": "Khoảng 25 phút một chiều"}], "tip": "Vé bán trước mở bán sớm nhất bốn tuần; trong ngày chỉ bán số chỗ còn lại. Cuối tuần nên đặt trước cho chắc.", "check": "Giá vé và giờ chạy theo thông tin tháng 11/2026. Có thể thay đổi, nên hãy xem thông báo của Haeundae Blueline Park trước khi đi."}, {"id": "taejongdae", "cat": "travel", "chip": "Đi xe buýt", "title": "Taejongdae và Oryukdo: ngắm vách đá biển mà không cần ô tô", "sub": "Cả lối vào Taejongdae lẫn xe buýt trung chuyển đều không thu phí. Tuy nhiên tàu ngắm cảnh Danubi đang tạm dừng để kiểm tra an toàn.", "date": "17/12/2026", "minutes": 4, "body": ["Taejongdae, ở mũi phía nam đảo Yeongdo, không thu phí vào cửa. Mùa đông nơi đây mở từ 5 giờ sáng đến nửa đêm.", "Tàu Danubi chạy vòng quanh đường ven biển đã tạm dừng từ tháng 7/2026 để kiểm tra an toàn, và chưa có ngày khởi hành lại. Thay vào đó, một xe buýt trung chuyển không thu phí chạy từ thứ Tư đến Chủ nhật, 9 giờ 30–17 giờ 30.", "Xe trung chuyển khởi hành từ Quảng trường Danubi, đi vòng qua Đài quan sát, Hải đăng Yeongdo và chùa Taejongsa rồi quay về. Hãy nhận vé lên xe theo khung giờ tại phòng vé (từ 9 giờ 10), xuống ở bất kỳ trạm nào và lên chuyến kế tiếp. Mỗi chuyến đóng khi đầy khách.", "Thứ Hai và thứ Ba xe nghỉ, nên bạn sẽ đi bộ một vòng: 3,8 km đường nhựa, có chỗ lên xuống — nên dành khoảng 1 giờ 30 phút.", "Kết hợp với Skywalk Oryukdo, lối đi bằng kính cao 35 m trên vách đá. Nơi đây mở 9 giờ sáng–6 giờ chiều (vào cuối cùng 17 giờ 50), không thu phí, và bạn cần mang bọc giày. Gậy chống, ô, dù che nắng và gậy selfie không được mang vào trong."], "info": [{"k": "Vào cửa Taejongdae", "v": "Không thu phí (mùa đông 05:00–24:00)"}, {"k": "Xe buýt trung chuyển", "v": "Thứ Tư–Chủ nhật 09:30–17:30 · nghỉ thứ Hai và thứ Ba · không thu phí"}, {"k": "Skywalk Oryukdo", "v": "09:00–18:00 · không thu phí · phải mang bọc giày"}, {"k": "Hỏi thêm", "v": "Taejongdae 051-405-8745"}], "tip": "Những ngày mưa hoặc gió rất mạnh thì cả xe buýt trung chuyển và Skywalk đều đóng cửa. Hãy chọn ngày trời quang.", "check": "Ngày tàu chạy lại và giờ xe trung chuyển theo thông tin tháng 12/2026. Hãy gọi 051-405-8745 trước khi đi cho chắc."}, {"id": "maritime", "cat": "travel", "chip": "Kế hoạch ngày mưa", "title": "Ngày mưa: Bảo tàng Hàng hải Quốc gia, khu trưng bày thường trực không thu phí", "sub": "Tàu bè, chuyện biển cả và thủy cung ở tầng ba, tất cả dưới một mái nhà. Chỉ đóng cửa vào thứ Hai.", "date": "17/12/2026", "minutes": 3, "body": ["Bảo tàng Hàng hải Quốc gia trên đảo Yeongdo quy tụ tàu bè, hàng hải, sinh vật biển và thám hiểm vùng cực trong cùng một tòa nhà. Khu trưng bày thường trực và thủy cung tầng ba không thu phí.", "Thứ Ba đến thứ Sáu bảo tàng mở 9 giờ sáng–6 giờ chiều; thứ Bảy, Chủ nhật và ngày lễ mở đến 7 giờ tối. Lần vào cuối cùng là 30 phút trước giờ đóng cửa.", "Bảo tàng đóng cửa vào mỗi thứ Hai — nếu thứ Hai là ngày lễ thì sẽ đóng vào ngày làm việc kế tiếp.", "Triển lãm đặc biệt “Trái tim xanh, Rừng ngập mặn” (Blue Heart, Mangrove) đang diễn ra không thu phí, đến hết ngày 27/6/2027.", "Rạp 4D thu phí riêng và chỉ bán vé tại chỗ trong ngày. Trẻ em thấp dưới 100 cm không được vào."], "info": [{"k": "Đường đi", "v": "Từ ga Nampo (Tuyến 1), chuyển sang xe buýt 186 hoặc 66 tới trạm Bảo tàng Hàng hải Quốc gia"}, {"k": "Giờ mở cửa", "v": "Thứ Ba–thứ Sáu 09:00–18:00 / thứ Bảy, Chủ nhật và ngày lễ 09:00–19:00"}, {"k": "Đóng cửa", "v": "Thứ Hai (hoặc ngày làm việc kế tiếp nếu thứ Hai là ngày lễ)"}, {"k": "Vào cửa", "v": "Khu trưng bày thường trực và thủy cung: không thu phí"}, {"k": "Hỏi thêm", "v": "051-309-1900"}], "tip": "Trang web của bảo tàng tạm ngưng đến ngày 28/12. Để đặt chỗ cho các hoạt động trải nghiệm, gọi điện sẽ nhanh hơn.", "check": "Có nguồn ghi rạp 4D là 4.000 won. Hãy hỏi ở quầy trước khi mua vé."}, {"id": "lucce", "cat": "festival", "chip": "Sự kiện quanh khu nhà", "title": "Lễ hội Millak Lucce lần thứ 3: đèn hoa sơn trà đến hết ngày 10/1", "sub": "Công viên ven biển Millak ngập trong những tác phẩm đèn hình hoa sơn trà. Không thu phí vào cửa, cầu Gwangandaegyo ở ngay bên cạnh.", "date": "17/12/2026", "minutes": 2, "body": ["Lễ hội Millak Lucce lần thứ 3 diễn ra tại Công viên ven biển Millak, quận Suyeong, từ ngày 14/11/2026 đến ngày 10/1/2027.", "Chủ đề năm nay là “Hoa sơn trà nở rộ”. Những tác phẩm đèn hình hoa sơn trà phủ khắp công viên, phía sau là cầu Gwangandaegyo vươn cao.", "Không thu phí vào cửa. Công viên mở 24 giờ nên bạn có thể vào đi dạo bất cứ lúc nào — nhưng đèn đẹp nhất sau khi trời tối. Đèn bật lúc 6 giờ tối và tắt lúc 11 giờ 30 đêm mỗi ngày.", "Bảng sơ đồ tại chỗ chia khu đèn thành tám khu: lối vào đảo hải đăng, đường hầm hoa sơn trà ở đó, lối đi dưới bóng sơn trà, vườn hoa sơn trà, hai cổng lễ hội, hải đăng hoa sơn trà và làng hoa sơn trà.", "Đi vào trong, một đường hầm ánh sáng hình hoa sơn trà dẫn từ cổng vòm lối vào, dọc đường có Ngôi nhà cây thông Noel và linh vật hoa sơn trà. Trên lối đi hướng ra cầu Gwangandaegyo, “Chợ đông Millak” xếp thành dãy quầy hàng.", "Quầy hàng mở lúc 5 giờ chiều và đóng lúc 11 giờ 30 đêm. Từ thứ Hai đến thứ Năm, các quầy là nơi trú ấm mở cửa cho mọi khách; từ thứ Sáu đến Chủ nhật, chúng trở thành chợ người bán.", "Đi tiếp dọc bờ biển thêm khoảng 10 phút là tới bãi biển Gwangalli — bạn có thể thong thả ngắm cả hai nơi trong một vòng dạo."], "photos": [{"src": "../assets/images/millak-2026-12/feel-the-light-gwangandaegyo.jpg", "alt": "Tác phẩm ánh sáng ghi dòng chữ 2026 Mùa đông của năm với cầu Gwangandaegyo rực sáng phía sau", "cap": "“2026 Mùa đông của năm”. Cầu Gwangandaegyo rực sáng ngay phía sau tấm biển — chỗ chụp ảnh được yêu thích."}, {"src": "../assets/images/millak-2026-12/camellia-tunnel.jpg", "alt": "Lối đi mái che bằng những tác phẩm đèn hình hoa sơn trà đỏ và xanh", "cap": "Lối đi có mái là hoa và lá sơn trà. Vừa đi vừa ngước lên, cả trần nhà như đang nở hoa."}, {"src": "../assets/images/millak-2026-12/blossom-swing-photo-zone.jpg", "alt": "Cây sơn trà phát sáng, chiếc xích đu hoa và mái che hồng trên bãi cỏ", "cap": "Cây sơn trà phát sáng và xích đu hoa trên bãi cỏ. Mái che màu hồng phía sau cũng là chỗ dừng chân chụp ảnh hay."}, {"src": "../assets/images/millak-2026-12/gwangandaegyo-santa-night.jpg", "alt": "Cầu Gwangandaegyo trong ánh đèn Giáng sinh với hình xe trượt tuyết ông già Noel chiếu trên cầu tàu và biển hiệu MILLAK", "cap": "Cầu Gwangandaegyo khoác ánh đèn Giáng sinh, trên cầu tàu có hình xe trượt của ông già Noel và bên mặt nước là biển hiệu MILLAK."}], "info": [{"k": "Thời gian", "v": "14/11/2026 – 10/1/2027"}, {"k": "Địa điểm", "v": "Công viên ven biển Millak, quận Suyeong"}, {"k": "Giờ thắp đèn", "v": "Hằng ngày 18:00–23:30"}, {"k": "Vào cửa", "v": "Không thu phí"}, {"k": "Giờ quầy hàng", "v": "Hằng ngày 17:00–23:30 (thứ Hai–thứ Năm: nơi trú ấm / thứ Sáu–Chủ nhật: chợ người bán)"}, {"k": "Đường đi", "v": "Đi bộ 20 phút từ cửa ra số 3 ga Gwangan (Tuyến 2) / xe buýt 41, 83-1, 210"}], "tip": "Đến khoảng 5 giờ 30 chiều, xem quanh các quầy hàng rồi đợi đến 6 giờ khi đèn bật lên cùng một lúc. Đêm lạnh, nơi trú ấm hoạt động từ thứ Hai đến thứ Năm là chỗ tốt để hâm nóng người.", "check": "Giờ thắp đèn (18:00–23:30) và tám khu lấy từ bảng sơ đồ tại chỗ. Có đêm đèn có thể tắt sớm hơn, nên nếu đi muộn hãy chừa thêm thời gian."}, {"id": "haeundae-light", "cat": "festival", "chip": "Đến hết ngày 10/1", "title": "Lễ hội ánh sáng Haeundae lần thứ 13: Haeundae lặn xuống đáy biển", "sub": "Bãi biển Haeundae và phố Gunam-ro rực sáng với chủ đề “Deep Dive Haeundae”. Không thu phí vào cửa.", "date": "17/12/2026", "minutes": 3, "body": ["Lễ hội ánh sáng Haeundae lần thứ 13 diễn ra từ ngày 28/11/2026 đến ngày 10/1/2027 tại Quảng trường Haeundae (Gunam-ro) và quanh bãi biển Haeundae.", "Chủ đề năm nay là “Deep Dive Haeundae — một thế giới khác dưới đáy biển”. Những tác phẩm đèn và tác phẩm video mô tả đại dương, hành trình ra khơi và vùng biển sâu trải dài trên bãi cát và các con phố.", "Đèn bật hằng ngày từ 6 giờ tối đến 11 giờ đêm, và không thu phí vào cửa.", "Ánh sáng tiếp tục trải tới chợ Haeundae và khu phố Oncheon-gil. Chỉ cần thong thả đi dọc phố Gunam-ro.", "Đi Tuyến 2 tới ga Haeundae rồi đi bộ về phía Gunam-ro — đèn bắt đầu ngay đó."], "info": [{"k": "Thời gian", "v": "28/11/2026 – 10/1/2027"}, {"k": "Địa điểm", "v": "Quảng trường Haeundae (Gunam-ro) và khu vực bãi biển Haeundae"}, {"k": "Giờ thắp đèn", "v": "18:00–23:00"}, {"k": "Vào cửa", "v": "Không thu phí"}], "tip": "Gió biển mạnh, nên mang khăn quàng và găng tay, đi giày có độ bám tốt trên cát.", "check": "Có thông tin về một sự kiện tuyết vào ngày 25/12. Hãy xem thông báo của quận Haeundae để biết chi tiết vận hành."}, {"id": "gwangbok", "cat": "festival", "chip": "Lễ hội khu phố cổ", "title": "Lễ hội Cây ánh sáng mùa đông Gwangbok-ro: mỗi tối đến hết ngày 31/1", "sub": "Cây thông Noel khổng lồ và đèn phố bật từ 5 giờ 30 chiều đến 10 giờ 30 đêm. Đi tới cửa ra số 3 ga Nampo.", "date": "17/12/2026", "minutes": 3, "body": ["Lễ hội Cây ánh sáng mùa đông Gwangbok-ro 2026 — nét truyền thống mùa đông của khu phố cổ Busan — diễn ra từ ngày 4/12/2026 đến ngày 31/1/2027.", "Lễ hội diễn ra dọc đường Gwangbok-ro và Gwangbok Jungang-ro ở quận Jung. Một cây Giáng sinh khổng lồ, đèn đường và các tác phẩm ánh sáng được bày theo năm chủ đề dọc tuyến.", "Đèn bật hằng ngày từ 5 giờ 30 chiều đến 10 giờ 30 đêm. Đây là lễ hội trên phố chỉ cần đi qua, nên không cần vé.", "Ngày 24 và 25/12, ông già Noel đi dạo dọc Gwangbok-ro; ngày 25 và 26/12 có buổi làm đồ trang trí cây thông. Các buổi này cần đăng ký trước.", "Đi cao hơn, dọc đường Sanbokdoro có “Phố ánh sáng Sanbokdoro” riêng, cho một vòng dạo dưới trăng sao khá khác với khu trung tâm."], "info": [{"k": "Thời gian", "v": "4/12/2026 – 31/1/2027"}, {"k": "Địa điểm", "v": "Đường Gwangbok-ro và Gwangbok Jungang-ro, quận Jung"}, {"k": "Giờ thắp đèn", "v": "17:30–22:30"}, {"k": "Vào cửa", "v": "Không thu phí"}, {"k": "Đường đi", "v": "Cửa ra số 3 ga Nampo (Tuyến 1)"}], "tip": "Đoạn giữa Gwangbok-ro phần lớn bằng phẳng — chỉ đi đoạn đó cũng đủ ngắm hết các cây.", "check": "Các buổi làm đồ trang trí cần đặt trước và số chỗ có hạn. Hãy hỏi Phòng Văn hóa và Du lịch của quận Jung theo số 051-600-4085."}, {"id": "drone", "cat": "festival", "chip": "Tối thứ Bảy", "title": "Drone Show Gwangalli: thêm ba buổi trong tháng 12", "sub": "Ngày 19 và 26/12 lúc 7 giờ tối và 9 giờ tối, cùng một buổi đếm ngược lúc 11 giờ 50 đêm ngày 31/12.", "date": "17/12/2026", "minutes": 3, "body": ["Gwangalli M Drone × Laser Show diễn ra hai lần mỗi tối thứ Bảy, lúc 7 giờ và 9 giờ tối suốt mùa đông, với 1.100 chiếc drone vẽ hình trên bầu trời đêm Gwangalli.", "Ngày 19/12, chương trình “Anpanman’s Winter Bread School in Gwangalli” kết hợp drone và laser.", "Ngày 26/12, “Santa and Friends: Mission Clear!” chỉ dùng ánh sáng drone.", "Ngày 31/12 thì khác. Lúc 11 giờ 50 đêm, chỉ một lần duy nhất, 3.000 drone và laser cùng chào năm mới trong chương trình “2027 Countdown”. Đến lúc 7 hay 9 giờ tối sẽ không xem được chương trình này.", "Xem không mất phí. Bạn có thể xem từ bất cứ đâu trên bãi biển Gwangalli hoặc đường ven biển."], "info": [{"k": "Các ngày còn lại", "v": "19/12 (thứ Bảy) và 26/12 (thứ Bảy) 19:00, 21:00 / 31/12 (thứ Năm) 23:50"}, {"k": "Địa điểm", "v": "Khu vực bãi biển Gwangalli"}, {"k": "Vào cửa", "v": "Không thu phí"}], "tip": "Hai đầu bãi biển ít đông nhất — nhưng vì không có tòa nhà che gió nên cảm giác lạnh hơn.", "check": "Chương trình có thể bị hủy trước một ngày hoặc ngay trong ngày vì mưa, gió mạnh hoặc trục trặc mạng — buổi ngày 5/12 đã bị hủy. Hãy xem trang web của Gwangalli M Drone Light Show trước khi đi."}, {"id": "xmas", "cat": "festival", "chip": "Cần vé · đặt trước", "title": "Christmas Village Busan 2026: sự kiện bán vé trong năm nay", "sub": "Quảng trường ngoài trời của Trung tâm Điện ảnh Busan biến thành làng ông già Noel, đến hết ngày 25/12. Vé từ 5.900 won.", "date": "17/12/2026", "minutes": 3, "body": ["Christmas Village Busan 2026 diễn ra tại quảng trường ngoài trời của Trung tâm Điện ảnh Busan ở Centum City, từ ngày 26/11 đến ngày 25/12/2026.", "Có cây Giáng sinh khổng lồ, điểm chụp ảnh, đồ ăn, hoạt động trải nghiệm và biểu diễn.", "Năm nay toàn bộ sự kiện bán vé và cần đặt trước: 5.900 won vào ngày thường và ban ngày cuối tuần, 7.900 won vào buổi tối cuối tuần, và 14.900 won vào ngày 24 và 25/12.", "Ngày thường mở 4 giờ chiều–10 giờ đêm; cuối tuần mở 11 giờ sáng–10 giờ đêm.", "Mua tại cổng đắt hơn 2.000 won mỗi vé. Hãy đặt qua trang web của Market Changgo hoặc YES24 Ticket."], "info": [{"k": "Thời gian", "v": "26/11 – 25/12/2026"}, {"k": "Địa điểm", "v": "Quảng trường ngoài trời, Trung tâm Điện ảnh Busan (Centum City)"}, {"k": "Vé", "v": "5.900 – 14.900 won"}, {"k": "Giờ mở cửa", "v": "Ngày thường 16:00–22:00 / cuối tuần 11:00–22:00"}], "tip": "Đến hết ngày 20/12 chỉ mở thứ Năm đến Chủ nhật; từ ngày 21 đến 25/12 mở mỗi ngày.", "check": "Giá, giờ và ngày mở cửa có thể khác nhau tùy trang đặt vé. Hãy xem ngày và giờ trên trang đặt vé trước khi mua."}, {"id": "other-lights", "cat": "festival", "chip": "Thêm đèn quanh khu phố", "title": "Seomyeon và suối Oncheoncheon cũng rực sáng cho mùa đông", "sub": "Lễ hội ánh sáng Seomyeon chạy đến 14/2; Lễ hội ánh sáng Oncheoncheon mở ngày 18/12 và chạy đến 10/2.", "date": "17/12/2026", "minutes": 2, "body": ["Lễ hội ánh sáng Seomyeon tiếp tục đến ngày 14/2/2027, với đèn trang trí bạn có thể xem khi đi dạo quanh Seomyeon.", "Lễ hội ánh sáng Oncheoncheon lần thứ 4 diễn ra từ ngày 18/12/2026 đến ngày 10/2/2027, dọc theo suối Oncheoncheon ở phía dưới cửa ra số 4 ga Dongnae trên tàu điện ngầm.", "Cả hai đều là lễ hội đi qua để ngắm. Về giờ thắp đèn và chương trình chi tiết, hãy xem thông báo của quận."], "info": [{"k": "Lễ hội ánh sáng Seomyeon", "v": "Đến 14/2/2027"}, {"k": "Lễ hội ánh sáng Oncheoncheon", "v": "18/12/2026 – 10/2/2027, dưới cửa ra số 4 ga Dongnae"}], "tip": "Lối đi dọc suối bằng phẳng và dễ đi. Có đoạn tối vào ban đêm, nên mang theo đèn pin nhỏ.", "check": "Giờ thắp đèn và giá vào cửa của cả hai lễ hội chưa được xác nhận trong thông báo chính thức. Hãy xem trang web của thành phố Busan hoặc quận trước khi đi."}, {"id": "changwon-snow", "cat": "festival", "chip": "Changwon, Gyeongnam · đến 31/12", "title": "Lễ hội Hoa tuyết Changdong: tuyết rơi buổi tối đến hết ngày 31/12", "sub": "Mỗi giờ đúng, tuyết nhân tạo rơi 15 phút tại ngã tư Changdong ở Masan. Không thu phí vào cửa, và Phố ánh sáng Changwon chạy đến 28/2.", "date": "17/12/2026", "minutes": 3, "body": ["Lễ hội Hoa tuyết Changdong lần thứ 7 diễn ra đến hết ngày 31/12 quanh ngã tư Changdong ở quận Masanhappo, Changwon, Gyeongnam. Mỗi năm, phố Changdong được trang hoàng bằng hoa tuyết, đèn mùa đông và tượng mùa đông.", "Vào ngày hoạt động, tuyết nhân tạo rơi 15 phút vào mỗi giờ đúng từ 6 giờ tối đến 9 giờ tối. Tuyết cũng rơi vào đêm Giáng sinh, thứ Năm ngày 24/12; ngoài ra chỉ rơi vào thứ Sáu, thứ Bảy và Chủ nhật. Ngày thường bạn chỉ thấy đèn và tượng.", "Tính đến ngày 17/12, những ngày còn tuyết rơi là 18, 19 và 20/12; 24, 25, 26 và 27/12; và ngày 31/12.", "Không thu phí vào cửa. Phố ánh sáng của Changwon cũng tiếp tục đến ngày 28/2/2027, với đèn mùa đông ở bảy điểm trung tâm thành phố thuộc Changwon, Masan và Jinhae, gồm Quảng trường Văn hóa Odong-dong Masan, phố Buljong và phố Changdong Sangsang-gil.", "Changdong là một mạng lưới phố nhỏ phần lớn bằng phẳng, dễ đi bộ. Hãy đỗ xe ở bãi đỗ công cộng gần nơi diễn ra; xem biển chỉ dẫn tại chỗ để biết vị trí chính xác."], "info": [{"k": "Thời gian", "v": "30/10 – 31/12/2026 (tuyết rơi thứ Sáu, thứ Bảy, Chủ nhật và đêm Giáng sinh)"}, {"k": "Giờ", "v": "18:00–21:00, 15 phút vào mỗi giờ đúng"}, {"k": "Địa điểm", "v": "Quanh ngã tư Changdong, quận Masanhappo, Changwon"}, {"k": "Vào cửa", "v": "Không thu phí (sự kiện trên phố)"}, {"k": "Phố ánh sáng Changwon", "v": "30/10/2026 – 28/2/2027, bảy điểm trung tâm ở Changwon, Masan và Jinhae"}, {"k": "Hỏi thêm", "v": "Phòng Kinh tế vùng, thành phố đặc biệt Changwon 055-225-3222"}], "tip": "Hãy nhắm đến 7 giờ tối đúng — lúc 6 giờ trời còn sáng nên khó thấy tuyết. Tìm chỗ đứng trước giờ đó 10 phút.", "check": "Hiệu ứng tuyết có thể được điều chỉnh khi thời tiết xấu. Hãy xem thông báo của thành phố Changwon hoặc gọi 055-225-3222 trước khi đi. Không tìm thấy giờ thắp đèn chính thức cho Phố ánh sáng Changwon."}, {"id": "geoje-fireworks", "cat": "festival", "chip": "Geoje, Gyeongnam · chỉ ngày Giáng sinh", "title": "Pháo hoa đêm giao thừa Jangseungpo, Geoje: năm nay vào ngày Giáng sinh", "sub": "Kết hợp với lễ kỷ niệm tàu Meredith Victory cập cảng. Drone show 7 giờ tối, pháo hoa 7 giờ 20 tối. Thường là 31/12 — năm nay là 25/12.", "date": "17/12/2026", "minutes": 3, "body": ["Màn pháo hoa cuối năm tại cảng Jangseungpo, vốn tổ chức vào ngày 31/12 mỗi năm ở Geoje, Gyeongnam, năm nay diễn ra vào ngày Giáng sinh, thứ Sáu 25/12. Thành phố Geoje kết hợp với sự kiện kỷ niệm tàu Meredith Victory cập cảng, “Geoje, Phép màu Giáng sinh”, từ 2 giờ chiều đến 8 giờ 30 tối, nhân dịp Công viên Tưởng niệm Di tản Heungnam mở cửa năm nay.", "Địa điểm là quanh Công viên Tưởng niệm Di tản Heungnam và Công viên Ven biển cảng Jangseungpo. Ban ngày có làng người tị nạn và chợ người tị nạn, cùng vở nhạc kịch mới “Phép màu Giáng sinh” có nam diễn viên nhạc kịch Jeong Yeong-ju tham gia.", "Lúc 7 giờ tối tại quảng trường công viên tưởng niệm, 1.000 drone biểu diễn; lúc 7 giờ 20 tối là màn pháo hoa cuối năm cùng Hanwha Ocean tại Công viên Ven biển cảng Jangseungpo.", "Ở tầng một của nhà tưởng niệm, triển lãm ảnh về Jangseungpo xưa, “Jangseungpo, ghi nhớ thời gian”, kéo dài đến hết ngày 31/12.", "Chương trình cũng tưởng nhớ việc tàu SS Meredith Victory cập cảng Jangseungpo vào Giáng sinh năm 1950, chở theo khoảng 14.000 người tị nạn. Ai cũng được chào đón — người địa phương cũng như du khách."], "info": [{"k": "Ngày giờ", "v": "25/12/2026 (thứ Sáu) 14:00–20:30"}, {"k": "Địa điểm", "v": "Công viên Tưởng niệm Di tản Heungnam và Công viên Ven biển cảng Jangseungpo, Geoje"}, {"k": "Drone show", "v": "19:00, quảng trường công viên tưởng niệm (1.000 drone)"}, {"k": "Pháo hoa", "v": "19:20, Công viên Ven biển cảng Jangseungpo"}, {"k": "Triển lãm ảnh", "v": "Tầng 1 nhà tưởng niệm, đến hết 31/12"}, {"k": "Hỏi thêm", "v": "Thành phố Geoje 055-639-3000"}], "tip": "Chỉ có 20 phút giữa drone show và pháo hoa, nên di chuyển giữa hai nơi rất khó. Nếu muốn xem pháo hoa, hãy chọn chỗ tại Công viên Ven biển cảng Jangseungpo ngay từ đầu. Sau khi mặt trời lặn gió biển lạnh — mang khăn quàng và găng tay.", "check": "Một số dữ liệu công khai vẫn ghi ngày 31/12, nhưng các thông cáo của thành phố Geoje ngày 4, 12 và 16/12 đều ghi ngày 25/12. Không có thông tin phí vào cửa. Mưa hoặc gió mạnh có thể làm thay đổi hoặc hủy chương trình."}, {"id": "goseong-light", "cat": "festival", "chip": "Goseong, Gyeongnam · đến 31/1", "title": "Cây Giáng sinh Quảng trường Dongoe, Goseong: đèn sáng đến hết ngày 31/1", "sub": "Cây Giáng sinh, tác phẩm ánh sáng và điểm chụp ảnh ở Quảng trường Dongoe trong thị trấn Goseong — ở trung tâm thị trấn, không phải Danghangpo.", "date": "17/12/2026", "minutes": 2, "body": ["Cây Giáng sinh, các tác phẩm ánh sáng và điểm chụp ảnh được dựng tại Quảng trường Dongoe (ngã tư Dongoe) ở thị trấn Goseong, huyện Goseong, Gyeongnam. Huyện Goseong ghi chương trình này là “Lễ hội văn hóa gặp gỡ qua ánh sáng” trên dữ liệu công khai, kéo dài từ ngày 25/11/2026 đến ngày 31/1/2027.", "Lễ thắp sáng cây thông đã diễn ra lúc 6 giờ 30 tối ngày 25/11; từ đó đến nay đây là điểm trưng bày ngoài trời để thưởng thức sau khi trời tối. Đây là truyền thống mùa đông của Goseong bắt đầu từ năm 2017.", "Một điều cần lưu ý là vị trí: khu trưng bày ánh sáng này nằm ở Quảng trường Dongoe giữa thị trấn Goseong, không phải ở Danghangpo. Gợi ý hay là ban ngày ghé khu du lịch Danghangpo xem chương trình mùa đông (9 giờ sáng–5 giờ chiều, vào cuối cùng 4 giờ chiều, đến hết ngày 27/12), rồi tối chuyển sang Quảng trường Dongoe ngắm đèn. Khu du lịch Danghangpo đóng cửa vào thứ Hai."], "info": [{"k": "Thời gian", "v": "25/11/2026 – 31/1/2027"}, {"k": "Địa điểm", "v": "Quảng trường Dongoe (ngã tư Dongoe), thị trấn Goseong, huyện Goseong"}, {"k": "Lễ thắp sáng", "v": "25/11/2026, 18:30 (đã diễn ra)"}, {"k": "Gợi ý ban ngày", "v": "Khu du lịch Danghangpo mùa đông 5–27/12, 09:00–17:00 (nghỉ thứ Hai)"}, {"k": "Hỏi thêm", "v": "Khu du lịch Danghangpo 055-670-7400"}], "tip": "Quảng trường Dongoe nằm ở trung tâm thị trấn, quanh đó có nhiều quán ăn và cửa hàng. Không có giờ thắp đèn chính thức — hãy đi từ 6 đến 8 giờ tối, sau khi trời lặn.", "check": "Giờ thắp đèn hằng ngày và giá vào cửa không được ghi trong tài liệu chính thức. Hãy xem thêm trang web của huyện Goseong hoặc Quỹ Văn hóa và Du lịch Goseong."}, {"id": "newyear-busan", "cat": "festival", "chip": "Quận Dong, Busan · bình minh ngày 1/1", "title": "Bình minh đầu tiên năm 2027 tại Công viên Ven biển Bukhang, quận Dong", "sub": "Sự kiện bình minh bắt đầu lúc 6 giờ 30 sáng ngày 1/1 tại đài quan sát Công viên Ven biển Bukhang — trống, pop opera và bình minh đầu tiên.", "date": "17/12/2026", "minutes": 2, "body": ["Quận Dong của Busan kỷ niệm 70 năm thành lập quận với sự kiện bình minh “2027 Dong-gu Bukhang, Đón năm mới” từ 6 giờ 30 sáng thứ Sáu ngày 1/1/2027, tại đài quan sát Công viên Ven biển Bukhang.", "Mặt trời mọc dự kiến lúc 7 giờ 32 sáng. Chương trình mở đầu bằng màn biểu diễn trống media, tiếp theo là pop opera, lời chúc năm mới, đếm ngược bình minh và chính khoảnh khắc mặt trời mọc.", "Ngoài ra còn có buồng chụp ảnh 360 độ, hoạt động xem vận hạn theo con giáp, trà nóng và xe bán đồ ăn. Bất cứ ai ở Busan đều được chào đón, không chỉ cư dân quận Dong.", "Trời còn tinh mơ ngày đầu năm và nhiệt độ thấp. Hãy mang mũ, găng tay và túi sưởi — thêm một chiếc chăn cũng hữu ích, vì trước bình minh gần như không có chỗ che gió."], "info": [{"k": "Ngày giờ", "v": "1/1/2027 (thứ Sáu) 06:30 (bình minh 07:32)"}, {"k": "Địa điểm", "v": "Đài quan sát, Công viên Ven biển Bukhang, quận Dong, Busan"}, {"k": "Ai tham gia", "v": "Mọi người ở Busan, kể cả cư dân quận Dong"}, {"k": "Chương trình", "v": "Trống media, pop opera, điều ước, đếm ngược bình minh, buồng chụp ảnh, trà"}], "tip": "Đến trước giờ mặt trời mọc 7 giờ 32 khoảng 30 phút để xem màn trống và pop opera từ đầu.", "check": "Giờ và chương trình có thể thay đổi. Hãy xem thông báo của quận Dong trước khi đi."}, {"id": "newyear-gyeongnam", "cat": "festival", "chip": "Tongyeong và Namhae, Gyeongnam · 1/1", "title": "Sáng năm mới tại Công viên Yi Sun-sin, Tongyeong và bãi biển Sangju, Namhae", "sub": "Sự kiện bình minh của Tongyeong bắt đầu lúc 6 giờ sáng ngày 1/1 tại Công viên Yi Sun-sin; Namhae tổ chức pháo hoa hoàng hôn ngày 31/12, rồi đón bình minh ngày 1/1 tại bãi biển Sangju.", "date": "17/12/2026", "minutes": 3, "body": ["Tongyeong, Gyeongnam tổ chức sự kiện bình minh từ 6 giờ đến 8 giờ 20 sáng thứ Sáu ngày 1/1/2027 tại Công viên Yi Sun-sin ở phường Jeongnyang-dong. Viết và treo thẻ điều ước, thắp nến LED điều ước, đánh trống đón bình minh và ngắm mặt trời mọc lần lượt diễn ra.", "Công viên Yi Sun-sin của Tongyeong hướng ra biển rộng. Lối đi lát gỗ tiếp cận được dài 1.100 m và 17 chỗ đỗ xe tiếp cận được giúp người đi xe lăn và người đi bộ chậm cảm thấy thoải mái.", "Huyện Namhae tổ chức Lễ hội Hoàng hôn và Bình minh Sangju lần thứ 23 (cùng Lễ hội cá mule) từ thứ Năm 31/12 đến thứ Sáu 1/1/2027 quanh bãi biển Sangju Eunmorae. Biểu diễn bắt đầu lúc 4 giờ chiều ngày 31/12, pháo hoa đón năm mới lúc nửa đêm, và ngày 1/1 là sự kiện bình minh quanh Trạm Giải trí Biển Sangju và đê chắn sóng.", "Mặt trời mọc tại Sangju, Namhae ngày hôm đó dự kiến khoảng 7 giờ 36 sáng. Các quầy bán súp cá mule, bánh cá mule, sashimi cá mule và đặc sản Namhae mở trong lễ hội, với chỗ đỗ cho khoảng 200 xe.", "Ở Tongyeong, Cáp treo Tongyeong chạy chuyến đặc biệt ngắm hoàng hôn và bình minh vào ngày 31/12 và 1/1. Ngày 1/1, vé bắt đầu bán từ 5 giờ 30 sáng và cáp treo chạy từ 6 giờ sáng."], "info": [{"k": "Bình minh Tongyeong", "v": "1/1/2027, 06:00–08:20, Công viên Yi Sun-sin, phường Jeongnyang-dong"}, {"k": "Lễ hội Namhae", "v": "31/12/2026, 16:00 – 1/1/2027, quanh bãi biển Sangju"}, {"k": "Bình minh Namhae", "v": "Dự kiến khoảng 07:36 ngày 1/1"}, {"k": "Cáp treo Tongyeong", "v": "Chuyến đặc biệt 31/12 và 1/1 / ngày 1/1 bán vé từ 05:30, chạy 06:00"}, {"k": "Vào cửa", "v": "Sự kiện ngoài trời; cả hai đều không ghi phí vào cửa"}], "tip": "Tongyeong cách Busan hơn một giờ đi ô tô. Nếu dậy sớm trước bình minh là quá sức, hãy chọn lễ hội Namhae Sangju bắt đầu từ tối 31/12 cho một chuyến đi trong ngày.", "check": "Chuyến đặc biệt của cáp treo phụ thuộc thời tiết và vận hành — hãy xem thông báo của Tổng công ty Phát triển Du lịch Tongyeong trước khi đi. Xác nhận giờ chi tiết của sự kiện bình minh Tongyeong và Namhae qua thông báo thành phố hoặc huyện."}, {"id": "haman-persimmon", "cat": "festival", "chip": "Haman, Gyeongnam · 15–17/1", "title": "Lễ hội Hồng treo gió Haman lần thứ 16: ba ngày tại Nhà thi đấu Haman", "sub": "15–17/1/2027. Chợ bán trực tiếp hồng treo gió chạy 11 giờ sáng–5 giờ chiều hằng ngày; thử trà hồng và hoạt động thủ công không thu phí.", "date": "17/12/2026", "minutes": 3, "body": ["Huyện Haman, Gyeongnam tổ chức Lễ hội Hồng treo gió Haman lần thứ 16 từ thứ Sáu 15/1 đến Chủ nhật 17/1/2027 quanh Nhà thi đấu Haman. Ban tổ chức là Ủy ban Lễ hội Hồng treo gió Haman, với chủ đề “Mê hồng, mê Haman!”", "Trong khu vực trong nhà, khoảng 30 nông trại địa phương bán trực tiếp hồng treo gió từ 11 giờ sáng đến 5 giờ chiều hằng ngày. Bên cạnh là thử trà hồng, các buổi làm đồ thủ công gỗ và vòng tay không thu phí, cùng xe bán đồ ăn. Các hoạt động đóng sớm khi hết nguyên liệu.", "Ngày khai mạc 15/1, màn biểu diễn trước lễ khai mạc của đại sứ và ca sĩ Lee Ju-eun tiếp nối bằng lễ khai mạc; ngày 16/1 có phiên đấu giá hồng và vòng sơ khảo cuộc thi hát về hồng treo gió. Ngày 17/1 là chung kết cuộc thi và màn biểu diễn chúc mừng của ca sĩ Shin Seung-tae.", "Nhà thi đấu Haman nằm trong nhà nên tuyết hay gió cũng không cản trở. Tết Nguyên đán 2027 rơi vào ngày 7/2 — một lý do hay để mua hồng làm quà sớm."], "info": [{"k": "Thời gian", "v": "15/1 (thứ Sáu) – 17/1 (Chủ nhật), 2027"}, {"k": "Địa điểm", "v": "Khu vực Nhà thi đấu Haman (số 619-4 Haman-daero, thị trấn Gaya-eup, huyện Haman, Gyeongnam)"}, {"k": "Giờ chợ", "v": "Hằng ngày 11:00–17:00"}, {"k": "Hoạt động", "v": "Làm đồ gỗ và vòng tay không thu phí (đến khi hết nguyên liệu), thử trà hồng"}, {"k": "Hỏi thêm", "v": "Ủy ban Lễ hội Hồng treo gió Haman 055-584-2122"}], "tip": "Chợ bán trực tiếp đóng lúc 5 giờ chiều và quà tặng hết khi hết hàng. Hãy đi buổi sáng để xem quanh thong thả.", "check": "Thời tiết ấm bất thường đầu tháng 12 đã làm hỏng hồng của một số nông trại, nên ủy ban quyết định chỉ bán những quả được phơi khô kỹ. Hãy xem chất lượng khi mua. Lịch trình có thể thay đổi."}, {"id": "polar-bear", "cat": "festival", "chip": "Haeundae, Busan · 16–17/1", "title": "Lễ hội Gấu Bắc Cực Haeundae lần thứ 40: hai ngày bơi biển mùa đông", "sub": "16–17/1/2027 tại bãi biển Haeundae. Một buổi bơi nhóm 1 km lúc 8 giờ sáng ngày 17/1; đăng ký đóng ngày 28/12.", "date": "17/12/2026", "minutes": 2, "body": ["Lễ hội Gấu Bắc Cực Haeundae lần thứ 40 diễn ra thứ Bảy 16/1 và Chủ nhật 17/1/2027 quanh bãi biển Haeundae. Báo Busan Ilbo tổ chức với sự hỗ trợ của Thành phố Busan và quận Haeundae.", "Ngày đầu 16/1 có sự kiện đêm trước lễ hội và khu chợ. Ngày thứ hai 17/1 là chương trình chính và buổi bơi nhóm 1 km từ 8 giờ đến 10 giờ sáng.", "Ai muốn xuống biển mùa đông cần đăng ký trước. Hạn đăng ký cá nhân là 6 giờ chiều thứ Hai 28/12; lệ phí là 30.000 won.", "Lễ hội ánh sáng Haeundae kết thúc ngày 10/1, nên đến cuối tuần Gấu Bắc Cực thì đèn mùa đông đã được gỡ xuống."], "info": [{"k": "Thời gian", "v": "16/1 (thứ Bảy) – 17/1 (Chủ nhật), 2027"}, {"k": "Địa điểm", "v": "Khu vực bãi biển Haeundae"}, {"k": "Bơi nhóm", "v": "17/1 (Chủ nhật) 08:00–10:00 (1 km)"}, {"k": "Đăng ký", "v": "30.000 won mỗi người · trực tuyến đến 18:00 ngày 28/12"}, {"k": "Hỏi thêm", "v": "051-914-1325"}], "tip": "Bãi biển không có chỗ đỗ xe. Hãy đi bộ từ ga Haeundae (Tuyến 2) hoặc đi phương tiện công cộng. Nếu chỉ xem, áo khoác ấm và túi sưởi là bắt buộc.", "check": "Giờ và việc buổi bơi có diễn ra không phụ thuộc thời tiết. Hãy xem trang đăng ký Lễ hội Gấu Bắc Cực Haeundae hoặc thông báo của báo Busan Ilbo trước khi đi."}, {"id": "transit", "cat": "tips", "chip": "Đi lại", "title": "Tàu điện ngầm và xe buýt Busan: giá vé, thẻ giao thông và chuyển tuyến", "sub": "Thẻ giao thông đi tàu điện ngầm khu vực 1 giá 1.600 won và dùng được cho xe buýt thành phố. Chạm thẻ trong vòng 30 phút, chuyển tuyến chỉ tốn khoảng giá một lượt.", "date": "17/12/2026", "minutes": 4, "body": ["Tuyến tàu điện ngầm 1–4 của Busan nối những điểm tham quan chính: Tuyến 1 tới Nampo và Jagalchi, Tuyến 2 tới Gwangan, Haeundae và Dongbaek, còn Tuyến 3 và 4 tới các quận phía bắc. Các ga có biển chỉ dẫn và thông báo bằng tiếng Anh.", "Giá vé người lớn đi tàu điện ngầm là 1.600 won cho khu vực 1 (tối đa 10 km) và 1.800 won cho khu vực 2 (trên 10 km) khi dùng thẻ giao thông hoặc vé trên điện thoại. Vé QR một lượt mua ở máy bán vé trong ga giá 1.700 won hoặc 1.900 won.", "Cách đơn giản nhất là thẻ giao thông nạp tiền như T-money hoặc Cashbee, bán ở cửa hàng tiện lợi và máy bán vé trong ga. Nạp tiền tại máy trong ga theo bước 1.000 won. Cùng tấm thẻ đó dùng được cho xe buýt thành phố, xe buýt làng, tàu nhẹ Busan–Gimhae và tuyến Donghae.", "Thẻ ngân hàng không tiếp xúc của nước ngoài không đọc được ở cổng soát vé tàu điện ngầm — hãy dùng thẻ giao thông, vé QR một lượt hoặc ứng dụng tàu điện ngầm. Nhiều máy bán vé nhận thẻ Visa, Mastercard và JCB nước ngoài; hãy xem nhãn dán trên máy.", "Chuyển tuyến bằng thẻ giao thông tiết kiệm thật sự. Đổi giữa tàu điện ngầm và xe buýt thành phố trong vòng 30 phút thì bạn chỉ trả giá vé cao hơn — ví dụ tàu điện ngầm 1.600 won cộng xe buýt thành phố Busan (người lớn 1.550 won) tổng cộng là 1.600 won. Bạn có thể chuyển tuyến tối đa hai lần.", "Một lưu ý cho khách từ nước ngoài: chế độ đi tàu điện ngầm không thu phí cho người từ 65 tuổi trở lên chỉ dành cho những người đủ điều kiện đã đăng ký tại Busan và có thẻ giao thông riêng cho người từ 65 tuổi trở lên. Du khách trả giá vé thường. Mức giảm 20% cho người từ 65 tuổi trở lên trên Tàu biển Haeundae là chương trình riêng và mở cho tất cả mọi người khi xuất trình giấy tờ."], "info": [{"k": "Giá vé tàu điện ngầm", "v": "Khu vực 1: 1.600 won (thẻ) / 1.700 won (QR) · Khu vực 2: 1.800 / 1.900 won"}, {"k": "Xe buýt thành phố", "v": "Người lớn 1.550 won (thẻ)"}, {"k": "Thẻ giao thông", "v": "T-money hoặc Cashbee, mua ở cửa hàng tiện lợi hoặc máy trong ga; nạp theo bước 1.000 won"}, {"k": "Chuyển tuyến", "v": "Trong vòng 30 phút, tối đa 2 lần, bằng thẻ giao thông"}, {"k": "Hỏi thêm", "v": "Công ty Vận tải Busan 1544-5005"}], "tip": "Máy bán vé tàu điện ngầm có menu tiếng Anh. Nếu máy không nhận thẻ của bạn, cửa hàng tiện lợi có thể bán thẻ giao thông và nạp tiền giúp bạn.", "check": "Giá vé và quy định chuyển tuyến theo hướng dẫn giá vé năm 2026 của Công ty Vận tải Busan và có thể thay đổi. Hãy xem bảng giá ở ga hoặc trang humetro.busan.kr trước khi đi."}, {"id": "onnuri", "cat": "tips", "chip": "Mua sắm ở chợ", "title": "Phiếu quà tặng Onnuri: giảm 7% ở chợ truyền thống", "sub": "Ưu đãi đặc biệt 10% đã hết sớm vào ngày 14/12. Mức 7% thường vẫn áp dụng — trả 93.000 won để nhận 100.000 won phiếu.", "date": "17/12/2026", "minutes": 3, "body": ["Phiếu quà tặng Onnuri là loại phiếu trả trước của Hàn Quốc dùng ở chợ truyền thống và các cửa hàng nhỏ trong khu phố. Tháng 12/2026, chính phủ dự định ưu đãi đặc biệt 10% cho phiếu Onnuri kỹ thuật số từ ngày 10 đến 31/12, nhưng ngân sách hết và việc bán kết thúc sớm vào khoảng 10 giờ sáng ngày 14/12 — sau năm ngày, với 390 tỷ won phiếu đã bán ra.", "Vì vậy mức giảm đã trở lại 7% như thường lệ. Nếu bạn còn hạn mức tháng 12 (1 triệu won mỗi người), bạn có thể mua 100.000 won phiếu với giá 93.000 won.", "Phiếu bạn đã mua với mức giảm 10% vẫn giữ nguyên giá trị. Số tiền đã mua không bị ảnh hưởng.", "Hạn mức nắm giữ là 2 triệu won. Nếu bạn đang giữ 2 triệu won, hãy tiêu bớt trước khi mua thêm.", "Ngày 31/12, việc bán đóng lúc 11 giờ 30 đêm do bảo trì cuối năm của các ngân hàng. Dù chỉ 7%, mua trước cuối năm vẫn giúp bạn tiết kiệm."], "info": [{"k": "Mức giảm hiện tại", "v": "7% (hạn mức 1 triệu won mỗi người trong tháng 12)"}, {"k": "Ưu đãi đặc biệt 10%", "v": "10/12 – sáng 14/12; kết thúc sớm khi hết ngân sách"}, {"k": "Hạn mức nắm giữ", "v": "2 triệu won"}, {"k": "Nơi sử dụng", "v": "Chợ truyền thống và phố mua sắm nhỏ có nhận phiếu quà tặng Onnuri"}], "tip": "Không có thông báo nào về việc mở lại ưu đãi đặc biệt trong tháng này. Hãy mua thứ bạn cần với mức 7%, và xem hạn mức còn lại trong ứng dụng Digital Onnuri.", "check": "Hãy xem thông báo trong ứng dụng Digital Onnuri để biết mức giảm và hạn mức còn lại."}, {"id": "hotline", "cat": "tips", "chip": "Khẩn cấp và trợ giúp", "title": "Gọi ai khi ở Hàn Quốc: 1330 hỗ trợ du lịch, 119, 112 và 1345", "sub": "Gọi 1330 để được hỗ trợ du lịch bằng tiếng Anh 24 giờ mỗi ngày. Cảnh sát 112, cứu hỏa và xe cứu thương 119, và 1345 cho câu hỏi về xuất nhập cảnh và thị thực.", "date": "17/12/2026", "minutes": 3, "body": ["Hãy lưu các số này trước khi đi du lịch. Tại Hàn Quốc, Đường dây nóng Du lịch Hàn Quốc 1330 là dịch vụ hỗ trợ 24 giờ, 365 ngày do Tổ chức Du lịch Hàn Quốc điều hành. Nhân viên trả lời bằng tiếng Anh (bấm phím 2 trên menu), tiếng Nhật, tiếng Trung, tiếng Hàn và một số ngôn ngữ khác, hỗ trợ về điểm tham quan, giao thông, chỗ ở, mua sắm và lễ hội — thậm chí kết nối bạn với các dịch vụ khác.", "Gọi 1330 từ bất kỳ điện thoại nào ở Hàn Quốc (không cần mã vùng); từ nước ngoài gọi +82-2-1330. Phí gọi nội địa được áp dụng.", "Trong trường hợp khẩn cấp: cảnh sát 112, cứu hỏa và xe cứu thương 119. Với cấp cứu y tế, 1339 giúp kết nối bạn với bệnh viện gần nhất; đường dây 1330 cũng có thể chuyển máy bạn tới 119 hoặc 1345.", "1345 là Trung tâm Liên hệ Xuất nhập cảnh, tư vấn đa ngôn ngữ về thị thực và lưu trú tại Hàn Quốc. Giờ làm việc là ngày thường 9 giờ sáng–10 giờ tối (sau 6 giờ chiều bằng tiếng Hàn, tiếng Anh và tiếng Trung); gọi 1345 từ bất cứ đâu ở Hàn Quốc.", "Nếu bạn không chắc nên gọi ai, hãy bắt đầu với 1330. Nếu cần phiên dịch tại phòng khám hay cửa hàng, đường dây 1330 có thể hỗ trợ qua điện thoại."], "info": [{"k": "Hỗ trợ du lịch", "v": "1330 · 24 giờ, 7 ngày (tiếng Anh: bấm 2) · từ nước ngoài +82-2-1330"}, {"k": "Khẩn cấp", "v": "Cảnh sát 112 · Cứu hỏa và cứu thương 119 · Y tế 1339"}, {"k": "Xuất nhập cảnh", "v": "1345 · ngày thường 09:00–22:00"}, {"k": "Mẹo", "v": "Không chắc nên gọi ai, 1330 có thể kết nối giúp bạn."}], "tip": "Hãy thêm 112, 119 và 1330 vào danh bạ điện thoại ngay ngày đầu tiên. Nhân viên khách sạn cũng có thể gọi 1330 giúp bạn khi cần phiên dịch.", "check": "Menu của 1330 và giờ làm việc của 1345 theo thông báo chính thức của Tổ chức Du lịch Hàn Quốc và Cơ quan Xuất nhập cảnh, kiểm tra tháng 12/2026. Cả hai đều có thể thay đổi."}, {"id": "winter", "cat": "tips", "chip": "Lời khuyên theo mùa", "title": "Mùa đông ở Busan: mặt trời lặn sớm, gió biển và nên mang gì", "sub": "Giữa tháng 12, mặt trời lặn khoảng 5 giờ 13 chiều và đến cuối tháng 1 chỉ khoảng 5 giờ 50 chiều. Buổi sáng bắt đầu khoảng 7 giờ 25–7 giờ 32.", "date": "17/12/2026", "minutes": 3, "body": ["Mùa đông ở Busan ôn hòa hơn phần lớn Hàn Quốc, nhưng ngày ngắn. Ngày 17/12, mặt trời mọc lúc 7 giờ 25 sáng và lặn lúc 5 giờ 13 chiều; đến ngày 31/12, mặt trời lặn lúc 5 giờ 21 chiều, và đến cuối tháng 1 gần 5 giờ 50 chiều. Hãy xếp chuyến ngắm cảnh ngoài trời vào giữa ngày, và kết thúc các vòng dạo ven biển trước khi trời tối.", "Gió từ biển khiến bờ biển cảm thấy lạnh hơn nhiệt độ dự báo nhiều. Khăn quàng, găng tay, mũ len và áo khoác ấm tạo khác biệt thật sự, nhất là ở các sự kiện buổi tối như drone show Gwangalli hay buổi đón bình minh trên bãi biển.", "Túi sưởi được bán ở hầu hết cửa hàng tiện lợi. Với bãi cát và lối lát gỗ, hãy đi giày có độ bám tốt — tránh bốt đế trơn.", "Chỗ nghỉ trong nhà rất dễ tìm: Bảo tàng Hàng hải Quốc gia, Trung tâm Điện ảnh Busan và vô số quán cà phê, quán bánh cá của thành phố là nơi ấm áp để nghỉ chân.", "Và hãy nhớ, đèn lễ hội mùa đông bật ngay sau khi mặt trời lặn — ở Busan tháng 12 là khoảng 5 giờ 15 chiều, nên một buổi tối ngắm đèn bắt đầu sớm hơn bạn tưởng."], "info": [{"k": "Mặt trời lặn ở Busan", "v": "17/12: 17:13 · 31/12: 17:21 · 15/1: 17:34 · cuối tháng 1: khoảng 17:50"}, {"k": "Mặt trời mọc", "v": "Khoảng 07:25–07:32 (tháng 12–1)"}, {"k": "Nên mang", "v": "Áo khoác ấm, khăn quàng, găng tay, mũ len, túi sưởi, giày có độ bám"}, {"k": "Nên ra ngoài lúc", "v": "Cuối buổi sáng đến giữa buổi chiều"}], "tip": "Với đèn hoa sơn trà Millak hay đèn Haeundae, hãy đến đúng lúc mặt trời lặn: bạn kịp tận hưởng chút ánh sáng cuối cùng và đèn cũng bật lên ngay sau đó.", "check": "Giờ mọc và lặn là cho Busan vào những ngày đó (timeanddate.com và sunrise-sunset.org, kiểm tra ngày 17/12/2026). Giờ thay đổi chút ít mỗi năm."}];
+
+        const CAT_LABEL = {"travel": "Du lịch và Tản bộ", "festival": "Lễ hội và Sự kiện", "tips": "Mẹo du lịch Hàn Quốc"};
+    const CAT_STYLE = { travel: "blue", festival: "warm", tips: "mint" };
+
+    const THUMBS = {
+      travel: '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="33" cy="14" r="7" fill="#ffc94d"/><path d="M0 32q8-6 16 0t16 0 16 0v16H0z" fill="#7fd2f0"/><path d="M0 38q8-5 16 0t16 0 16 0v10H0z" fill="#2f9fd4"/><path d="M10 28h14l-3 5H13z" fill="#fff"/></svg>',
+      festival: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l3.6 8.4L36 18l-8.4 3.6L24 30l-3.6-8.4L12 18l8.4-3.6z" fill="#ffc94d"/><rect x="14" y="30" width="20" height="12" rx="3" fill="#ef7355"/><rect x="20" y="33" width="8" height="6" rx="2" fill="#fff"/></svg>',
+      tips: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="11" width="30" height="26" rx="5" fill="#3cb98f"/><circle cx="24" cy="24" r="9" fill="#fff"/><path d="M24 17l3.4 6.6L24 31l-3.4-7.4z" fill="#2f9fd4"/><circle cx="24" cy="24" r="2.2" fill="#ffc94d"/></svg>'
+    };
+
+    /* ==========================================================
+       Rendering
+       ========================================================== */
+    const byId = Object.fromEntries(ARTICLES.map((a) => [a.id, a]));
+
+    function esc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function cardHTML(a) {
+      return (
+        '<button class="card" type="button" data-open="' + a.id + '">' +
+          '<span class="thumb ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' + THUMBS[a.cat] + '</span>' +
+          '<span class="card-main">' +
+            '<span class="chip ' + (a.cat === "festival" ? "warm" : a.cat === "tips" ? "sun" : "") + '">' + a.chip + '</span>' +
+            '<span class="card-title">' + a.title + '</span>' +
+            '<span class="card-sub">' + a.sub + '</span>' +
+            '<span class="read"><em>Đọc</em> →</span>' +
+          '</span>' +
+        '</button>'
+      );
+    }
+
+    function renderLists() {
+      ["travel", "festival", "tips"].forEach((cat) => {
+        const box = document.getElementById("list-" + cat);
+        if (!box) return;
+        box.innerHTML = ARTICLES.filter((a) => a.cat === cat).map(cardHTML).join("");
+      });
+    }
+
+    /* ==========================================================
+       Reader
+       ========================================================== */
+    const reader = document.getElementById("reader");
+    const readerInner = document.getElementById("readerInner");
+    let lastFocus = null;
+
+    function artHTML(a) {
+      const info = a.info && a.info.length
+        ? '<div class="info-box"><h3>Gợi ý tham quan</h3><dl>' +
+          a.info.map((it) => "<dt>" + it.k + "</dt><dd>" + it.v + "</dd>").join("") +
+          "</dl></div>"
+        : "";
+      const check = a.check ? '<div class="check-note"><span aria-hidden="true">🔎</span><span><b>Kiểm tra lại</b> ' + a.check + "</span></div>" : "";
+      const tip = a.tip ? '<div class="tip-box"><strong>Một điều nữa</strong> ' + a.tip + "</div>" : "";
+      const body = a.body.map((p, i) => '<p' + (i === 0 ? ' class="lead-p"' : "") + ">" + p + "</p>").join("");
+      const photos = a.photos && a.photos.length
+        ? '<div class="photo-gallery">' +
+          a.photos.map((p) => '<figure>' +
+            '<img src="' + p.src + '" alt="' + p.alt + '" loading="lazy" decoding="async">' +
+            '<figcaption>' + p.cap + "</figcaption></figure>").join("") +
+          "</div>"
+        : "";
+      const moreList = ARTICLES.filter((x) => x.cat === a.cat && x.id !== a.id).slice(0, 3);
+      const more = moreList.length
+        ? '<div class="reader-more"><h3>Bài khác trong mục này</h3>' +
+          moreList.map((x) => '<button class="more-btn" type="button" data-open="' + x.id + '">' + x.title + " →</button>").join("") +
+          "</div>"
+        : "";
+      return (
+        '<div class="reader-art ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' +
+          '<svg viewBox="0 0 900 120" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">' +
+            '<circle cx="800" cy="32" r="24" fill="#ffcf5c" opacity="0.88"/>' +
+            '<circle cx="800" cy="32" r="34" fill="#ffe6a8" opacity="0.45"/>' +
+            '<path d="M0 74q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#bfe9fb"/>' +
+            '<path d="M0 88q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#8fd6f2" opacity="0.9"/>' +
+            '<path d="M0 102q30-10 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#5cc0e6" opacity="0.7"/>' +
+          "</svg>" +
+        "</div>" +
+        '<p class="reader-kicker">' + CAT_LABEL[a.cat] + " · " + a.chip + "</p>" +
+        '<h1 id="readerTitle">' + a.title + "</h1>" +
+        '<div class="reader-meta"><span>Blue Wave Korea</span><span>' + a.date + "</span><span>Khoảng " + a.minutes + " phút đọc</span></div>" +
+        '<div class="body">' + body + photos + check + info + tip + "</div>" +
+        more +
+        '<div class="reader-foot">Ngày giờ, giá vé và giờ mở cửa có thể thay đổi — hãy kiểm tra với nơi tổ chức trước khi đi.<br />© 2026 Blue Wave Korea · Cấm sao chép và sử dụng cho huấn luyện AI.</div>'
+      );
+    }
+
+    function openArticle(id) {
+      const a = byId[id];
+      if (!a) return;
+      lastFocus = document.activeElement;
+      readerInner.innerHTML = artHTML(a);
+      reader.classList.add("open");
+      document.body.classList.add("locked");
+      reader.scrollTop = 0;
+      document.getElementById("btnBack").focus({ preventScroll: true });
+    }
+
+    function closeArticle() {
+      reader.classList.remove("open");
+      document.body.classList.remove("locked");
+      if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+    }
+
+    document.addEventListener("click", (e) => {
+      const opener = e.target.closest("[data-open]");
+      if (opener) {
+        openArticle(opener.getAttribute("data-open"));
+        return;
+      }
+      if (e.target.closest("#btnBack")) closeArticle();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && reader.classList.contains("open")) closeArticle();
+    });
+
+    /* ==========================================================
+       Tabs
+       ========================================================== */
+    const tabs = Array.from(document.querySelectorAll(".tab"));
+    /* Move the screen to the top of the chosen section (its heading). */
+    function scrollToSection(sec, behavior) {
+      const el = document.getElementById("sec-" + sec);
+      if (!el) return;
+      /* offsetTop is used so the fade-in animation (translateY) cannot shift it. */
+      let top = 0;
+      let node = el;
+      while (node) { top += node.offsetTop; node = node.offsetParent; }
+      window.scrollTo({ top: Math.max(0, top - 8), behavior: behavior || "smooth" });
+    }
+    /* fromTab: only a real tap on a bottom tab scrolls to the section.
+       Restoring the last tab on load keeps the screen where it was (top). */
+    function showSection(sec, fromTab) {
+      tabs.forEach((t) => {
+        const on = t.dataset.sec === sec;
+        t.classList.toggle("active", on);
+        if (on) t.setAttribute("aria-current", "page");
+        else t.removeAttribute("aria-current");
+      });
+      document.querySelectorAll(".section").forEach((s) => {
+        s.classList.toggle("active", s.id === "sec-" + sec);
+      });
+      if (fromTab) scrollToSection(sec);
+      else window.scrollTo({ top: 0, behavior: "auto" });
+      try { sessionStorage.setItem("bwk-tab", sec); } catch (err) {}
+    }
+    tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec, true)));
+
+    /* ==========================================================
+       Screen name in the address (#audio, #folktales, ?tab=audio)
+       So a link from another site opens that screen straight away.
+       ========================================================== */
+    const SEC_ALIAS = {
+      audio: "audio", folktales: "audio", "folktales-audio": "audio",
+      travel: "travel", festival: "festival", festivals: "festival", tips: "tips",
+    };
+    function sectionFromAddress() {
+      let key = "";
+      try {
+        key = decodeURIComponent((location.hash || "").replace(/^#!?\/?/, "")).trim();
+      } catch (err) { key = (location.hash || "").replace(/^#/, "").trim(); }
+      if (!key) {
+        try { key = (new URLSearchParams(location.search).get("tab") || "").trim(); } catch (err) { key = ""; }
+      }
+      const sec = SEC_ALIAS[key] || SEC_ALIAS[key.toLowerCase()];
+      return sec && document.getElementById("sec-" + sec) ? sec : "";
+    }
+
+    document.getElementById("btnTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    /* ==========================================================
+       Text size
+       ========================================================== */
+    const fontBtns = Array.from(document.querySelectorAll(".font-btn"));
+    function applyFont(mode) {
+      if (mode !== "b" && mode !== "xl") mode = "m";
+      document.documentElement.dataset.font = mode;
+      fontBtns.forEach((b) => b.classList.toggle("on", b.dataset.font === mode));
+      try { localStorage.setItem("bwk-font", mode); } catch (err) {}
+    }
+    fontBtns.forEach((b) => b.addEventListener("click", () => applyFont(b.dataset.font)));
+
+    /* ==========================================================
+       Bedtime audio room — story list + single player
+       (one story selected at a time; transcript stays collapsed)
+       ========================================================== */
+    (function () {
+      const audio = document.getElementById("storyAudio");
+      if (!audio) return;
+      const L = { play: "▶ Phát", pause: "⏸ Tạm dừng", again: "▶ Phát lại", muteOn: "Bật tiếng", muteOff: "Tắt tiếng" };
+      const slots = Array.from(document.querySelectorAll(".story-slot[data-src]"));
+      const panels = Array.from(document.querySelectorAll(".story-panel"));
+      const box = document.getElementById("playerBox");
+      const label = document.getElementById("playerLabel");
+      const seekBar = document.getElementById("seekBar");
+      const curTime = document.getElementById("curTime");
+      const durTime = document.getElementById("durTime");
+      const btnPlay = document.getElementById("btnPlay");
+      const btnBack5 = document.getElementById("btnBack5");
+      const btnFwd5 = document.getElementById("btnFwd5");
+      const volBar = document.getElementById("volBar");
+      const btnMute = document.getElementById("btnMute");
+      const volTxt = document.getElementById("volTxt");
+      const volNote = document.getElementById("volNote");
+      const details = document.getElementById("transcriptBox");
+      let dragging = false;
+      let selected = audio.getAttribute("src") || "";
+
+      function fmt(sec) {
+        if (!isFinite(sec) || sec < 0) return "0:00";
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        return m + ":" + String(s).padStart(2, "0");
+      }
+
+      function selectStory(slot) {
+        const src = slot.dataset.src;
+        if (!src || src === selected) return;
+        const kicker = slot.dataset.kicker || "";
+        try { audio.pause(); } catch (err) {}
+        slots.forEach((s) => {
+          const on = s === slot;
+          s.classList.toggle("is-current", on);
+          if (on) s.setAttribute("aria-current", "true"); else s.removeAttribute("aria-current");
+        });
+        const id = slot.dataset.story;
+        panels.forEach((p) => {
+          if (p.dataset.story === id) p.removeAttribute("hidden");
+          else p.setAttribute("hidden", "");
+        });
+        if (details) details.open = false;
+        if (label) label.textContent = "▶ " + kicker;
+        if (box && kicker) box.setAttribute("aria-label", kicker);
+        selected = src;
+        audio.src = src;
+        audio.load();
+        seekBar.max = 0;
+        seekBar.value = 0;
+        curTime.textContent = "0:00";
+        durTime.textContent = "0:00";
+        btnPlay.textContent = L.play;
+        applyVolume();
+      }
+
+      slots.forEach((s) => s.addEventListener("click", () => selectStory(s)));
+
+      btnPlay.addEventListener("click", () => {
+        if (audio.paused) {
+          const p = audio.play();
+          if (p && p.catch) p.catch(() => {});
+        } else {
+          audio.pause();
+        }
+      });
+      btnBack5.addEventListener("click", () => {
+        audio.currentTime = Math.max(0, audio.currentTime - 5);
+      });
+      btnFwd5.addEventListener("click", () => {
+        const max = isFinite(audio.duration) ? audio.duration : (Number(seekBar.max) || 0);
+        audio.currentTime = Math.min(max, audio.currentTime + 5);
+      });
+      audio.addEventListener("play", () => { btnPlay.textContent = L.pause; });
+      audio.addEventListener("pause", () => { btnPlay.textContent = L.play; });
+      audio.addEventListener("ended", () => { btnPlay.textContent = L.again; });
+      audio.addEventListener("loadedmetadata", () => {
+        if (isFinite(audio.duration) && audio.duration > 0) {
+          seekBar.max = audio.duration;
+          durTime.textContent = fmt(audio.duration);
+        }
+        applyVolume();
+      });
+      audio.addEventListener("timeupdate", () => {
+        if (!dragging) {
+          seekBar.value = audio.currentTime;
+          curTime.textContent = fmt(audio.currentTime);
+        }
+      });
+      seekBar.addEventListener("input", () => {
+        dragging = true;
+        curTime.textContent = fmt(Number(seekBar.value));
+      });
+      seekBar.addEventListener("change", () => {
+        audio.currentTime = Number(seekBar.value);
+        dragging = false;
+      });
+
+      /* ---- volume (remembered for the next visit and the next day) ---- */
+      const VOL_KEY = "bwk-vol";
+      let volPct = 100;
+      let lastVolPct = 100;
+      let muted = false;
+      let canSetVolume = true;
+
+      try {
+        const raw = localStorage.getItem(VOL_KEY);
+        const saved = raw === null ? NaN : Number(raw);
+        if (isFinite(saved) && saved >= 0 && saved <= 100) {
+          volPct = Math.round(saved);
+          if (volPct > 0) lastVolPct = volPct;
+        }
+      } catch (err) {}
+
+      /* Some phones (e.g. iPhone Safari) keep audio.volume read-only. */
+      try {
+        const before = audio.volume;
+        audio.volume = 0.5;
+        canSetVolume = Math.abs(audio.volume - 0.5) < 0.01;
+        audio.volume = before;
+      } catch (err) {
+        canSetVolume = false;
+      }
+      if (!canSetVolume) {
+        if (volBar) volBar.disabled = true;
+        if (volNote) volNote.hidden = false;
+      }
+
+      function applyVolume() {
+        if (canSetVolume) {
+          try { audio.volume = volPct / 100; } catch (err) {}
+        }
+        try { audio.muted = muted; } catch (err) {}
+      }
+
+      function paintVolume() {
+        if (volBar) volBar.value = String(volPct);
+        if (volTxt) volTxt.textContent = volPct + "%";
+        if (!btnMute) return;
+        const silent = muted || volPct === 0;
+        btnMute.textContent = silent ? "🔇" : (volPct < 50 ? "🔈" : "🔊");
+        btnMute.setAttribute("aria-label", silent ? L.muteOn : L.muteOff);
+      }
+
+      if (volBar) {
+        volBar.addEventListener("input", () => {
+          volPct = Math.max(0, Math.min(100, Number(volBar.value) || 0));
+          if (volPct > 0) {
+            lastVolPct = volPct;
+            if (muted) muted = false;
+          }
+          applyVolume();
+          paintVolume();
+          try { localStorage.setItem(VOL_KEY, String(volPct)); } catch (err) {}
+        });
+      }
+      if (btnMute) {
+        btnMute.addEventListener("click", () => {
+          if (muted || volPct === 0) {
+            muted = false;
+            if (volPct === 0) volPct = lastVolPct || 100;
+          } else {
+            muted = true;
+          }
+          applyVolume();
+          paintVolume();
+          if (!muted) {
+            try { localStorage.setItem(VOL_KEY, String(volPct)); } catch (err) {}
+          }
+        });
+      }
+      applyVolume();
+      paintVolume();
+    })();
+
+    /* ==========================================================
+       Start
+       ========================================================== */
+    renderLists();
+
+    /* Highlight today's date (only when the matching calendar is on the page) */
+    (function markToday() {
+      const now = new Date();
+      const y = String(now.getFullYear());
+      const m = String(now.getMonth() + 1);
+      const cal = document.querySelector('.cal[data-year="' + y + '"][data-month="' + m + '"]');
+      if (!cal) return;
+      const want = String(now.getDate());
+      Array.from(cal.querySelectorAll(".day")).forEach((cell) => {
+        if (cell.textContent.trim() === want) cell.classList.add("today");
+      });
+    })();
+
+    let wantSec = "";
+    try {
+      applyFont(localStorage.getItem("bwk-font") || "m");
+      wantSec = sectionFromAddress();
+      const savedTab = sessionStorage.getItem("bwk-tab");
+      if (wantSec) {
+        /* A screen name in the address: open that screen and move to its heading.
+           Scroll position is set by us, not restored by the browser afterwards. */
+        try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (err) {}
+        showSection(wantSec);
+        scrollToSection(wantSec, "auto");
+      } else if (savedTab && document.getElementById("sec-" + savedTab)) showSection(savedTab);
+      else applyFont(localStorage.getItem("bwk-font") || "m");
+    } catch (err) {
+      applyFont("m");
+    }
+
+    /* Photos may load late and push the layout down; line the heading up once more. */
+    if (wantSec) {
+      window.addEventListener("load", () => scrollToSection(wantSec, "auto"));
+      window.addEventListener("load", () => setTimeout(() => scrollToSection(wantSec, "auto"), 250));
+    }
+
+    /* Moving to an address such as #audio inside the page opens that screen too. */
+    window.addEventListener("hashchange", () => {
+      const sec = sectionFromAddress();
+      if (sec) {
+        showSection(sec);
+        scrollToSection(sec, "smooth");
+      }
+    });
+  </script>
+</body>
+</html>

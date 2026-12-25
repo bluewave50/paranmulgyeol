@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Blue Wave Korea · Edisi Bahasa Indonesia</title>
+  <meta name="description" content="Majalah berbahasa Indonesia untuk wisatawan ke Korea: jalur jalan kaki tepi laut yang santai di Busan, festival musim dingin di Busan dan Gyeongnam, tips perjalanan Korea yang praktis, serta sudut dongeng Korea sebelum tidur." />
+  <meta name="theme-color" content="#2f9fd4" />
+  <style>
+    :root {
+      --paper: #fffdf6;
+      --paper-2: #fff7e6;
+      --card: #ffffff;
+      --ink: #1b2a33;
+      --ink-2: #41525d;
+      --line: #e8e0cc;
+      --sky: #2f9fd4;
+      --sky-deep: #13648c;
+      --sky-tint: #e7f5fc;
+      --coral: #ef7355;
+      --coral-deep: #b8402a;
+      --coral-tint: #fdeee9;
+      --sun: #ffc94d;
+      --sand: #f7e9c8;
+      --mint: #e9f6f1;
+      --shadow: 0 8px 20px rgba(28, 58, 76, 0.07);
+      --shadow-soft: 0 2px 6px rgba(28, 58, 76, 0.05);
+      --fs: 1.06rem;
+      --display: "Bodoni Moda", "Pretendard", Georgia, serif;
+      --label: "Barlow Condensed", "Pretendard", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0f1b22;
+        --paper-2: #13232b;
+        --card: #172a34;
+        --ink: #eef7fb;
+        --ink-2: #b9cbd6;
+        --line: #28414e;
+        --sky: #64c6ee;
+        --sky-deep: #9adcf7;
+        --sky-tint: #123441;
+        --coral: #ff9877;
+        --coral-tint: #3a221a;
+        --sand: #3b3324;
+        --mint: #13322c;
+        --shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        --shadow-soft: 0 2px 6px rgba(0, 0, 0, 0.2);
+      }
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    /* ---------- Text drag · copy · right-click blocked (display behaviour only; fields, links, buttons and audio work as before) ---------- */
+    html, body {
+      -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none;
+      -webkit-touch-callout: none;
+    }
+    input, textarea, select, option, [contenteditable="true"] {
+      -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text;
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    html[data-font="b"] { --fs: 1.16rem; }
+    html[data-font="xl"] { --fs: 1.28rem; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 88% 4%, rgba(255, 214, 128, 0.28), rgba(255, 214, 128, 0) 34%),
+        linear-gradient(180deg, #f2fbff 0%, var(--paper) 260px, var(--paper) 100%);
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      padding-bottom: calc(104px + env(safe-area-inset-bottom));
+      overflow-wrap: break-word;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: var(--paper); }
+    }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 14px 16px 0; min-width: 0; }
+
+    /* ---------- top bar ---------- */
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 8px 10px; flex-wrap: wrap; padding: 6px 2px 12px;
+    }
+    .brand {
+      font-family: var(--display); font-weight: 700;
+      font-size: 28px; color: var(--sky-deep); letter-spacing: -0.2px;
+      display: flex; align-items: baseline; gap: 8px; line-height: 1.2;
+    }
+    .brand small {
+      font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2);
+    }
+
+    /* ---------- hero ---------- */
+    .hero {
+      position: relative; overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 12%, rgba(255, 226, 150, 0.95), rgba(255, 226, 150, 0) 42%),
+        linear-gradient(168deg, #e6f7ff 0%, #fdfaf0 58%, #fff2d9 100%);
+      border: 1px solid #f1e6c9;
+      border-radius: 26px;
+      padding: 24px 20px 0;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      margin: 0 0 8px; font-family: var(--label); font-size: 15px; font-weight: 700;
+      color: var(--coral-deep); letter-spacing: 0.1em; text-transform: uppercase;
+    }
+    .hero h1 {
+      font-family: var(--display); font-weight: 600;
+      font-size: 33px; line-height: 1.2; letter-spacing: -0.01em;
+      margin: 0 0 10px; color: #14384a;
+    }
+    .hero p.lead { margin: 0 0 16px; font-size: 16.5px; color: #35505e; max-width: 32em; }
+    .hero-art { display: block; width: 100%; height: 96px; margin-top: 2px; }
+    @media (prefers-color-scheme: dark) {
+      .hero { background: linear-gradient(168deg, #123241 0%, #16242c 60%, #2b2418 100%); border-color: var(--line); }
+      .hero h1 { color: #f3fbff; }
+      .hero p.lead { color: #c8dce6; }
+      .eyebrow { color: #ffb199; }
+    }
+
+    .fact-row {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+      margin: 0 0 18px;
+    }
+    @media (min-width: 620px) { .fact-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .fact-row span {
+      display: block; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 9px 12px; font-size: 13.5px; color: var(--ink-2);
+      box-shadow: var(--shadow-soft);
+    }
+    .fact-row b {
+      display: block; font-family: var(--display); font-size: 22px; line-height: 1.2;
+      color: var(--sky-deep); font-weight: 700;
+    }
+
+    /* ---------- picks ---------- */
+    .pick-title {
+      font-family: var(--label); font-size: 15px; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2);
+      margin: 0 0 10px; display: flex; align-items: center; gap: 8px;
+    }
+    .pick-title span.line { flex: 1; height: 2px; background: linear-gradient(90deg, var(--sun), rgba(255, 201, 77, 0)); border-radius: 2px; }
+    .pick-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 24px; }
+    @media (min-width: 700px) { .pick-grid { grid-template-columns: 1fr 1fr; } }
+    .pick {
+      display: flex; gap: 12px; align-items: flex-start; text-align: left;
+      background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--coral);
+      border-radius: 16px; padding: 14px 15px; font-family: inherit; color: var(--ink);
+      box-shadow: var(--shadow-soft); cursor: pointer;
+    }
+    .pick.blue { border-left-color: var(--sky); }
+    .pick .p-emoji { font-size: 24px; line-height: 1.2; }
+    .pick .p-body { display: block; }
+    .pick .p-kicker {
+      display: block; font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase; color: var(--coral-deep); margin-bottom: 2px;
+    }
+    .pick.blue .p-kicker { color: var(--sky-deep); }
+    .pick .p-strong { display: block; font-size: 16.5px; font-weight: 800; line-height: 1.45; }
+
+    /* ---------- section ---------- */
+    .section { display: none; animation: fadein 0.22s ease; }
+    .section.active { display: block; }
+    @keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    .sec-head { margin: 6px 0 16px; }
+    .sec-head h2 {
+      font-family: var(--display); font-size: 28px; font-weight: 700; line-height: 1.25;
+      margin: 0 0 4px; display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
+    }
+    .sec-head h2 .ico { font-family: "Pretendard", sans-serif; font-size: 23px; }
+    .sec-head p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+    .sec-head .swash { width: 62px; height: 5px; border-radius: 4px; background: var(--sun); margin-top: 9px; }
+
+    .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } }
+
+    .card {
+      display: flex; gap: 13px; align-items: flex-start; text-align: left; width: 100%;
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 16px; font-family: inherit; font-size: inherit; color: var(--ink);
+      box-shadow: var(--shadow-soft); cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .card:active { transform: scale(0.99); }
+    @media (hover: hover) { .card:hover { box-shadow: var(--shadow); } }
+    .thumb {
+      flex: 0 0 54px; width: 54px; height: 54px; border-radius: 15px;
+      background: var(--sky-tint); display: grid; place-items: center;
+    }
+    .thumb.warm { background: var(--coral-tint); }
+    .thumb.mint { background: var(--mint); }
+    .thumb svg { width: 34px; height: 34px; }
+    .card-main { min-width: 0; flex: 1; }
+    .chip {
+      display: inline-block; background: var(--sky-tint); color: var(--sky-deep);
+      font-family: var(--label); font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; padding: 2px 9px; border-radius: 999px; margin-bottom: 6px;
+      line-height: 1.55;
+    }
+    .chip.warm { background: var(--coral-tint); color: var(--coral-deep); }
+    .chip.sun { background: var(--sand); color: #8a5a10; }
+    @media (prefers-color-scheme: dark) { .chip.sun { color: #ffd98a; } }
+    .card-title {
+      display: block; margin: 0 0 5px; font-family: var(--display);
+      font-size: calc(var(--fs) * 1.1); line-height: 1.3; font-weight: 700; color: var(--ink);
+    }
+    .card-sub { display: block; margin: 0 0 8px; font-size: calc(var(--fs) * 0.95); color: var(--ink-2); line-height: 1.6; }
+    .card:focus-visible, .pick:focus-visible, .tab:focus-visible, .more-btn:focus-visible,
+    .back-btn:focus-visible, .font-btn:focus-visible, .to-top:focus-visible {
+      outline: 3px solid var(--sky); outline-offset: 2px;
+    }
+    .card .read {
+      font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--sky-deep);
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .card .read em { font-style: normal; }
+
+    /* ---------- calendar ---------- */
+    .cal-box {
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+      padding: 16px; margin-bottom: 16px; box-shadow: var(--shadow-soft);
+    }
+    .cal-box h3 { margin: 0 0 10px; font-family: var(--display); font-weight: 700; font-size: 22px; }
+    .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+    .cal .dow { font-family: var(--label); font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em; color: var(--ink-2); padding-bottom: 3px; }
+    .cal .dow.sun { color: var(--coral-deep); }
+    .cal .day {
+      font-size: 14.5px; font-weight: 700; padding: 7px 0; border-radius: 10px;
+      color: var(--ink); background: transparent;
+    }
+    .cal .day.empty { color: transparent; }
+    .cal .day.mark { background: var(--sun); color: #5c3b04; }
+    .cal .day.mark-soft { background: var(--sky-tint); color: var(--sky-deep); }
+    .cal .day.today { outline: 2px solid var(--coral); outline-offset: -2px; }
+    .cal-guide { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; font-size: 13.5px; color: var(--ink-2); }
+    .cal-guide span { display: inline-flex; align-items: flex-start; gap: 6px; }
+    .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; flex: 0 0 11px; margin-top: 5px; }
+    .dot.sun { background: var(--sun); }
+    .dot.sky { background: var(--sky); }
+
+    /* ---------- audio room ---------- */
+    .audio-card {
+      position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #6d7fc6 0%, #4a5a97 46%, #2f3a63 100%);
+      color: #f7fbff; border-radius: 24px; padding: 22px 18px 20px;
+      box-shadow: 0 10px 26px rgba(38, 50, 92, 0.22);
+    }
+    .audio-card::before {
+      content: ""; position: absolute; right: -30px; top: -40px; width: 150px; height: 150px;
+      border-radius: 50%; background: radial-gradient(circle, rgba(255, 231, 168, 0.6), rgba(255, 231, 168, 0) 68%);
+      pointer-events: none;
+    }
+    .audio-card h2 {
+      font-family: var(--display); font-weight: 600; font-size: 25px; line-height: 1.3;
+      margin: 0 0 9px; color: #ffe6a8; position: relative;
+    }
+    #sec-audio .sec-head h2 { font-weight: 600; }
+    .audio-theme {
+      display: inline-block; margin: 0 0 11px; position: relative;
+      background: rgba(255, 231, 168, 0.16); border: 1px solid rgba(255, 231, 168, 0.5);
+      color: #ffe6a8; font-size: calc(var(--fs) * 0.85); font-weight: 800;
+      padding: 5px 12px; border-radius: 999px; line-height: 1.45;
+    }
+    .audio-card > p.audio-lead { font-size: calc(var(--fs) * 0.97); line-height: 1.7; color: #e2ebff; margin: 0 0 14px; position: relative; }
+    .reset-guide {
+      position: relative; background: #fff8e3; color: #2c3157;
+      border: 2px solid #ffe6a8; border-radius: 18px;
+      padding: 14px 15px 13px; margin: 0 0 14px;
+      box-shadow: 0 5px 14px rgba(20, 28, 64, 0.22);
+      font-size: calc(var(--fs) * 0.94); line-height: 1.65;
+    }
+    .reset-guide-title {
+      display: inline-block; margin: 0 0 9px; padding: 5px 12px;
+      background: #ffe6a8; color: #2c3157; border-radius: 999px;
+      font-family: var(--display); font-weight: 700; font-size: calc(var(--fs) * 1.02); line-height: 1.45;
+    }
+    .reset-guide p { margin: 0 0 5px; }
+    .reset-guide p.reset-key { color: #a33a1c; font-weight: 800; }
+    .reset-guide p.reset-tip {
+      margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed #e3c98b;
+      color: #7a4a00; font-weight: 800;
+    }
+    .bundle-label {
+      display: block; margin: 4px 0 6px; font-family: var(--label); font-size: 14px; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase; color: #cfdcf5; position: relative;
+    }
+    .story-list { display: grid; gap: 8px; margin-bottom: 14px; position: relative; }
+    .story-slot {
+      display: flex; align-items: center; gap: 11px; width: 100%; text-align: left;
+      border: 1px solid rgba(255, 255, 255, 0.26); background: rgba(255, 255, 255, 0.1);
+      color: #f4f8ff; padding: 11px 12px; border-radius: 15px; min-width: 0;
+    }
+    .story-slot .slot-no {
+      flex: 0 0 31px; width: 31px; height: 31px; border-radius: 50%;
+      display: grid; place-items: center; background: rgba(255, 231, 168, 0.92);
+      color: #2c3157; font-weight: 800; font-size: calc(var(--fs) * 0.85);
+    }
+    .story-slot .slot-main { flex: 1; min-width: 0; }
+    .story-slot .slot-title { display: block; font-size: calc(var(--fs) * 1.0); font-weight: 800; line-height: 1.4; }
+    .story-slot .slot-meta { display: block; font-size: calc(var(--fs) * 0.8); color: #cfdcf5; line-height: 1.5; margin-top: 2px; }
+    .story-slot .slot-state { flex: 0 0 auto; font-size: calc(var(--fs) * 0.78); font-weight: 800; color: #ffe6a8; white-space: nowrap; }
+    .story-slot.is-current { background: rgba(255, 231, 168, 0.2); border-color: #ffe6a8; }
+    .story-slot.is-locked { opacity: 0.62; }
+    .story-slot.is-locked .slot-no { background: rgba(255, 255, 255, 0.22); color: #f4f8ff; }
+    .story-slot.is-locked .slot-state { color: #cfdcf5; }
+    .player-box {
+      position: relative; background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 231, 168, 0.5); border-radius: 17px;
+      padding: 13px 14px 14px; margin: 0 0 14px;
+    }
+    .player-label {
+      display: block; margin: 0 0 8px; font-size: calc(var(--fs) * 0.92);
+      font-weight: 800; color: #ffe6a8; line-height: 1.45;
+    }
+    .player-box audio { display: block; width: 100%; max-width: 100%; height: 48px; border-radius: 12px; accent-color: #ffe6a8; }
+    .player-box audio:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .audio-card > p.audio-note { font-size: calc(var(--fs) * 0.82); color: #d8e2f7; margin: 12px 0 0; position: relative; line-height: 1.65; }
+    .story-box {
+      background: rgba(255, 255, 255, 0.1); border-radius: 15px; padding: 16px;
+      font-size: var(--fs); line-height: 1.95; color: #f2f7ff; position: relative;
+    }
+    .story-box p { margin: 0 0 13px; }
+    .story-box p:last-child { margin-bottom: 0; }
+    .story-kicker { display: block; margin: 0 0 11px; font-size: calc(var(--fs) * 0.85); font-weight: 800; color: #ffe6a8; letter-spacing: 0.02em; }
+    /* ---------- collapsible transcript ---------- */
+    details.transcript { margin: -6px 0 16px; position: relative; }
+    details.transcript > summary {
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      list-style: none; cursor: pointer; padding: 10px 14px; border-radius: 13px;
+      background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 231, 168, 0.45);
+      font-size: calc(var(--fs) * 0.9); font-weight: 600; color: #ffe6a8;
+      line-height: 1.45; user-select: none; -webkit-user-select: none;
+    }
+    details.transcript > summary::-webkit-details-marker { display: none; }
+    details.transcript > summary:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    details.transcript > summary .t-chev { display: inline-block; font-size: 0.82em; transition: transform 0.18s ease; }
+    details.transcript[open] > summary .t-chev { transform: rotate(180deg); }
+    details.transcript[open] > .story-box { margin-top: 10px; }
+    /* ---------- single-player story list & custom player ---------- */
+    .player-box audio { display: none; }
+    button.story-slot { font-family: inherit; font-size: inherit; line-height: inherit; cursor: pointer; appearance: none; }
+    button.story-slot:hover { background: rgba(255, 255, 255, 0.18); }
+    button.story-slot:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .story-slot.is-current .slot-state::before { content: "▶ "; }
+    .story-slot[disabled], .story-slot.is-locked { cursor: default; }
+    .story-box[hidden] { display: none; }
+    .seek-row { display: flex; align-items: center; gap: 10px; margin-bottom: 13px; }
+    .time-txt { font-size: 13.5px; font-weight: 800; color: #e6eeff; min-width: 44px; text-align: center; font-variant-numeric: tabular-nums; }
+    .seek-bar { flex: 1; min-width: 0; accent-color: #ffe6a8; height: 8px; cursor: pointer; }
+    .ctrl-row { display: flex; justify-content: center; align-items: center; gap: 9px; flex-wrap: wrap; }
+    .skip-btn {
+      border: 1px solid rgba(255, 255, 255, 0.4); background: rgba(255, 255, 255, 0.14);
+      color: #fff; font-family: inherit; font-size: 14px; font-weight: 700;
+      padding: 11px 14px; border-radius: 13px; cursor: pointer;
+    }
+    .play-btn {
+      border: none; background: #ffe6a8; color: #2c3157; font-family: inherit;
+      font-size: 15.5px; font-weight: 600; padding: 12px 24px; border-radius: 13px; cursor: pointer;
+    }
+    .vol-box {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 8px; border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.4); background: rgba(255, 255, 255, 0.14);
+    }
+    .vol-btn {
+      flex: 0 0 auto; width: 32px; height: 32px; padding: 0;
+      display: inline-flex; align-items: center; justify-content: center;
+      border: none; background: transparent; border-radius: 9px;
+      color: #fff; font-size: 18px; line-height: 1; cursor: pointer;
+    }
+    .vol-bar { flex: 0 0 auto; width: 68px; min-width: 68px; accent-color: #ffe6a8; height: 8px; margin: 0; cursor: pointer; }
+    .vol-bar:disabled { opacity: 0.45; cursor: default; }
+    .vol-txt {
+      flex: 0 0 auto; min-width: 32px; text-align: right;
+      font-size: 12.5px; font-weight: 800; color: #e6eeff; font-variant-numeric: tabular-nums;
+    }
+    .vol-btn:focus-visible, .vol-bar:focus-visible { outline: 3px solid #ffe6a8; outline-offset: 2px; }
+    .vol-note { margin: 9px 0 0; font-size: 13px; font-weight: 700; color: #ffe6a8; text-align: center; line-height: 1.6; }
+    @media (max-width: 360px) {
+      .vol-bar { width: 60px; min-width: 60px; }
+    }
+
+    /* ---------- footer ---------- */
+    footer {
+      margin-top: 26px; padding: 18px 4px 10px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--ink-2); text-align: center; line-height: 1.8;
+    }
+    footer .foot-copy { font-weight: 700; color: var(--ink); }
+    footer .foot-note { margin-top: 4px; }
+    footer .foot-ai { margin-top: 4px; font-size: 12px; line-height: 1.7; }
+    .to-top {
+      display: inline-block; margin: 14px auto 0; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink-2); font-family: inherit; font-size: 13.5px;
+      font-weight: 800; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+    }
+
+    /* ---------- bottom tabs ---------- */
+    .tabbar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+      background: rgba(255, 253, 246, 0.96);
+      border-top: 1px solid var(--line);
+      padding: 7px 8px calc(7px + env(safe-area-inset-bottom));
+      backdrop-filter: blur(10px);
+    }
+    @media (prefers-color-scheme: dark) {
+      .tabbar { background: rgba(15, 27, 34, 0.96); }
+    }
+    .tabbar-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+    .tab {
+      border: none; background: transparent; font-family: inherit; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      padding: 7px 2px 6px; border-radius: 14px; color: var(--ink-2); min-width: 0;
+    }
+    .tab .t-icon { font-size: 20px; line-height: 1; }
+    .tab .t-label { font-family: var(--label); font-size: 14px; font-weight: 700; letter-spacing: 0.03em; line-height: 1.2; text-align: center; }
+    .tab.active { background: var(--sky-tint); color: var(--sky-deep); }
+
+    /* ---------- reader ---------- */
+    .reader {
+      position: fixed; inset: 0; z-index: 40; background: var(--paper);
+      overflow-y: auto; -webkit-overflow-scrolling: touch;
+      padding-bottom: calc(34px + env(safe-area-inset-bottom));
+      display: none;
+    }
+    .reader.open { display: block; }
+    body.locked { overflow: hidden; }
+    .reader-bar {
+      position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px;
+      padding: 10px 12px; background: rgba(255, 253, 246, 0.97);
+      border-bottom: 1px solid var(--line); backdrop-filter: blur(8px);
+    }
+    @media (prefers-color-scheme: dark) { .reader-bar { background: rgba(15, 27, 34, 0.97); } }
+    .back-btn {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink);
+      font-family: inherit; font-size: 14.5px; font-weight: 800; padding: 9px 14px;
+      border-radius: 12px; cursor: pointer; white-space: nowrap;
+    }
+    .font-btns { margin-left: auto; display: flex; align-items: center; gap: 5px; }
+    .font-btns span { font-family: var(--label); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); font-weight: 700; }
+    .font-btn {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink-2);
+      font-family: var(--display); font-size: 14px; font-weight: 700; min-width: 34px;
+      padding: 7px 8px; border-radius: 10px; cursor: pointer; line-height: 1.2;
+    }
+    .font-btn[data-font="b"] { font-size: 17px; }
+    .font-btn[data-font="xl"] { font-size: 20px; }
+    .font-btn.on { background: var(--sky); border-color: var(--sky); color: #fff; }
+    .reader-inner { max-width: 720px; margin: 0 auto; padding: 18px 18px 0; }
+    .reader-art {
+      border-radius: 20px; height: 120px; margin-bottom: 16px; position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #e3f6ff, #fff5e0);
+    }
+    .reader-art.warm { background: linear-gradient(160deg, #ffe9e0, #fff6e2); }
+    .reader-art.mint { background: linear-gradient(160deg, #e4f6ef, #f2fbfc); }
+    .reader-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .reader-kicker {
+      font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: 0.07em;
+      text-transform: uppercase; color: var(--coral-deep); margin: 0 0 6px;
+    }
+    .reader h1 {
+      font-family: var(--display); font-weight: 700;
+      font-size: 30px; line-height: 1.22; margin: 0 0 10px; letter-spacing: -0.01em;
+    }
+    .reader-meta {
+      display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 13px; color: var(--ink-2);
+      font-weight: 700; padding-bottom: 14px; border-bottom: 1px dashed var(--line); margin-bottom: 16px;
+    }
+    .reader .body p { font-size: var(--fs); line-height: 1.8; margin: 0 0 1.05em; color: var(--ink); }
+    .reader .body p.lead-p { font-weight: 700; color: var(--ink); background: var(--paper-2); border-radius: 14px; padding: 14px 15px; }
+    .info-box { background: var(--sky-tint); border-radius: 16px; padding: 15px 16px; margin: 18px 0; }
+    .info-box h3 {
+      font-family: var(--display); font-weight: 700; font-size: 20px;
+      margin: 0 0 8px; color: var(--sky-deep);
+    }
+    .info-box dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 15px; }
+    .info-box dt { font-weight: 800; color: var(--ink); }
+    .info-box dd { margin: 0; color: var(--ink-2); }
+    @media (max-width: 430px) {
+      .info-box dl { grid-template-columns: 1fr; gap: 2px; }
+      .info-box dd { margin-bottom: 8px; }
+    }
+    .tip-box {
+      border-left: 5px solid var(--coral); background: var(--coral-tint);
+      border-radius: 0 14px 14px 0; padding: 13px 15px; margin: 18px 0 10px; font-size: 15.5px; line-height: 1.7;
+    }
+    .tip-box strong { color: var(--coral-deep); }
+    .check-note {
+      display: flex; gap: 9px; align-items: flex-start; background: var(--sand);
+      border-radius: 14px; padding: 12px 14px; margin: 14px 0; font-size: 14.5px; line-height: 1.7; color: var(--ink);
+    }
+    @media (prefers-color-scheme: dark) { .check-note { color: #ffe2b0; } }
+    .check-note b { color: var(--coral-deep); }
+    .photo-gallery { display: grid; gap: 14px; margin: 18px 0 6px; }
+    @media (min-width: 620px) { .photo-gallery { grid-template-columns: 1fr 1fr; } }
+    .photo-gallery figure { margin: 0; }
+    .photo-gallery img {
+      display: block; width: 100%; height: auto; border-radius: 16px;
+      background: var(--paper-2); box-shadow: var(--shadow);
+    }
+    .photo-gallery figcaption { font-size: 13.5px; line-height: 1.6; color: var(--ink-2); margin: 7px 3px 0; }
+    .photo-gallery .wide { grid-column: 1 / -1; }
+    .photo-gallery .wide img { max-height: 520px; object-fit: cover; }
+    .reader-foot { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); text-align: center; line-height: 1.7; }
+    .reader-more { margin-top: 18px; }
+    .reader-more h3 { font-family: var(--label); font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 8px; color: var(--ink-2); }
+    .more-btn {
+      display: block; width: 100%; text-align: left; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink); font-family: inherit; font-size: 15px;
+      font-weight: 700; padding: 12px 14px; border-radius: 13px; margin-bottom: 8px; cursor: pointer;
+    }
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J0VTBJP15F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-J0VTBJP15F');
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">🌊 Blue Wave Korea <small>Edisi Indonesia</small></div>
+    </div>
+
+    <section class="hero">
+      <p class="eyebrow">Wisata · Jalan santai · Festival musim dingin · Tips Korea</p>
+      <h1>Berjalan santai di sepanjang pesisir biru Busan</h1>
+      <p class="lead">Jalur tepi laut yang bisa ditempuh dengan santai, acara di sekitar Busan dan Gyeongnam sepanjang Desember dan Januari, dan tips praktis untuk perjalanan Anda ke Korea — semuanya dalam bahasa Indonesia yang mudah dipahami.</p>
+      <svg class="hero-art" viewBox="0 0 900 100" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <circle cx="770" cy="30" r="25" fill="#ffcf5c" opacity="0.92" />
+        <circle cx="770" cy="30" r="35" fill="#ffe6a8" opacity="0.5" />
+        <path d="M690 46 q16 -13 32 0 M699 37 q7 -7 14 0" stroke="#8fcbe4" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.9" />
+        <path d="M0 66 q28 -12 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#bfe9fb" />
+        <path d="M0 78 q28 -11 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#8fd6f2" opacity="0.95" />
+        <path d="M0 90 q28 -9 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t56 0 V100 H0 Z" fill="#5cc0e6" opacity="0.75" />
+        <g opacity="0.95">
+          <path d="M370 60 h34 l-7 9 h-20 z" fill="#ffffff" />
+          <path d="M387 60 v-16 l14 16 z" fill="#ffffff" />
+        </g>
+      </svg>
+    </section>
+
+    <div class="fact-row" aria-label="Dalam edisi ini">
+      <span><b>5</b>jalur jalan kaki tepi laut</span>
+      <span><b>13</b>acara musim dingin</span>
+      <span><b>4</b>tips wisata Korea</span>
+      <span><b>6 menit</b>dongeng sebelum tidur</span>
+    </div>
+
+    <h2 class="pick-title">Yang patut disimak pekan ini <span class="line"></span></h2>
+    <div class="pick-grid">
+      <button class="pick" type="button" data-open="lucce">
+        <span class="p-emoji" aria-hidden="true">🏮</span>
+        <span class="p-body">
+          <span class="p-kicker">Dekat Gwangalli · hingga 10 Jan</span>
+          <span class="p-strong">Patung cahaya bunga kamelia bersinar di Taman Tepi Laut Millak</span>
+        </span>
+      </button>
+      <button class="pick blue" type="button" data-open="drone">
+        <span class="p-emoji" aria-hidden="true">✨</span>
+        <span class="p-body">
+          <span class="p-kicker">Sabtu, 26 Des · pukul 19.00 dan 21.00</span>
+          <span class="p-strong">Drone Show Gwangalli: Santa dan kawan-kawan terbang ke langit</span>
+        </span>
+      </button>
+    </div>
+
+    <section id="sec-travel" class="section active" aria-label="Wisata dan Jalan Santai">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🌊</span>Wisata dan Jalan Santai</h2>
+        <p>Jalur tepi laut yang ringan, dipilih untuk hari-hari santai. Setiap panduan mencantumkan transportasi, toilet, dan tangga.</p>
+        <div class="swash"></div>
+      </div>
+      <div class="grid" id="list-travel"></div>
+    </section>
+
+    <section id="sec-festival" class="section" aria-label="Festival dan Acara">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🎉</span>Festival dan Acara</h2>
+        <p>Festival cahaya dan acara musim dingin di Busan dan Gyeongnam dari Desember 2026 hingga Januari 2027. Periksa lagi tanggalnya sebelum berangkat.</p>
+        <div class="swash"></div>
+      </div>
+
+      <div class="cal-box">
+        <h3>Sekilas Desember</h3>
+        <div class="cal" data-year="2026" data-month="12">
+          <div class="dow sun">Min</div>
+          <div class="dow">Sen</div>
+          <div class="dow">Sel</div>
+          <div class="dow">Rab</div>
+          <div class="dow">Kam</div>
+          <div class="dow">Jum</div>
+          <div class="dow">Sab</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day mark-soft">4</div>
+          <div class="day">5</div>
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day mark-soft">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day">15</div>
+          <div class="day">16</div>
+          <div class="day">17</div>
+          <div class="day mark">18</div>
+          <div class="day mark">19</div>
+          <div class="day mark">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day mark">24</div>
+          <div class="day mark">25</div>
+          <div class="day mark">26</div>
+          <div class="day mark">27</div>
+          <div class="day">28</div>
+          <div class="day">29</div>
+          <div class="day">30</div>
+          <div class="day mark">31</div>
+        </div>
+        <div class="cal-guide">
+          <span><i class="dot sun"></i>Hari acara (18, 19, 20, 24, 25, 26, 27, 31 Des)</span>
+          <span><i class="dot sky"></i>Yang baru dimulai (4 Des: festival cahaya; 10 Des: diskon spesial Onnuri)</span>
+        </div>
+      </div>
+
+      <div class="cal-box">
+        <h3>Sekilas Januari</h3>
+        <div class="cal" data-year="2027" data-month="1">
+          <div class="dow sun">Min</div>
+          <div class="dow">Sen</div>
+          <div class="dow">Sel</div>
+          <div class="dow">Rab</div>
+          <div class="dow">Kam</div>
+          <div class="dow">Jum</div>
+          <div class="dow">Sab</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day empty">-</div>
+          <div class="day mark">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day">4</div>
+          <div class="day">5</div>
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day mark-soft">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day mark">15</div>
+          <div class="day mark">16</div>
+          <div class="day mark">17</div>
+          <div class="day">18</div>
+          <div class="day">19</div>
+          <div class="day">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day">24</div>
+          <div class="day">25</div>
+          <div class="day">26</div>
+          <div class="day">27</div>
+          <div class="day">28</div>
+          <div class="day">29</div>
+          <div class="day">30</div>
+          <div class="day mark-soft">31</div>
+        </div>
+        <div class="cal-guide">
+          <span><i class="dot sun"></i>Hari matahari terbit dan festival (1 Jan: matahari terbit Tahun Baru dan kembang api; 15–17 Jan: festival kesemek Haman dan Beruang Kutub Haeundae)</span>
+          <span><i class="dot sky"></i>Festival cahaya berakhir (10 Jan: Millak Lucce dan cahaya Haeundae; 31 Jan: Gwangbok-ro dan Goseong)</span>
+        </div>
+      </div>
+
+      <div class="grid" id="list-festival"></div>
+    </section>
+
+    <section id="sec-tips" class="section" aria-label="Tips Wisata Korea">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🧭</span>Tips Wisata Korea</h2>
+        <p>Pengetahuan praktis untuk wisatawan: cara berkeliling, berbelanja di pasar, cuaca musim dingin, dan siapa yang dihubungi saat butuh bantuan.</p>
+        <div class="swash"></div>
+      </div>
+      <div class="grid" id="list-tips"></div>
+    </section>
+
+    <section id="sec-audio" class="section" aria-label="Dongeng Korea Sebelum Tidur">
+      <div class="sec-head">
+        <h2><span class="ico" aria-hidden="true">🛏️</span>Dongeng Korea Sebelum Tidur</h2>
+        <p>Sudut tenang di penghujung hari — jendela kecil untuk mengintip tradisi bercerita Korea.</p>
+        <div class="swash"></div>
+      </div>
+
+      <div class="audio-card">
+        <h2>🛏️ Dongeng Korea Sebelum Tidur</h2>
+        <span class="audio-theme">Paket saat ini · Kisah hangat tentang kebaikan dan rasa syukur · Malam 3: Cerita 1–3 terbuka</span>
+        <p class="audio-lead">Ruang audio yang tenang berisi cerita rakyat tradisional Korea, diceritakan kembali dengan lembut dalam bahasa Indonesia untuk anak-anak dan siapa pun yang bersantai menjelang tidur. Setiap cerita berdurasi sekitar 6 menit. Pilih satu cerita dari daftar di bawah untuk mendengarkan.</p>
+
+        <div class="reset-guide" role="note" aria-label="Cara kerja ruang audio tiga malam">
+          <div class="reset-guide-title">🛏️ Cara ruang audio bekerja</div>
+          <p>Malam 1: Cerita 1 terbuka. Malam 2: Cerita 2 menyusul. Malam 3: ketiga cerita terbuka untuk didengarkan.</p>
+          <p class="reset-key">Pada tengah malam keempat, ketiga cerita diturunkan dan paket tiga cerita yang baru dimulai.</p>
+          <p class="reset-tip">💛 Kalau ada cerita yang menarik telinga Anda, dengarkanlah dalam tiga malam itu.</p>
+        </div>
+
+        <span class="bundle-label">Paket saat ini</span>
+        <div class="story-list" aria-label="Pilih satu cerita">
+          <button type="button" class="story-slot is-current" data-story="1" data-src="../audio/id/story_01.mp3" data-kicker="Cerita 1 · Dua Bersaudara yang Berbagi" aria-current="true">
+            <span class="slot-no">1</span>
+            <span class="slot-main"><span class="slot-title">Dua Bersaudara yang Berbagi</span><span class="slot-meta">Audio bahasa Indonesia · sekitar 6 menit</span></span>
+            <span class="slot-state">Sedang terbuka</span>
+          </button>
+          <button type="button" class="story-slot" data-story="2" data-src="../audio/id/story_02.mp3" data-kicker="Cerita 2 · Burung Kucica yang Membalas Budi">
+            <span class="slot-no">2</span>
+            <span class="slot-main"><span class="slot-title">Burung Kucica yang Membalas Budi</span><span class="slot-meta">Audio bahasa Indonesia · sekitar 6 menit</span></span>
+            <span class="slot-state">Sedang terbuka</span>
+          </button>
+          <button type="button" class="story-slot" data-story="3" data-src="../audio/id/story_03.mp3" data-kicker="Cerita 3 · Pengantin Keong">
+            <span class="slot-no">3</span>
+            <span class="slot-main"><span class="slot-title">Pengantin Keong</span><span class="slot-meta">Audio bahasa Indonesia · sekitar 6 menit</span></span>
+            <span class="slot-state">Sedang terbuka</span>
+          </button>
+        </div>
+
+        <div class="player-box" id="playerBox" aria-label="Cerita 1 · Dua Bersaudara yang Berbagi">
+          <span class="player-label" id="playerLabel">▶ Cerita 1 · Dua Bersaudara yang Berbagi</span>
+          <audio id="storyAudio" preload="metadata" src="../audio/id/story_01.mp3"></audio>
+          <div class="seek-row">
+            <span class="time-txt" id="curTime">0:00</span>
+            <input class="seek-bar" id="seekBar" type="range" min="0" max="0" value="0" step="0.1" aria-label="Posisi pemutaran" />
+            <span class="time-txt" id="durTime">0:00</span>
+          </div>
+          <div class="ctrl-row">
+            <button class="skip-btn" id="btnBack5" type="button">⏪ Mundur 5 detik</button>
+            <button class="play-btn" id="btnPlay" type="button">▶ Putar</button>
+            <button class="skip-btn" id="btnFwd5" type="button">Maju 5 detik ⏩</button>
+            <div class="vol-box" id="volBox">
+              <button class="vol-btn" id="btnMute" type="button" aria-label="Bisukan suara">🔊</button>
+              <input class="vol-bar" id="volBar" type="range" min="0" max="100" value="100" step="1" aria-label="Atur volume" />
+              <span class="vol-txt" id="volTxt" aria-hidden="true">100&#37;</span>
+            </div>
+          </div>
+          <p class="vol-note" id="volNote" hidden>Di perangkat ini, Anda bisa mengatur suara dengan tombol volume di sisi ponsel.</p>
+        </div>
+
+        <details class="transcript" id="transcriptBox">
+          <summary>📖 Baca naskah <span class="t-chev" aria-hidden="true">▼</span></summary>
+          <div class="story-box story-panel" data-story="1">
+            <span class="story-kicker">Cerita 1 · Dua Bersaudara yang Berbagi</span>
+            <p>Pada zaman dahulu kala, di tepi sebuah dusun kecil, hiduplah dua bersaudara yang saling menyayangi dengan tulus. Kakak laki-laki tinggal di rumah sebelah kiri, dan adiknya tinggal di rumah sebelah kanan. Di antara kedua rumah itu tidak berdiri tembok atau pagar, sehingga halaman mereka menyatu menjadi satu.</p>
+            <p>Pada musim semi, bunga-bunga kuning bermekaran di seluruh halaman. Pada musim panas, bunga matahari tumbuh tinggi menjulang. Dan pada musim gugur, ikatan-ikatan padi tersusun tinggi di sana-sini.</p>
+            <p>Sang Kakak telah berkeluarga dan memiliki beberapa orang anak, sehingga meja makan mereka selalu ramai dan riang. Setiap pagi putra-putrinya berlarian di halaman, dan pada malam hari tawa mereka terdengar hingga ke bawah atap. Sang Adik tinggal seorang diri. Pada malam yang sunyi, ia duduk di beranda, menghitung bintang-bintang, lalu tertidur di sana.</p>
+            <p>Kedua bersaudara itu tidak pernah terpisahkan sejak kecil. Pada musim semi mereka menangkap ikan kecil di sungai, pada musim panas mereka tidur siang di bawah pohon, dan pada musim dingin mereka menghangatkan tangan di dekat perapian. Ketika ibu mereka hendak pergi jauh, ia meletakkan tangan keduanya satu di atas yang lain dan berkata, "Kalian berdua adalah rumah bagi satu sama lain." Mereka tidak pernah melupakan perkataan itu.</p>
+            <p>Setiap musim panen, kedua bersaudara membagi padi dari ladang mereka menjadi dua bagian yang sama banyak. Sang Kakak merasa cemas karena tumpukan padi adiknya terlihat kecil. Sang Adik merasa cemas karena kakaknya harus memberi makan banyak orang. Namun, tidak seorang pun mengucapkannya. Mereka hanya tersenyum, menepuk bahu satu sama lain, dan berkata, "Panen yang baik lagi."</p>
+            <p>Pada suatu malam di musim gugur, cahaya bulan bersinar terang dan halaman berkilau keperakan. Sang Adik duduk di beranda, menghitung ikatan padinya, lalu bergumam lirih, "Kakakku memiliki keluarga besar. Sebaiknya aku membawa sebagian padiku untuknya."</p>
+            <p>Ia mengikat seikat padi, lalu berjalan berjinjit dengan hati-hati menuju halaman kakaknya. Ia meletakkan ikatan padi itu di atas tumpukan milik kakaknya, kemudian pulang ke rumah dan tertidur seolah tidak terjadi apa-apa.</p>
+            <p>Pada malam yang sama, Sang Kakak juga tidak dapat memejamkan mata. Ia duduk di tepi beranda dan bergumam lirih, "Adikku masih hidup seorang diri. Sebaiknya aku membawa sebagian padiku untuknya." Maka ia pun memanggul seikat padi, meletakkannya dengan lembut di halaman adiknya, lalu pulang ke rumah.</p>
+            <p>Keesokan paginya, masing-masing melihat tumpukan padinya tetap sama seperti semula. "Hm? Tumpukanku tidak berkurang." Mereka saling memandang, tersenyum, lalu menyantap sarapan tanpa berkata apa-apa.</p>
+            <p>Pada malam berikutnya, masing-masing membawa seikat padi lagi dan berangkat. Halaman begitu terang diterangi cahaya bulan, sampai bayangan mereka hampir dapat terlihat. Namun, mereka berangkat pada waktu yang berbeda, sehingga tidak pernah bertemu.</p>
+            <p>Pada malam ketiga, mereka bertemu berhadapan di tengah halaman. Sang Kakak membawa seikat padi, begitu pula Sang Adik. Mereka saling memandang cukup lama, lalu mereka pun saling memahami.</p>
+            <p>Sang Adik tertawa lebih dahulu. "Kakak, apakah kau juga sedang menuju rumahku?" Sang Kakak pun tertawa. "Dan kau sedang menuju rumahku." Mereka meletakkan ikatan padi itu, lalu saling berpelukan di halaman.</p>
+            <p>"Kakak, kau selalu memikirkan aku." "Tidak, kau pun sama. Kita begitu baik satu sama lain, sehingga tidak ada yang perlu iri."</p>
+            <p>Malam itu mereka duduk berdampingan dan memandang bintang-bintang lama sekali. Pada akhirnya, tidak ada satu ikatan pun yang berpindah tempat. Namun, hati mereka berdua terasa jauh lebih penuh daripada sebelumnya.</p>
+            <p>Ketika musim dingin tiba, ceritanya berubah sedikit. Pada suatu malam bersalju, Sang Kakak sedang menjaga api ketika ia teringat kamar adiknya. "Pasti ia kedinginan, sendirian." Ia membawa seikat kayu bakar ke depan pintu rumah adiknya. Pada pagi hari, Sang Adik melihatnya dan tertawa lama sekali.</p>
+            <p>Malam berikutnya, Sang Adik meninggalkan sekeranjang lobak di halaman kakaknya. Putra-putri Sang Kakak melihatnya dan menari dengan gembira. Kedua bersaudara tidak pernah membicarakan hal semacam itu. Mereka hanya bertemu di halaman keesokan paginya dan berkata, "Apakah tidurmu nyenyak?"</p>
+            <p>Ketika musim semi tiba, mereka menggarap sawah bersama-sama. Ketika Sang Kakak menanam bibit, Sang Adik membuka saluran air. Pada tengah hari mereka berbagi bekal di bawah naungan pohon. "Semoga hujan turun merata tahun ini," kata Sang Kakak. "Aku pun berharap demikian," kata Sang Adik. "Kalau hujan turun, mari kita berbagi payung dan memeriksa sawah bersama." Mereka pun tertawa bersama.</p>
+            <p>Pada malam musim panas, mereka menggelar tikar di halaman dan berbaring berdampingan untuk menghitung bintang. Ketika putra-putri Sang Kakak menghitung, "Satu, dua, tiga," lalu tertidur, kedua bersaudara itu dengan tenang membentangkan kelambu di atas mereka. Nyanyian jangkrik memudar dengan lembut di bawah atap.</p>
+            <p>Pada musim gugur berikutnya, diadakan pesta panen di dusun. Kedua bersaudara duduk di satu meja dan berbagi hidangan, sementara putra-putri mereka bernyanyi di sekeliling. Sang Kakak mengisi mangkuk nasi adiknya, dan Sang Adik menuangkan air ke dalam cangkir kakaknya. Para penduduk dusun menyaksikan dan mengangguk dengan hangat.</p>
+            <p>Demikianlah kedua bersaudara terus saling mengurus ladang dan berbagi meja makan. Bahkan ketika salju turun di musim dingin, selalu ada jalan setapak yang terpijak di antara kedua rumah itu. Ketika para penduduk dusun melintas, mereka berkata, "Itulah rumah dua bersaudara yang sangat saling menyayangi."</p>
+            <p>Nah, sampai di sinilah cerita kita malam ini. Keinginan untuk berbagi hanya tumbuh semakin besar setiap kali kita memberi. Simpanlah pesan itu di dalam hatimu. Malam ini pun, semoga tidurmu nyenyak dan mimpimu indah seperti bintang yang berkelap-kelip.</p>
+            <p>Selamat malam. Semoga cerita malam ini menemani tidur nyenyakmu. Sampai jumpa di dongeng besok malam.</p>
+          </div>
+          <div class="story-box story-panel" data-story="2" hidden>
+            <span class="story-kicker">Cerita 2 · Burung Kucica yang Membalas Budi</span>
+            <p>Pada zaman dahulu kala, di sebuah dusun kecil bernama Lembah Kucica, hiduplah seorang pemuda penebang kayu yang lemah lembut. Di setiap pohon burung-burung kucica membuat sarang, dan kicauan mereka memenuhi udara dari pagi hingga malam. Setiap pagi pemuda itu mengikat pikulan kayu di punggungnya, lalu mendaki gunung untuk mencari kayu bakar. Setiap malam ia duduk di halaman, mendengarkan kicauan burung kucica sambil menyantap makan malamnya. Para penduduk dusun menyebutnya "pemuda yang menyayangi burung".</p>
+            <p>Pada suatu hari di pertengahan musim semi, ketika berjalan di jalan setapak gunung, ia mendengar seekor burung kucica memanggil-manggil dengan suara pilu. Suaranya begitu menyedihkan sehingga ia berhenti di tempat. Ia mengikuti arah suara itu ke dalam rerumputan, dan menemukan seekor anak kucica yang jatuh dari sarangnya. Anak burung itu meringkuk di antara semak-semak dan menggigil ketakutan.</p>
+            <p>Salah satu kaki kecilnya terlipat dengan sudut yang aneh, dan bulu sayapnya berdebu karena menyentuh tanah. Saat itu, bayang-bayang pepohonan seakan menaungi anak burung itu dengan lembut. Ketika pemuda itu melangkah mendekat, bayangan itu pun perlahan menyingkir. Ia berlutut dan mengangkat anak kucica itu dengan kedua tangannya. "Kamu pasti sangat ketakutan. Sekarang tidak apa-apa lagi."</p>
+            <p>Ia membawa anak burung itu pulang dalam dekapannya. Ia membaringkannya di atas jerami yang hangat dan membalut kakinya yang patah dengan ranting kecil, diikat dengan sangat hati-hati. Kemudian ia membungkusnya dengan daun rumput yang lembut. "Nah, sekarang diamlah dan beristirahatlah," katanya. Anak kucica itu berkedip-kedip dan menatapnya dari bawah. Matanya begitu jernih dan bercahaya.</p>
+            <p>Setiap pagi ia memberinya air minum, dan setiap malam ia mengelus kaki yang patah itu dengan lembut. Ketika makan, ia meletakkan si kecil di sampingnya. Induk kucica bertengger di atas atap dan memperhatikan seharian penuh. Kadang-kadang ia terbang turun dengan seekor cacing kecil di paruhnya, lalu meletakkannya di tepi atap.</p>
+            <p>Setelah beberapa hari, anak kucica itu mulai mengepakkan sayapnya. Lalu, kira-kira setengah bulan kemudian, pada suatu pagi yang cerah, ia bangkit dengan ringan dari atas jerami. Pemuda itu keluar ke halaman dan membuka telapak tangannya. Burung kucica itu bertengger di telapak tangannya cukup lama, lalu terbang tinggi menuju langit.</p>
+            <p>"Selamat tinggal, kucica. Jaga dirimu baik-baik." Ia melambaikan tangannya. Burung kucica itu hinggap di dahan di depan halaman, berkicau tiga kali, lalu terbang jauh ke dalam hutan. Pemuda itu berdiri di halaman cukup lama, mendengarkan suara itu hingga menghilang.</p>
+            <p>Setelah itu, setiap musim semi, seekor kucica datang dan bertengger di dahan di depan halamannya lalu berkicau untuknya. Setiap kali mendengar nyanyian itu, ia membuka pintu dan melangkah ke halaman. "Kamu datang lagi." Burung kucica itu memiringkan kepalanya dan berkicau, seolah menjawab.</p>
+            <p>Pada musim semi berikutnya, burung kucica itu datang dengan membawa sesuatu di paruhnya, lalu menjatuhkannya di halaman. Ternyata itu sebuah biji labu yang besar. Pemuda itu menggenggam biji itu dan memperhatikannya lama sekali. Kemudian ia menanamnya dengan hati-hati di kaki tembok. "Tumbuhlah dengan baik, biji kecil."</p>
+            <p>Hujan turun dan sinar matahari mencurah, lalu sulur labu itu tumbuh semakin tinggi. Sulur itu memanjat tembok dan sampai ke atas atap. Ketika musim panas berlalu, tiga buah labu besar menggantung di sulurnya. Pemuda itu tersenyum setiap hari melihat labu-labu itu.</p>
+            <p>Pada musim gugur, ia membelah labu-labu itu. Di dalam labu pertama ada beras putih yang memenuhi ruangnya. Di dalam labu kedua ada kain katun yang halus. Dan di dalam labu ketiga ada uang logam kuningan yang berkilau. Pemuda itu berdiri lama sekali tanpa berkata sepatah kata.</p>
+            <p>Ia duduk di depan labu-labu itu lama sekali. Di dahan di depan halaman, seekor kucica bertengger sambil memperhatikannya dengan tenang. Ketika ia mengangkat kepala, burung kucica itu berkicau satu kali dan mengepakkan sayapnya dengan lembut. "Jadi kamu yang memberiku semua ini. Terima kasih, kucica."</p>
+            <p>Malam itu, pemuda itu mengisi sebuah karung dengan beras, lalu pergi ke rumah tetangganya yang miskin. "Terimalah ini. Semoga kamu sekeluarga hangat di tahun ini." Sebelum musim dingin tiba, ia membuat kain katun itu menjadi selimut tebal. Uang logam kuningan itu ia pakai untuk memperbaiki sumur dusun.</p>
+            <p>Putra-putri tetangga itu menerima karung beras itu dan berlarian di halaman dengan riang. "Malam ini kita makan nasi." Pemuda itu berjalan pulang sambil mendengarkan sorak mereka. Angin musim dingin menyusup lewat kerah bajunya, tetapi hatinya terasa hangat.</p>
+            <p>Malam itu, ia makan malam bersama di rumah tetangganya. Meja mereka penuh dengan nasi putih, dan putra-putri itu menghabiskan setiap butir nasinya. Melihat mereka, pemuda itu tersenyum dengan tenang. "Semua ini berkat burung kucica."</p>
+            <p>Pada hari salju pertama turun, ia meraba selimut itu dengan tangannya. Selimut itu lembut dan hangat. Menatap ke luar jendela, ia berkata dengan lirih, "Kucica, terima kasih. Musim dingin kali ini tidak akan terasa dingin."</p>
+            <p>Musim dingin pun tiba, dan pemuda itu tidur dengan nyaman di bawah selimut yang hangat. Di luar jendela, burung kucica bertengger di dahan dan berkicau dengan lembut. Mendengarkan suara itu, ia menutup matanya perlahan-lahan.</p>
+            <p>Pada musim semi berikutnya, burung kucica itu kembali ke dahan di depan halaman. Pemuda itu menanam pohon kecil di salah satu sisi halaman, khusus untuk burung kucica. "Bertenggerlah di sini dan beristirahatlah kapan pun kamu mau." Burung kucica itu membuat sarangnya di pohon itu, dan setiap musim semi ia berkicau untuk pemuda itu.</p>
+            <p>Para penduduk dusun menyebut burung itu sebagai kucica yang membalas budi. Dan di musim semi, mereka duduk di halaman, mendengarkan kicauannya, lalu berkata satu sama lain, "Ada burung yang tidak pernah melupakan kebaikan sekecil apa pun."</p>
+            <p>Nah, sampai di sinilah cerita kita malam ini. Kebaikan kecil yang diberikan dengan tulus akan kembali dengan lembut, seperti biji labu yang dibawa burung kucica di paruhnya pada suatu musim semi. Simpanlah pesan itu di dalam hatimu. Malam ini pun, semoga tidurmu nyenyak dan mimpimu indah.</p>
+            <p>Selamat malam. Semoga cerita malam ini menemani tidur nyenyakmu. Sampai jumpa di dongeng besok malam.</p>
+          </div>
+          <div class="story-box story-panel" data-story="3" hidden>
+            <span class="story-kicker">Cerita 3 · Pengantin Keong</span>
+            <p>Pada zaman dahulu kala, di sebuah dusun yang dikelilingi sawah hijau membentang, hiduplah seorang pemuda baik hati yang hidup sendirian. Gubuknya kecil, tetapi halamannya rapi dan bersih, dan di atas tungkunya selalu ada ceret air hangat yang mendesis pelan. Ia pergi ke sawah sebelum fajar, lalu pulang dengan pikulan kayu di punggungnya ketika matahari sudah terbenam. Padi di sawahnya tumbuh subur berkat keuletannya, dan setiap sudut halamannya selalu bersih. Ia pemuda yang rajin dan lembut hati.</p>
+            <p>Pada suatu hari di musim semi, ketika sedang bekerja di sawah, ia melihat sesuatu berkilau di dalam air. Ia mencelupkan tangannya dan mengangkatnya. Ternyata seekor keong air tawar. Butir-butir air melekat pada cangkangnya yang hijau, sehingga tampak seperti permata kecil.</p>
+            <p>Pemuda itu meletakkan keong itu di telapak tangannya dan memperhatikannya lama sekali. Kemudian ia tersenyum dan berkata, "Kalau kubiar kau di sawah, nanti ada yang menginjakmu. Ikutlah pulang bersamaku." Ia meletakkan keong itu di dalam guci air yang bersih dan menaruh guci itu di sudut rumahnya yang sejuk.</p>
+            <p>Sejak hari itu, setiap pagi ia mengganti air di dalam guci itu. "Apakah semalam kau tidur dengan nyaman?" Keong itu hanya diam di dalam air, tetapi melihat cangkang kecil itu berkilau sudah membuatnya merasa senang. Ia bahkan menyapa keong itu dengan suara lembut, seolah sedang berbicara dengan teman lama.</p>
+            <p>Lalu, beberapa hari kemudian, sesuatu yang aneh mulai terjadi. Ketika ia pulang dari sawah, hidangan hangat sudah tersedia di atas mejanya, dengan uap mengepul pelan ke udara. Ada sup juga, dan sayuran berbumbu yang tertata rapi.</p>
+            <p>"Hm? Apakah aku memasak sebelum berangkat tadi pagi?" Pemuda itu menggaruk-garuk kepalanya. Di halaman, cucian tergantung rapi berderet. Ruangan sudah disapu bersih. Kayu bakar tertumpuk teratur di dekat tungku.</p>
+            <p>Ia pergi bertanya kepada tetangganya. "Apakah Ibu sempat datang ke rumahku dan memasakkan sesuatu?" Wanita tetangga itu menggelengkan kepala. "Tidak, seharian ini aku berada di kebun." Pemuda itu semakin penasaran.</p>
+            <p>Malam itu, ia duduk di meja dan menatap semangkuk nasi yang mengepul. Ketika uap hangat itu menyentuh wajahnya, rasa lelah sepanjang hari seakan mencair. "Siapa yang melakukan semua ini untukku? Betapa baiknya orang itu."</p>
+            <p>Ia mengambil keputusan. "Besok aku akan pulang lebih awal dan mengintip." Keesokan harinya, meskipun matahari masih tinggi, ia menyelesaikan pekerjaannya dan pulang dengan diam-diam. Ia melangkah perlahan dan mengintip melalui celah pintu.</p>
+            <p>Dan di sana, dari dalam guci air, sesuatu yang seperti kabut putih naik dengan lembut. Dari kabut itu melangkah keluar seorang wanita muda yang mengenakan hanbok indah. Ia mengikatkan celemek, masuk ke dapur, dan memasak nasi. Ia pergi ke halaman dan menjemur cucian, lalu mengelap jendela sampai berkilau. Sinar matahari sore menembus kabut tipis itu sehingga berkilau seperti benang perak.</p>
+            <p>Pemuda itu menahan napas dan memperhatikannya. Setelah pekerjaannya selesai, wanita itu duduk di tepi beranda untuk beristirahat sebentar. Ia menatap langit di luar jendela dan tersenyum dengan tenang. Senyumnya begitu indah.</p>
+            <p>Perlahan-lahan pemuda itu membuka pintu dan melangkah masuk. "Maaf, permisi." Wanita muda itu kaget dan merapatkan kedua tangannya di depan dada. Ia mulai melangkah mundur ke arah guci air, tetapi pemuda itu berkata dengan lembut, "Maafkan aku sudah mengagetkanmu. Aku hanya ingin mengucapkan terima kasih."</p>
+            <p>Wanita itu terdiam sejenak, lalu berkata perlahan, "Aku adalah keong yang kau angkat dari sawah. Aku datang karena aku bersyukur atas perawatanmu yang tulus. Memasak dan mencuci adalah hal yang bisa kulakukan untuk membalas budimu."</p>
+            <p>Ia memandang sekeliling dapur dan berkata lirih, "Aku lama hidup di dalam air, jadi aku masih canggung mengurus api di dapur. Tetapi setiap hari aku belajar sedikit lebih baik." Pemuda itu menggelengkan kepala. "Itu sudah lebih dari cukup. Semangkuk nasi hangat sudah membuat seharianku bahagia."</p>
+            <p>Ia tersenyum dan berkata, "Kalau begitu, mulai hari ini mari kita tinggal bersama di rumah ini. Aku akan membantumu memasak, dan kita akan menyapu halaman bersama." Wanita itu menundukkan kepala dan tersenyum malu.</p>
+            <p>Sejak hari itu, mereka berdua hidup bahagia bersama. Pada pagi hari mereka duduk berdampingan di dapur dan memasak. Pada siang hari mereka pergi ke sawah bersama. Tangannya terampil, dan ia pandai mengerjakan sawah. Ketika musim panen tiba, sawah mereka menjadi yang paling kuning dan lebat di sepanjang lembah. Pemuda itu berkata bahwa nasinya adalah yang paling lezat di seluruh dunia.</p>
+            <p>Pada sore hari mereka duduk berhadapan di halaman dan bercerita. Ia bercerita tentang kehidupan di air. "Di sawah hiduplah ikan-ikan kecil. Pada malam hari, sinar bulan membuat jalan sempit di atas air." Pemuda itu mengangguk sambil mendengarkan.</p>
+            <p>Ketika para penduduk dusun melihat uap hangat yang selalu mengepul dari rumah kecilnya, mereka berbisik satu sama lain, "Keberuntungan tinggal di rumah itu." Setiap kali pemuda itu mendengarnya, ia hanya tersenyum.</p>
+            <p>Ketika musim dingin tiba, mereka berdua duduk berdampingan di depan perapian dan membakar kacang kastanye. Ia mengupas satu kacang dan meletakkannya di telapak tangan pemuda itu. "Masih panas, jadi hati-hati ya." Pemuda itu berkata bahwa kacang itu adalah yang paling manis di dunia. Di luar jendela, salju turun dengan lembut, sangat lembut.</p>
+            <p>Ketika musim gugur tiba, padi menumpuk tinggi di halaman mereka. Ia duduk di samping tumpukan jerami dan menyanyikan sebuah lagu. Nadanya tenang seperti suara riak air. Pemuda itu meletakkan pikulannya, mendengarkan nyanyiannya, dan memandang ke langit.</p>
+            <p>Nah, sampai di sinilah cerita kita malam ini. Hati yang menyayangi seseorang akan kembali dengan sendirinya, seperti semangkuk nasi hangat di atas meja. Simpanlah pesan itu di dalam hatimu. Malam ini pun, semoga tidurmu nyenyak dan mimpimu indah.</p>
+            <p>Selamat malam. Semoga cerita malam ini menemani tidur nyenyakmu. Sampai jumpa di dongeng besok malam.</p>
+          </div>
+        </details>
+
+        <p class="audio-note">Setiap tiga malam, paket tiga cerita baru menggantikannya. Satu cerita berdurasi sekitar 6 menit. Cerita baru akan ditambahkan begitu tersedia.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-copy">© 2026 Blue Wave Korea · Dilarang menyalin atau memakai untuk pelatihan AI.</div>
+      <div class="foot-note">Blue Wave Korea</div>
+      <div class="foot-ai">Sebagian ilustrasi dan audio Dongeng Korea Sebelum Tidur di situs ini dibuat dengan teknologi AI.</div>
+      <button class="to-top" type="button" id="btnTop">↑ Kembali ke atas</button>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="Pilih bagian">
+    <div class="tabbar-inner">
+      <button class="tab active" type="button" data-sec="travel" aria-current="page">
+        <span class="t-icon" aria-hidden="true">🌊</span><span class="t-label">Jalan santai</span>
+      </button>
+      <button class="tab" type="button" data-sec="festival">
+        <span class="t-icon" aria-hidden="true">🎉</span><span class="t-label">Festival</span>
+      </button>
+      <button class="tab" type="button" data-sec="tips">
+        <span class="t-icon" aria-hidden="true">🧭</span><span class="t-label">Tips</span>
+      </button>
+      <button class="tab" type="button" data-sec="audio">
+        <span class="t-icon" aria-hidden="true">🛏️</span><span class="t-label">Dongeng</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-bar">
+      <button class="back-btn" type="button" id="btnBack">← Kembali</button>
+      <div class="font-btns" role="group" aria-label="Ukuran huruf">
+        <span>Huruf</span>
+        <button class="font-btn" type="button" data-font="m" aria-label="Ukuran huruf normal">A</button>
+        <button class="font-btn" type="button" data-font="b" aria-label="Ukuran huruf lebih besar">A</button>
+        <button class="font-btn" type="button" data-font="xl" aria-label="Ukuran huruf paling besar">A</button>
+      </div>
+    </div>
+    <div class="reader-inner" id="readerInner"></div>
+  </div>
+
+  <script>
+    /* ==========================================================
+       Block dragging, copying and right-clicking on the article text.
+       Display behaviour only: the HTML text stays intact for search and AI,
+       and input/textarea, links, buttons and audio controls work as before.
+       ========================================================== */
+    (function () {
+      var okSel = 'input, textarea, select, option, a, button, audio, video, [contenteditable="true"]';
+      function allowed(el) {
+        return !!(el && el.closest && el.closest(okSel));
+      }
+      document.addEventListener("contextmenu", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("selectstart", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+      document.addEventListener("copy", function (e) {
+        if (allowed(e.target)) return;
+        e.preventDefault();
+      });
+    })();
+
+    /* ==========================================================
+       Articles (ARTICLES)
+       ========================================================== */
+    const ARTICLES = [{"id": "millak", "cat": "travel", "chip": "Jalan-jalan sekitar", "title": "Taman Tepi Laut Millak: jalan santai di tepi laut menghadap Jembatan Gwangandaegyo", "sub": "Taman tepi laut dengan hampir tanpa tangga dan banyak bangku — kini bersinar dengan patung cahaya bunga kamelia.", "date": "17 Des 2026", "minutes": 3, "body": ["Taman Tepi Laut Millak terletak tepat di tepi air di Millak-dong, Suyeong-gu, menyambung ke ujung timur Pantai Gwangalli. Dengan halaman rumput yang luas dan jalur yang terawat, tempat ini mudah untuk jalan pagi atau sore.", "Jalurnya hampir sepenuhnya datar. Jalur papan kayu dan jalur beraspal tersambung, dan landai di pintu masuk membuatnya bisa dilewati kereta dorong bayi dan kursi roda. Panduan wisata ramah akses Korea Tourism Organization juga mencatat adanya landai dan toilet ramah akses di sini.", "Bangku dan naungan teduh tersebar di seluruh area, jadi Anda bisa duduk istirahat sesering yang Anda mau. Satu putaran mengelilingi taman memakan waktu 20–30 menit; lanjutkan menyusuri pasir ke Pantai Gwangalli dan tambah sekitar 10 menit.", "Saat ini Festival Millak Lucce ke-3 sedang berlangsung, menerangi seluruh taman dengan patung cahaya bertema bunga kamelia hingga 10 Januari 2027. Setelah gelap, semuanya tampak indah dengan latar lampu Jembatan Gwangandaegyo.", "Angin laut terasa dingin, jadi bawa syal dan sarung tangan serta pakai sepatu dengan pijakan yang baik. Taman ini menjadi kawasan bebas alkohol sejak Juli 2023, jadi minuman tidak boleh dibawa masuk."], "info": [{"k": "Cara ke sana", "v": "20 menit jalan kaki dari Pintu Keluar 3 Stasiun Gwangan (Jalur 2) / Bus 41, 83-1, atau 210 ke halte Taman Tepi Laut Millak"}, {"k": "Toilet", "v": "Ada toilet ramah akses di dalam taman"}, {"k": "Teduh dan istirahat", "v": "Bangku dan naungan teduh di beberapa titik"}, {"k": "Tiket masuk", "v": "Tanpa biaya · buka 24 jam"}], "tip": "Datanglah antara pukul 4 dan 5 sore, Anda bisa berjalan selagi masih terang lalu menunggu lampu menyala.", "check": "Kalau jalan kaki 20 menit dari Stasiun Gwangan terasa jauh, bus lebih mudah. Rute dan jam bus terakhir bisa berubah, jadi periksa papan halte sebelum naik."}, {"id": "dongbaek", "cat": "travel", "chip": "Jalan sebentar", "title": "Pulau Dongbaekseom Haeundae: putaran 30 menit dengan laut di samping Anda", "sub": "Jalur hutan yang teduh mengarah ke observatorium Nurimaru, semuanya tanpa biaya masuk. Ada beberapa anak tangga, jadi pakai sepatu yang nyaman.", "date": "17 Des 2026", "minutes": 3, "body": ["Dongbaekseom bermula di ujung barat Pantai Haeundae, tepat melewati Hotel Westin Chosun. Jalur pesisir mengelilingi pulau sepanjang sekitar 950 m; dengan jalur hutan, satu putaran penuh memakan waktu 30–40 menit.", "Jalurnya sebagian besar datar, dengan satu bagian berbatu singkat dan beberapa anak tangga. Pegang pegangan tangan dan naikilah dengan pelan. Sepeda dan skuter listrik tidak diizinkan, sehingga jalannya tetap tenang.", "Di tengah putaran ada Nurimaru APEC House, tempat KTT APEC 2005. Tempat ini buka pukul 09.00–18.00 tanpa biaya, dan teras di depannya menawarkan pemandangan luas ke Jembatan Gwangandaegyo dan Marine City.", "Anda juga akan melewati jembatan gantung kecil dan mercusuar putih. Jembatannya pendek dan tidak tinggi, jadi tetap bisa dilewati meski Anda tak suka ketinggian.", "Kalau ingin berjalan lebih jauh, teruskan menyusuri jalur pantai ke arah Mipo."], "info": [{"k": "Cara ke sana", "v": "20 menit jalan kaki dari Pintu Keluar 1 Stasiun Dongbaek (Jalur 2) / Bus 139, 307, atau 1003 ke halte Pintu Masuk Dongbaekseom"}, {"k": "Tiket masuk", "v": "Tanpa biaya di Dongbaekseom maupun Nurimaru"}, {"k": "Nurimaru APEC House", "v": "09:00–18:00"}, {"k": "Panjang jalan", "v": "Jalur pesisir 950 m · putaran penuh 30–40 menit"}], "tip": "Kalau khawatir soal anak tangga, jalur hutan dari pintu masuk Hotel Westin Chosun ke Nurimaru adalah yang paling landai.", "check": "Di musim dingin matahari terbenam lebih awal dan jalur menjadi gelap setelah pukul 16.00. Pergilah pagi atau awal siang."}, {"id": "beachtrain", "cat": "travel", "chip": "Naik kereta pemandangan", "title": "Beach Train Haeundae: naik dari Mipo ke Songjeong menyusuri laut", "sub": "Di musim dingin beroperasi pukul 09.00–19.00, sekali jalan sekitar 25 menit. Penumpang usia 65 tahun ke atas mendapat diskon 20%.", "date": "17 Des 2026", "minutes": 3, "body": ["Dibangun di atas jalur kereta lama, Beach Train melaju pelan sejauh 4,8 km dari Mipo melewati Cheongsapo hingga Songjeong. Sekali jalan sekitar 25 menit, dengan sekitar tiga keberangkatan per jam.", "Jam musim dingin (November–Februari) adalah pukul 09.00–19.00. Kalau ingin naik sebelum matahari terbenam, naiklah sebelum pukul 17.00.", "Tiket sekali jalan 10.000 won dari Mipo atau Songjeong, dan 8.000 won dari Cheongsapo. Tiket dua kali naik 14.000 won, dan tiket yang bisa naik sekali di setiap stasiun 16.000 won.", "Penumpang usia 65 tahun ke atas mendapat potongan 20% dengan menunjukkan identitas — tiket sekali jalan menjadi 8.000 won. Tiket diskon hanya dijual di loket di tempat, dan hanya bila masih ada kursi hari itu.", "Duduklah di sisi laut untuk pemandangan terbuka. Halte Mipo berjarak 15 menit jalan kaki dari Pintu Keluar 7 Stasiun Jungdong; halte Songjeong berjarak 12 menit jalan kaki dari Pintu Keluar 2 Stasiun Songjeong di Jalur Donghae."], "info": [{"k": "Jam operasi", "v": "09:00–19:00 (Nov–Feb)"}, {"k": "Tarif", "v": "1 kali 10.000 won (Cheongsapo 8.000 won) · 2 kali 14.000 won · semua stasiun 16.000 won"}, {"k": "Diskon 65+", "v": "20% untuk usia 65 tahun ke atas (tunjukkan identitas di loket)"}, {"k": "Lama perjalanan", "v": "Sekitar 25 menit sekali jalan"}], "tip": "Tiket pesan lebih awal dibuka hingga empat minggu sebelumnya; pada hari itu hanya kursi tersisa yang dijual. Akhir pekan sebaiknya pesan lebih dulu.", "check": "Tarif dan jam mengacu pada informasi November 2026. Bisa berubah, jadi periksa pengumuman Haeundae Blueline Park sebelum naik."}, {"id": "taejongdae", "cat": "travel", "chip": "Naik bus", "title": "Taejongdae dan Oryukdo: tebing laut tanpa mobil", "sub": "Baik pintu masuk Taejongdae maupun bus antar-jemputnya tanpa biaya. Namun kereta wisata Danubi sedang dihentikan untuk pemeriksaan keselamatan.", "date": "17 Des 2026", "minutes": 4, "body": ["Taejongdae, di ujung selatan Yeongdo, tidak memungut tiket masuk. Di musim dingin tempat ini buka dari pukul 05.00 hingga tengah malam.", "Kereta Danubi yang mengelilingi jalan pesisir telah dihentikan sejak Juli 2026 untuk pemeriksaan keselamatan, dan belum ada tanggal beroperasi kembali. Sebagai gantinya, bus antar-jemput tanpa tarif beroperasi Rabu hingga Minggu, pukul 09.30–17.30.", "Bus antar-jemput berangkat dari Lapangan Danubi dan berputar melewati Observatorium, Mercusuar Yeongdo, dan Kuil Taejongsa sebelum kembali. Ambil tiket naik bertanda waktu di loket (mulai pukul 09.10), turun di halte mana pun, lalu naik bus berikutnya. Setiap perjalanan ditutup setelah penuh.", "Pada hari Senin dan Selasa bus beristirahat, jadi Anda akan berjalan mengelilingi: 3,8 km jalan beraspal, dengan beberapa turunan dan tanjakan — sediakan waktu sekitar 1 jam 30 menit.", "Padukan dengan Skywalk Oryukdo, jalur kaca 35 m di atas tebing. Buka pukul 09.00–18.00 (masuk terakhir 17.50) tanpa tiket masuk, dan Anda perlu memakai pelapis sepatu. Tongkat jalan, payung, parasol, dan tongkat selfie tidak boleh dibawa masuk."], "info": [{"k": "Tiket masuk Taejongdae", "v": "Tanpa biaya (musim dingin 05:00–24:00)"}, {"k": "Bus antar-jemput", "v": "Rabu–Minggu 09:30–17:30 · tutup Senin dan Selasa · tanpa biaya"}, {"k": "Skywalk Oryukdo", "v": "09:00–18:00 · tanpa tiket masuk · wajib pelapis sepatu"}, {"k": "Informasi", "v": "Taejongdae 051-405-8745"}], "tip": "Pada hari hujan atau angin sangat kencang, bus antar-jemput dan Skywalk sama-sama tutup. Pilih hari yang cerah.", "check": "Tanggal kereta beroperasi kembali dan jam bus antar-jemput mengacu pada informasi Desember 2026. Telepon 051-405-8745 sebelum pergi untuk memastikan."}, {"id": "maritime", "cat": "travel", "chip": "Rencana hari hujan", "title": "Hari hujan: Museum Maritim Nasional, pameran tetap tanpa biaya", "sub": "Kapal, kisah laut, dan akuarium di lantai tiga, semuanya di bawah satu atap. Hanya tutup pada hari Senin.", "date": "17 Des 2026", "minutes": 3, "body": ["Museum Maritim Nasional di Yeongdo menyatukan kapal, pelayaran, kehidupan laut, dan eksplorasi kutub dalam satu gedung. Pameran tetap dan akuarium di lantai tiga tanpa biaya.", "Selasa hingga Jumat buka pukul 09.00–18.00; Sabtu, Minggu, dan hari libur hingga pukul 19.00. Masuk terakhir 30 menit sebelum tutup.", "Museum tutup setiap hari Senin — bila Senin adalah hari libur, maka tutup pada hari kerja berikutnya.", "Pameran khusus “Blue Heart, Mangrove” sedang berlangsung tanpa biaya, hingga 27 Juni 2027.", "Teater 4D memungut biaya terpisah dan hanya menjual tiket di tempat pada hari itu. Anak-anak dengan tinggi di bawah 100 cm tidak boleh masuk."], "info": [{"k": "Cara ke sana", "v": "Dari Stasiun Nampo (Jalur 1), pindah ke Bus 186 atau 66 ke halte Museum Maritim Nasional"}, {"k": "Jam buka", "v": "Selasa–Jumat 09:00–18:00 / Sabtu, Minggu, dan hari libur 09:00–19:00"}, {"k": "Tutup", "v": "Hari Senin (atau hari kerja berikutnya bila Senin hari libur)"}, {"k": "Tiket masuk", "v": "Pameran tetap dan akuarium: tanpa biaya"}, {"k": "Informasi", "v": "051-309-1900"}], "tip": "Situs web museum dihentikan sementara hingga 28 Desember. Untuk memesan kegiatan, menelepon lebih cepat.", "check": "Beberapa sumber mencantumkan teater 4D seharga 4.000 won. Tanyakan di loket sebelum membeli tiket."}, {"id": "lucce", "cat": "festival", "chip": "Acara sekitar", "title": "Festival Millak Lucce ke-3: cahaya kamelia hingga 10 Januari", "sub": "Taman Tepi Laut Millak dipenuhi patung cahaya berbentuk bunga kamelia. Tanpa tiket masuk, dengan Jembatan Gwangandaegyo tepat di dekatnya.", "date": "17 Des 2026", "minutes": 2, "body": ["Festival Millak Lucce ke-3 berlangsung di Taman Tepi Laut Millak, Suyeong-gu, dari 14 November 2026 hingga 10 Januari 2027.", "Tema tahun ini adalah “Kamelia Bermekaran”. Patung cahaya berbentuk bunga kamelia memenuhi taman, dengan Jembatan Gwangandaegyo menjulang tepat di belakangnya.", "Tidak ada tiket masuk. Taman buka 24 jam, jadi Anda bisa masuk kapan saja — tetapi cahayanya baru terlihat setelah gelap. Lampu menyala pukul 18.00 dan padam pukul 23.30 setiap hari.", "Papan peta di lokasi membagi cahaya menjadi delapan zona: pintu masuk pulau mercusuar, terowongan kamelia di sana, jalur teduh kamelia, ladang bunga kamelia, dua gerbang festival, mercusuar kamelia, dan desa kamelia.", "Di dalam, terowongan cahaya berbentuk bunga kamelia mengarah dari gerbang pintu masuk, dengan Christmas Tree House dan maskot kamelia di sepanjang jalan. Di jalur yang menghadap Jembatan Gwangandaegyo, “Pasar Musim Dingin Millak” berjajar deretan gerai.", "Gerai buka pukul 17.00 dan tutup pukul 23.30. Dari Senin hingga Kamis gerai berfungsi sebagai naungan hangat yang terbuka untuk semua pengunjung; dari Jumat hingga Minggu menjadi pasar penjual.", "Lanjutkan menyusuri pantai ke Pantai Gwangalli, sekitar 10 menit jauhnya, dan nikmati keduanya dalam satu jalan santai."], "photos": [{"src": "../assets/images/millak-2026-12/feel-the-light-gwangandaegyo.jpg", "alt": "Instalasi cahaya bertuliskan 2026 Musim Dingin Tahun Ini dengan Jembatan Gwangandaegyo menyala di belakangnya", "cap": "“2026 Musim Dingin Tahun Ini”. Jembatan Gwangandaegyo bersinar tepat di belakang panel — tempat favorit untuk berfoto."}, {"src": "../assets/images/millak-2026-12/camellia-tunnel.jpg", "alt": "Jalur beratap patung cahaya berbentuk bunga kamelia merah dan hijau", "cap": "Jalur beratap bunga dan daun kamelia. Tengoklah ke atas sambil berjalan — seluruh langit-langitnya sedang berbunga."}, {"src": "../assets/images/millak-2026-12/blossom-swing-photo-zone.jpg", "alt": "Pohon kamelia menyala, ayunan bunga, dan kanopi merah muda di halaman rumput", "cap": "Pohon kamelia menyala dan ayunan bunga di halaman rumput. Kanopi merah muda di belakangnya juga tempat bagus untuk berfoto."}, {"src": "../assets/images/millak-2026-12/gwangandaegyo-santa-night.jpg", "alt": "Jembatan Gwangandaegyo dalam lampu Natal dengan kereta Santa diproyeksikan di dermaga dan papan MILLAK", "cap": "Jembatan Gwangandaegyo dalam lampu Natal, dengan kereta Santa di dermaga dan papan MILLAK di tepi air."}], "info": [{"k": "Tanggal", "v": "14 Nov 2026 – 10 Jan 2027"}, {"k": "Tempat", "v": "Taman Tepi Laut Millak, Suyeong-gu"}, {"k": "Lampu menyala", "v": "Setiap hari 18:00–23:30"}, {"k": "Tiket masuk", "v": "Tidak ada"}, {"k": "Jam gerai", "v": "Setiap hari 17:00–23:30 (Sen–Kam naungan hangat / Jum–Min pasar penjual)"}, {"k": "Cara ke sana", "v": "20 menit jalan kaki dari Pintu Keluar 3 Stasiun Gwangan (Jalur 2) / Bus 41, 83-1, 210"}], "tip": "Datanglah sekitar pukul 17.30, lihat-lihat gerai, dan saksikan lampu menyala serentak pukul 18.00. Di malam yang dingin, naungan hangat yang beroperasi Senin hingga Kamis adalah tempat yang baik untuk menghangatkan diri.", "check": "Jam pencahayaan (18:00–23:30) dan delapan zona berasal dari papan peta di lokasi. Lampu bisa dipadamkan lebih awal pada malam tertentu, jadi beri sedikit kelonggaran waktu bila pergi larut."}, {"id": "haeundae-light", "cat": "festival", "chip": "Hingga 10 Januari", "title": "Festival Cahaya Haeundae ke-13: Haeundae menyelam ke dasar laut", "sub": "Pantai Haeundae dan Gunam-ro bersinar dengan tema “Deep Dive Haeundae”. Tanpa tiket masuk.", "date": "17 Des 2026", "minutes": 3, "body": ["Festival Cahaya Haeundae ke-13 berlangsung dari 28 November 2026 hingga 10 Januari 2027 di Lapangan Haeundae (Gunam-ro) dan sekitar Pantai Haeundae.", "Tema tahun ini adalah “Deep Dive Haeundae — dunia lain di dasar laut”. Patung cahaya dan karya video yang menggambarkan samudra, pelayaran, dan laut dalam berjajar di pasir dan jalan-jalan.", "Lampu menyala setiap hari pukul 18.00–23.00, dan tidak ada tiket masuk.", "Cahaya berlanjut ke Pasar Haeundae dan kawasan Oncheon-gil. Cukup berjalan santai menyusuri Gunam-ro.", "Naik Jalur 2 ke Stasiun Haeundae lalu jalanlah ke arah Gunam-ro — cahayanya langsung dimulai di sana."], "info": [{"k": "Tanggal", "v": "28 Nov 2026 – 10 Jan 2027"}, {"k": "Tempat", "v": "Lapangan Haeundae (Gunam-ro) dan kawasan Pantai Haeundae"}, {"k": "Lampu menyala", "v": "18:00–23:00"}, {"k": "Tiket masuk", "v": "Tidak ada"}], "tip": "Angin laut kencang, jadi bawa syal dan sarung tangan, serta pakai sepatu dengan pijakan baik di pasir.", "check": "Ada info tentang acara salju pada 25 Desember. Periksa pengumuman Haeundae-gu untuk detail operasinya."}, {"id": "gwangbok", "cat": "festival", "chip": "Festival kota lama", "title": "Festival Pohon Cahaya Musim Dingin Gwangbok-ro: setiap malam hingga 31 Januari", "sub": "Pohon raksasa dan lampu jalan menyala pukul 17.30–22.30. Ambil Pintu Keluar 3 Stasiun Nampo.", "date": "17 Des 2026", "minutes": 3, "body": ["Festival Pohon Cahaya Musim Dingin Gwangbok-ro 2026, tradisi musim dingin di kota lama Busan, berlangsung dari 4 Desember 2026 hingga 31 Januari 2027.", "Acara ini digelar di sepanjang Gwangbok-ro dan Gwangbok Jungang-ro di Jung-gu. Pohon Natal raksasa, lampu jalan, dan patung cahaya ditata dalam lima tema di sepanjang rute.", "Lampu menyala setiap hari pukul 17.30–22.30. Ini festival jalanan yang cukup dilewati dengan berjalan kaki, jadi tidak perlu tiket.", "Pada 24 dan 25 Desember Santa berjalan santai di sepanjang Gwangbok-ro, dan pada 25 dan 26 Desember ada lokakarya membuat hiasan pohon. Lokakarya memerlukan pendaftaran lebih dulu.", "Lebih ke atas, di sepanjang Sanbokdoro, ada “Jalan Cahaya Sanbokdoro” yang terpisah dan menawarkan jalan malam berbintang yang cukup berbeda dari pusat kota."], "info": [{"k": "Tanggal", "v": "4 Des 2026 – 31 Jan 2027"}, {"k": "Tempat", "v": "Gwangbok-ro dan Gwangbok Jungang-ro, Jung-gu"}, {"k": "Lampu menyala", "v": "17:30–22:30"}, {"k": "Tiket masuk", "v": "Tidak ada"}, {"k": "Cara ke sana", "v": "Pintu Keluar 3, Stasiun Nampo (Jalur 1)"}], "tip": "Ruas tengah Gwangbok-ro sebagian besar datar — berjalan di bagian itu saja sudah cukup untuk melihat semua pohon.", "check": "Lokakarya perlu pemesanan lebih dulu dan tempatnya terbatas. Tanyakan ke Divisi Kebudayaan dan Pariwisata Kantor Jung-gu di 051-600-4085."}, {"id": "drone", "cat": "festival", "chip": "Malam Sabtu", "title": "Gwangalli Drone Show: tiga pertunjukan lagi di bulan Desember", "sub": "19 dan 26 Desember pukul 19.00 dan 21.00, ditambah pertunjukan hitung mundur pukul 23.50 pada 31 Desember.", "date": "17 Des 2026", "minutes": 3, "body": ["Gwangalli M Drone × Laser Show berlangsung dua kali setiap Sabtu malam pukul 19.00 dan 21.00 sepanjang musim dingin, dengan 1.100 drone menggambar gambar di langit malam Gwangalli.", "Pada 19 Desember, “Anpanman’s Winter Bread School in Gwangalli” memadukan drone dan laser.", "Pada 26 Desember, “Santa and Friends: Mission Clear!” hanya menggunakan cahaya drone.", "Tanggal 31 Desember berbeda. Pukul 23.50, sekali saja, 3.000 drone dan laser menyambut tahun baru dengan pertunjukan “2027 Countdown”. Datang pukul 19.00 atau 21.00 tidak akan mendapat pertunjukan ini.", "Menonton tidak dikenakan biaya. Anda bisa melihatnya dari mana saja di Pantai Gwangalli atau jalan tepi pantai."], "info": [{"k": "Tanggal tersisa", "v": "19 Des (Sab) dan 26 Des (Sab) 19:00, 21:00 / 31 Des (Kam) 23:50"}, {"k": "Tempat", "v": "Sekitar Pantai Gwangalli"}, {"k": "Tiket masuk", "v": "Tidak ada"}], "tip": "Kedua ujung pantai paling lengang — tetapi karena tidak ada bangunan yang menahan angin, terasa lebih dingin.", "check": "Pertunjukan bisa dibatalkan sehari sebelumnya atau pada hari itu karena hujan, angin kencang, atau gangguan jaringan — pertunjukan 5 Desember dibatalkan. Periksa situs web Gwangalli M Drone Light Show sebelum berangkat."}, {"id": "xmas", "cat": "festival", "chip": "Tiket · pesan dulu", "title": "Christmas Village Busan 2026: acara bertiket tahun ini", "sub": "Lapangan luar ruang Busan Cinema Center berubah menjadi desa Santa, hingga 25 Desember. Tiket mulai 5.900 won.", "date": "17 Des 2026", "minutes": 3, "body": ["Christmas Village Busan 2026 mengisi lapangan luar ruang Busan Cinema Center di Centum City, dari 26 November hingga 25 Desember 2026.", "Ada pohon Natal raksasa, spot foto, makanan, kegiatan interaktif, dan pertunjukan.", "Tahun ini seluruh acara bertiket dan perlu dipesan lebih dulu: 5.900 won pada hari kerja dan siang akhir pekan, 7.900 won pada malam akhir pekan, dan 14.900 won pada 24 dan 25 Desember.", "Hari kerja buka pukul 16.00–22.00; akhir pekan pukul 11.00–22.00.", "Membeli di gerbang lebih mahal 2.000 won per tiket. Pesan melalui situs web Market Changgo atau YES24 Ticket."], "info": [{"k": "Tanggal", "v": "26 Nov – 25 Des 2026"}, {"k": "Tempat", "v": "Lapangan luar ruang, Busan Cinema Center (Centum City)"}, {"k": "Tiket", "v": "5.900 – 14.900 won"}, {"k": "Jam buka", "v": "Hari kerja 16:00–22:00 / akhir pekan 11:00–22:00"}], "tip": "Hingga 20 Desember hanya buka Kamis sampai Minggu; dari 21 hingga 25 Desember buka setiap hari.", "check": "Harga, jam, dan hari buka bisa berbeda menurut situs pemesanan. Periksa tanggal dan jam di halaman pemesanan sebelum membeli."}, {"id": "other-lights", "cat": "festival", "chip": "Lampu kawasan lain", "title": "Seomyeon dan Oncheoncheon juga bersinar untuk musim dingin", "sub": "Festival Cahaya Seomyeon berlangsung hingga 14 Februari; Festival Cahaya Oncheoncheon dibuka 18 Desember dan berlangsung hingga 10 Februari.", "date": "17 Des 2026", "minutes": 2, "body": ["Festival Cahaya Seomyeon berlanjut hingga 14 Februari 2027, dengan hiasan lampu yang bisa dilihat sambil berjalan-jalan di sekitar Seomyeon.", "Festival Cahaya Oncheoncheon ke-4 berlangsung dari 18 Desember 2026 hingga 10 Februari 2027, di sepanjang sungai Oncheoncheon di bawah Pintu Keluar 4 Stasiun Dongnae di kereta bawah tanah.", "Keduanya festival yang dilalui dengan berjalan kaki. Untuk jam pencahayaan dan program terperinci, periksa pengumuman kantor distrik."], "info": [{"k": "Festival Cahaya Seomyeon", "v": "Hingga 14 Feb 2027"}, {"k": "Festival Cahaya Oncheoncheon", "v": "18 Des 2026 – 10 Feb 2027, di bawah Pintu Keluar 4 Stasiun Dongnae"}], "tip": "Jalur di sepanjang sungai datar dan mudah dilalui. Beberapa bagian gelap di malam hari, jadi bawa senter kecil.", "check": "Jam pencahayaan dan tiket masuk kedua festival belum dipastikan dalam pengumuman resmi. Periksa situs web Kota Busan atau distrik sebelum berangkat."}, {"id": "changwon-snow", "cat": "festival", "chip": "Changwon, Gyeongnam · hingga 31 Des", "title": "Festival Bunga Salju Changdong: salju malam hari hingga 31 Desember", "sub": "Setiap jam tepat, salju buatan turun selama 15 menit di Simpang Changdong, Masan. Tanpa tiket masuk, dan Jalan Cahaya Changwon berlangsung hingga 28 Februari.", "date": "17 Des 2026", "minutes": 3, "body": ["Festival Bunga Salju Changdong ke-7 berlangsung hingga 31 Desember di sekitar Simpang Changdong, Masanhappo-gu, Changwon, Gyeongnam. Setiap tahun jalan-jalan Changdong dihiasi bunga salju, lampu musim dingin, dan patung musim dingin.", "Pada hari operasi, salju buatan turun selama 15 menit setiap jam tepat dari pukul 18.00 hingga 21.00. Salju juga turun pada Malam Natal, Kamis 24 Desember; selain itu hanya pada Jumat, Sabtu, dan Minggu. Pada hari kerja Anda hanya akan melihat lampu dan patung.", "Per 17 Desember, tanggal salju tersisa adalah 18, 19, dan 20 Desember; 24, 25, 26, dan 27 Desember; serta 31 Desember.", "Tidak ada tiket masuk. Jalan Cahaya Changwon juga berlanjut hingga 28 Februari 2027, dengan lampu musim dingin di tujuh titik pusat kota di Changwon, Masan, dan Jinhae, termasuk Lapangan Budaya Odong-dong Masan, Jalan Buljong, dan Jalan Changdong Sangsang-gil.", "Changdong adalah jaringan gang kecil yang sebagian besar datar, mudah dilalui. Gunakan tempat parkir umum dekat lokasi; periksa papan petunjuk di lokasi untuk lokasi tepatnya."], "info": [{"k": "Tanggal", "v": "30 Okt – 31 Des 2026 (salju Jumat, Sabtu, Minggu, dan Malam Natal)"}, {"k": "Waktu", "v": "18:00–21:00, 15 menit setiap jam tepat"}, {"k": "Tempat", "v": "Sekitar Simpang Changdong, Masanhappo-gu, Changwon"}, {"k": "Tiket masuk", "v": "Tidak ada (acara jalanan)"}, {"k": "Jalan Cahaya Changwon", "v": "30 Okt 2026 – 28 Feb 2027, tujuh titik pusat kota di Changwon, Masan, dan Jinhae"}, {"k": "Informasi", "v": "Divisi Ekonomi Regional Kota Khusus Changwon 055-225-3222"}], "tip": "Bidiklah pukul 19.00 tepat — pukul 18.00 langit masih terang dan salju lebih sulit dilihat. Ambil tempat 10 menit sebelum jamnya.", "check": "Efek salju bisa disesuaikan saat cuaca buruk. Periksa pengumuman Kota Changwon atau telepon 055-225-3222 sebelum berangkat. Tidak ada jam pencahayaan resmi yang ditemukan untuk Jalan Cahaya Changwon."}, {"id": "geoje-fireworks", "cat": "festival", "chip": "Geoje, Gyeongnam · hanya Hari Natal", "title": "Kembang api malam tahun baru Jangseungpo, Geoje: tahun ini pada Hari Natal", "sub": "Bergabung dengan peringatan kedatangan Meredith Victory. Drone show pukul 19.00, kembang api pukul 19.20. Biasanya 31 Desember — tahun ini 25 Desember.", "date": "17 Des 2026", "minutes": 3, "body": ["Pertunjukan kembang api akhir tahun di Pelabuhan Jangseungpo, yang setiap tahun digelar pada 31 Desember di Geoje, Gyeongnam, tahun ini berlangsung pada Hari Natal, Jumat 25 Desember. Kota Geoje menggabungkannya dengan acara peringatan kedatangan Meredith Victory, “Geoje, Keajaiban Natal”, yang berlangsung pukul 14.00 hingga 20.30 untuk menandai dibukanya Taman Peringatan Evakuasi Heungnam tahun ini.", "Lokasinya di sekitar Taman Peringatan Evakuasi Heungnam dan Taman Tepi Pelabuhan Jangseungpo. Pada siang hari ada desa pengungsi dan pasar pengungsi, serta musikal baru “Keajaiban Natal” yang dibintangi aktor musikal Jeong Yeong-ju.", "Pukul 19.00 di lapangan taman peringatan, 1.000 drone tampil; pukul 19.20 pertunjukan kembang api akhir tahun bersama Hanwha Ocean menyusul di Taman Tepi Pelabuhan Jangseungpo.", "Di lantai satu gedung peringatan, pameran foto Jangseungpo lama, “Jangseungpo, Mengingat Waktu”, berlangsung hingga 31 Desember.", "Acara ini juga menghormati kedatangan SS Meredith Victory di Pelabuhan Jangseungpo pada Natal 1950, yang membawa sekitar 14.000 pengungsi. Semua orang — warga lokal maupun pengunjung — dipersilakan datang."], "info": [{"k": "Tanggal dan waktu", "v": "25 Des 2026 (Jum) 14:00–20:30"}, {"k": "Tempat", "v": "Taman Peringatan Evakuasi Heungnam dan Taman Tepi Pelabuhan Jangseungpo, Geoje"}, {"k": "Drone show", "v": "19:00, lapangan taman peringatan (1.000 drone)"}, {"k": "Kembang api", "v": "19:20, Taman Tepi Pelabuhan Jangseungpo"}, {"k": "Pameran foto", "v": "Lantai 1 gedung peringatan, hingga 31 Des"}, {"k": "Informasi", "v": "Kota Geoje 055-639-3000"}], "tip": "Hanya ada 20 menit antara drone show dan kembang api, jadi berpindah tempat sulit. Kalau ingin melihat kembang api, ambil tempat di Taman Tepi Pelabuhan Jangseungpo sejak awal. Angin laut dingin setelah matahari terbenam — bawa syal dan sarung tangan.", "check": "Beberapa data publik masih mencantumkan 31 Desember, tetapi rilis Kota Geoje pada 4, 12, dan 16 Desember semuanya menyebut 25 Desember. Tidak ada tiket masuk yang dicantumkan. Hujan atau angin kencang bisa mengubah atau membatalkan pertunjukan."}, {"id": "goseong-light", "cat": "festival", "chip": "Goseong, Gyeongnam · hingga 31 Jan", "title": "Pohon Natal Lapangan Dongoe Goseong: lampu menyala hingga 31 Januari", "sub": "Pohon Natal, patung cahaya, dan spot foto di Lapangan Dongoe di pusat kota Goseong — di tengah kota, bukan di Danghangpo.", "date": "17 Des 2026", "minutes": 2, "body": ["Pohon Natal, patung cahaya, dan spot foto dipasang di Lapangan Dongoe (Simpang Dongoe) di Goseong-eup, Goseong-gun, Gyeongnam. Kabupaten Goseong mencantumkan tampilan ini sebagai “Festival budaya yang bertemu lewat cahaya” di data publik, berlangsung dari 25 November 2026 hingga 31 Januari 2027.", "Upacara menyalakan pohon digelar pukul 18.30 pada 25 November; sejak itu acara ini menjadi tampilan luar ruang untuk dinikmati setelah gelap. Ini tradisi musim dingin Goseong yang dimulai pada 2017.", "Satu hal yang perlu diperhatikan adalah lokasinya: tampilan cahaya ini ada di Lapangan Dongoe di tengah kota Goseong, bukan di Danghangpo. Rencana yang baik adalah mengunjungi program musim dingin Situs Wisata Danghangpo pada siang hari (09.00–17.00, masuk terakhir 16.00, hingga 27 Desember), lalu pindah ke Lapangan Dongoe untuk melihat lampu pada malam hari. Situs Wisata Danghangpo tutup pada hari Senin."], "info": [{"k": "Tanggal", "v": "25 Nov 2026 – 31 Jan 2027"}, {"k": "Tempat", "v": "Lapangan Dongoe (Simpang Dongoe), Goseong-eup, Goseong-gun"}, {"k": "Upacara menyalakan", "v": "25 Nov 2026, 18:30 (sudah berlangsung)"}, {"k": "Pilihan siang hari", "v": "Situs Wisata Danghangpo musim dingin 5–27 Des, 09:00–17:00 (tutup Senin)"}, {"k": "Informasi", "v": "Situs Wisata Danghangpo 055-670-7400"}], "tip": "Lapangan Dongoe ada di tengah kota dengan banyak restoran dan toko di dekatnya. Tidak ada jam pencahayaan resmi — pergilah antara pukul 18.00 dan 20.00, setelah matahari terbenam.", "check": "Jam pencahayaan harian dan tiket masuk tidak tercantum dalam materi resmi. Periksa sekali lagi situs web Kabupaten Goseong atau Yayasan Kebudayaan dan Pariwisata Goseong."}, {"id": "newyear-busan", "cat": "festival", "chip": "Dong-gu, Busan · fajar 1 Jan", "title": "Matahari terbit pertama 2027 di Taman Tepi Bukhang, Dong-gu", "sub": "Acara matahari terbit dimulai pukul 06.30 pada 1 Januari di dek pandang Taman Tepi Bukhang — pertunjukan drum, pop opera, dan matahari terbit pertama.", "date": "17 Des 2026", "minutes": 2, "body": ["Dong-gu, Busan menandai ulang tahun ke-70 dengan acara matahari terbit “2027 Dong-gu Bukhang, Membuka Tahun Baru” mulai pukul 06.30 Jumat 1 Januari 2027, di dek pandang Taman Tepi Bukhang.", "Matahari terbit diperkirakan pukul 07.32. Program dibuka dengan pertunjukan drum media, lalu pop opera, ucapan Tahun Baru, hitung mundur matahari terbit, dan matahari terbit itu sendiri.", "Akan ada juga bilik foto 360 derajat, kegiatan ramalan shio, teh hangat, dan truk makanan. Siapa pun dari Busan dipersilakan, bukan hanya warga Dong-gu.", "Masih pagi buta di Hari Tahun Baru dan suhu rendah. Bawa topi, sarung tangan, dan penghangat tangan — selimut juga membantu, karena sebelum matahari terbit hampir tidak ada yang menahan angin."], "info": [{"k": "Tanggal dan waktu", "v": "1 Jan 2027 (Jum) 06:30 (matahari terbit 07:32)"}, {"k": "Tempat", "v": "Dek pandang, Taman Tepi Bukhang, Dong-gu, Busan"}, {"k": "Siapa", "v": "Semua orang di Busan, termasuk warga Dong-gu"}, {"k": "Program", "v": "Drum media, pop opera, harapan, hitung mundur matahari terbit, bilik foto, teh"}], "tip": "Datanglah sekitar 30 menit sebelum matahari terbit pukul 07.32 untuk melihat pertunjukan drum dan pop opera dari awal.", "check": "Waktu dan program bisa berubah. Periksa pengumuman Kantor Dong-gu sebelum berangkat."}, {"id": "newyear-gyeongnam", "cat": "festival", "chip": "Tongyeong dan Namhae, Gyeongnam · 1 Jan", "title": "Pagi Tahun Baru di Taman Yi Sun-sin Tongyeong dan Pantai Sangju Namhae", "sub": "Acara matahari terbit Tongyeong dimulai pukul 06.00 pada 1 Januari di Taman Yi Sun-sin; Namhae menggelar kembang api matahari terbenam 31 Desember, lalu matahari terbit 1 Januari di Pantai Sangju.", "date": "17 Des 2026", "minutes": 3, "body": ["Tongyeong, Gyeongnam menggelar acara matahari terbit dari pukul 06.00 hingga 08.20 Jumat 1 Januari 2027 di Taman Yi Sun-sin di Jeongnyang-dong. Menulis dan menggantung kartu harapan, menyalakan lilin LED harapan, tabuhan drum menyambut matahari terbit, dan menikmati matahari terbit berlangsung berurutan.", "Taman Yi Sun-sin Tongyeong menghadap laut terbuka. Jalur papan kayu ramah akses sepanjang 1.100 m dan 17 tempat parkir ramah akses membuat pengguna kursi roda dan pejalan lambat merasa nyaman.", "Kabupaten Namhae menggelar Festival Matahari Terbenam dan Terbit Sangju ke-23 (bersama Festival Ikan Mule) dari Kamis 31 Desember hingga Jumat 1 Januari 2027 di sekitar Pantai Sangju Eunmorae. Pertunjukan dimulai pukul 16.00 pada tanggal 31, kembang api menyambut tahun baru tengah malam, dan pada 1 Januari acara matahari terbit menyusul di sekitar Stasiun Rekreasi Laut Sangju dan pemecah ombak.", "Matahari terbit di Sangju, Namhae hari itu diperkirakan sekitar pukul 07.36. Gerai yang menjual sup ikan mule, panekuk ikan mule, sashimi ikan mule, dan oleh-oleh khas Namhae buka selama festival, dengan parkir untuk sekitar 200 mobil.", "Di Tongyeong, Kereta Gantung Tongyeong menjalankan perjalanan khusus matahari terbenam dan terbit pada 31 Desember dan 1 Januari. Pada 1 Januari, tiket mulai dijual pukul 05.30 dan kereta gantung beroperasi mulai pukul 06.00."], "info": [{"k": "Matahari terbit Tongyeong", "v": "1 Jan 2027, 06:00–08:20, Taman Yi Sun-sin, Jeongnyang-dong"}, {"k": "Festival Namhae", "v": "31 Des 2026, 16:00 – 1 Jan 2027, sekitar Pantai Sangju"}, {"k": "Matahari terbit Namhae", "v": "Diperkirakan sekitar 07:36 pada 1 Jan"}, {"k": "Kereta Gantung Tongyeong", "v": "Perjalanan khusus 31 Des dan 1 Jan / 1 Jan tiket 05:30, berangkat 06:00"}, {"k": "Tiket masuk", "v": "Acara luar ruang; keduanya tidak mencantumkan tiket masuk"}], "tip": "Tongyeong lebih dari satu jam dari Busan dengan mobil. Kalau berangkat sebelum fajar terasa berat, jadikan Festival Sangju Namhae yang dimulai pada malam 31 Desember sebagai perjalanan sehari.", "check": "Perjalanan khusus kereta gantung bergantung pada cuaca dan operasi — periksa pengumuman Perusahaan Pengembangan Pariwisata Tongyeong sebelum berangkat. Pastikan waktu terperinci acara matahari terbit Tongyeong dan Namhae melalui pengumuman kota atau kabupaten."}, {"id": "haman-persimmon", "cat": "festival", "chip": "Haman, Gyeongnam · 15–17 Jan", "title": "Festival Kesemek Haman ke-16: tiga hari di GOR Haman", "sub": "15–17 Januari 2027. Pasar langsung kesemek beroperasi pukul 11.00–17.00 setiap hari; cicip teh kesemek dan kegiatan kerajinan tanpa biaya.", "date": "17 Des 2026", "minutes": 3, "body": ["Kabupaten Haman, Gyeongnam menggelar Festival Kesemek Haman ke-16 dari Jumat 15 Januari hingga Minggu 17 Januari 2027, di sekitar GOR Haman. Komite Festival Kesemek Haman yang menyelenggarakannya, dengan tema “Jatuh Cinta pada Kesemek, Jatuh Cinta pada Haman!”", "Di dalam ruangan, sekitar 30 peternakan lokal menjual kesemek langsung dari pukul 11.00 hingga 17.00 setiap hari. Cicip teh kesemek, lokakarya kerajinan kayu dan gelang tanpa biaya, serta truk makanan turut hadir. Kegiatan tutup lebih awal bila bahan habis.", "Pada hari pembukaan, 15 Januari, pertunjukan pra-acara oleh duta dan penyanyi Lee Ju-eun dilanjutkan upacara pembukaan; pada 16 Januari ada lelang kesemek dan babak penyisihan lomba menyanyi bertema kesemek. Pada 17 Januari ada babak final dan pertunjukan perayaan oleh penyanyi Shin Seung-tae.", "GOR Haman berada di dalam ruangan, jadi salju atau angin tidak mengganggu. Tahun Baru Imlek 2027 jatuh pada 7 Februari — alasan baik untuk membeli kesemek sebagai hadiah lebih awal."], "info": [{"k": "Tanggal", "v": "15 Jan (Jum) – 17 Jan (Min), 2027"}, {"k": "Tempat", "v": "Kawasan GOR Haman (619-4 Haman-daero, Gaya-eup, Haman-gun, Gyeongnam)"}, {"k": "Jam pasar", "v": "Setiap hari 11:00–17:00"}, {"k": "Kegiatan", "v": "Kerajinan kayu dan gelang tanpa biaya (sampai bahan habis), cicip teh kesemek"}, {"k": "Informasi", "v": "Komite Festival Kesemek Haman 055-584-2122"}], "tip": "Pasar langsung tutup pukul 17.00 dan hadiah berakhir saat stok habis. Pergilah pada pagi hari untuk melihat-lihat dengan santai.", "check": "Cuaca yang luar biasa hangat pada awal Desember merusak sebagian kesemek peternakan, jadi komite memutuskan hanya menjual buah yang dikeringkan dengan baik. Periksa kualitasnya saat membeli. Jadwal bisa berubah."}, {"id": "polar-bear", "cat": "festival", "chip": "Haeundae, Busan · 16–17 Jan", "title": "Festival Beruang Kutub Haeundae ke-40: dua hari berenang di laut musim dingin", "sub": "16–17 Januari 2027 di Pantai Haeundae. Berenang bersama 1 km pukul 08.00 pada 17 Januari; pendaftaran ditutup 28 Desember.", "date": "17 Des 2026", "minutes": 2, "body": ["Festival Beruang Kutub Haeundae ke-40 berlangsung Sabtu 16 Januari dan Minggu 17 Januari 2027 di sekitar Pantai Haeundae. Busan Ilbo menyelenggarakannya dengan dukungan Kota Busan dan Haeundae-gu.", "Hari pertama, 16 Januari, ada acara malam sebelum festival dan pasar. Hari kedua, 17 Januari, ada acara utama dan berenang bersama 1 km dari pukul 08.00 hingga 10.00.", "Siapa pun yang ingin masuk ke laut musim dingin harus mendaftar lebih dulu. Pendaftaran individu ditutup pukul 18.00 Senin 28 Desember; biayanya 30.000 won.", "Festival Cahaya Haeundae berakhir 10 Januari, jadi pada akhir pekan Beruang Kutub lampu musim dingin sudah dibongkar."], "info": [{"k": "Tanggal", "v": "16 Jan (Sab) – 17 Jan (Min), 2027"}, {"k": "Tempat", "v": "Sekitar Pantai Haeundae"}, {"k": "Berenang bersama", "v": "17 Jan (Min) 08:00–10:00 (1 km)"}, {"k": "Pendaftaran", "v": "30.000 won per orang · daring hingga 28 Des, 18:00"}, {"k": "Informasi", "v": "051-914-1325"}], "tip": "Tidak ada parkir di pantai. Berjalanlah dari Stasiun Haeundae (Jalur 2) atau naik transportasi umum. Kalau hanya menonton, mantel hangat dan penghangat tangan wajib.", "check": "Waktu dan apakah renang digelar bergantung pada cuaca. Periksa halaman pendaftaran Festival Beruang Kutub Haeundae atau pengumuman Busan Ilbo sebelum berangkat."}, {"id": "transit", "cat": "tips", "chip": "Berkeliling", "title": "Kereta bawah tanah dan bus Busan: tarif, kartu transportasi, dan transfer", "sub": "Kartu transportasi menelan 1.600 won untuk satu perjalanan kereta zona 1 dan bisa dipakai di bus kota juga. Tempelkan dalam 30 menit, transfer hanya seharga sekitar satu kali jalan.", "date": "17 Des 2026", "minutes": 4, "body": ["Jalur kereta bawah tanah Busan 1–4 menghubungkan tempat-tempat utama: Jalur 1 menuju Nampo dan Jagalchi, Jalur 2 ke Gwangan, Haeundae, dan Dongbaek, sedangkan Jalur 3 dan 4 mencapai distrik utara. Stasiun memiliki papan dan pengumuman berbahasa Inggris.", "Tarif dewasa kereta bawah tanah adalah 1.600 won untuk zona 1 (hingga 10 km) dan 1.800 won untuk zona 2 (lebih dari 10 km) dengan kartu transportasi atau tiket ponsel. Tiket QR sekali jalan dari mesin tiket stasiun seharga 1.700 won atau 1.900 won.", "Pilihan paling sederhana adalah kartu transportasi bernilai tersimpan seperti T-money atau Cashbee, yang dijual di minimarket dan mesin tiket stasiun. Isi ulang di mesin stasiun dalam kelipatan 1.000 won. Kartu yang sama berlaku untuk bus kota, bus desa, Light Rail Busan–Gimhae, dan Jalur Donghae.", "Kartu bank nirkontak asing tidak terbaca di gerbang kereta — gunakan kartu transportasi, tiket QR sekali jalan, atau aplikasi metro. Banyak mesin tiket menerima kartu Visa, Mastercard, dan JCB asing; periksa stiker di mesin.", "Transfer dengan kartu transportasi memang hemat. Pindah antara kereta dan bus kota dalam 30 menit dan Anda hanya membayar tarif yang lebih tinggi — misalnya kereta 1.600 won ditambah bus kota Busan (tarif dewasa 1.550 won) berjumlah 1.600 won. Anda bisa transfer hingga dua kali.", "Satu catatan untuk wisatawan dari luar negeri: naik kereta tanpa biaya bagi usia 65 tahun ke atas ditujukan bagi yang memenuhi syarat, terdaftar di Busan, dan memiliki kartu transportasi khusus. Wisatawan membayar tarif biasa. Potongan 20% untuk usia 65 tahun ke atas di Beach Train Haeundae adalah skema terpisah dan terbuka untuk semua dengan menunjukkan identitas."], "info": [{"k": "Tarif kereta", "v": "Zona 1: 1.600 won (kartu) / 1.700 won (QR) · Zona 2: 1.800 / 1.900 won"}, {"k": "Bus kota", "v": "Tarif dewasa 1.550 won (kartu)"}, {"k": "Kartu transportasi", "v": "T-money atau Cashbee dari minimarket atau mesin stasiun; isi ulang kelipatan 1.000 won"}, {"k": "Transfer", "v": "Dalam 30 menit, hingga 2 kali, dengan kartu transportasi"}, {"k": "Informasi", "v": "Busan Transportation Corporation 1544-5005"}], "tip": "Mesin tiket kereta punya menu bahasa Inggris. Kalau mesin tidak menerima kartu Anda, minimarket bisa menjual kartu transportasi dan mengisi ulangnya.", "check": "Tarif dan aturan transfer berasal dari panduan tarif 2026 Busan Transportation Corporation dan bisa berubah. Periksa papan tarif di stasiun atau humetro.busan.kr sebelum berangkat."}, {"id": "onnuri", "cat": "tips", "chip": "Belanja di pasar", "title": "Sertifikat hadiah Onnuri: diskon 7% di pasar tradisional", "sub": "Diskon spesial 10% habis lebih awal pada 14 Desember. Diskun 7% yang biasa masih berlaku — bayar 93.000 won untuk sertifikat senilai 100.000 won.", "date": "17 Des 2026", "minutes": 3, "body": ["Sertifikat hadiah Onnuri adalah voucher prabayar Korea untuk pasar tradisional dan toko kecil di lingkungan. Untuk Desember 2026 pemerintah merencanakan diskon spesial 10% untuk sertifikat Onnuri digital dari 10 hingga 31 Desember, tetapi anggaran habis dan penjualan berakhir lebih awal sekitar pukul 10.00 pada 14 Desember — setelah lima hari, dengan 390 miliar won terjual.", "Karena itu diskon kembali ke 7% seperti biasa. Kalau Anda masih punya jatah Desember (1 juta won per orang), Anda bisa membeli senilai 100.000 won dengan harga 93.000 won.", "Sertifikat yang sudah Anda beli dengan diskon 10% tetap bernilai penuh. Jumlah yang sudah dibeli tidak terpengaruh.", "Batas kepemilikan adalah 2 juta won. Kalau Anda sudah memegang 2 juta won, belanjakan sebagian dulu sebelum membeli lagi.", "Pada 31 Desember, penjualan ditutup pukul 23.30 karena pemeliharaan akhir tahun bank. Meski hanya 7%, membeli sebelum akhir tahun tetap menghemat uang Anda."], "info": [{"k": "Diskon saat ini", "v": "7% (batas 1 juta won per orang pada Desember)"}, {"k": "Diskon spesial 10%", "v": "10 Des – pagi 14 Des; berakhir lebih awal saat anggaran habis"}, {"k": "Batas kepemilikan", "v": "2 juta won"}, {"k": "Tempat memakai", "v": "Pasar tradisional dan jalan belanja kecil yang menerima sertifikat hadiah Onnuri"}], "tip": "Tidak ada pengumuman bahwa diskon spesial dibuka lagi bulan ini. Belilah yang Anda butuhkan dengan diskon 7%, dan periksa sisa jatah di aplikasi Digital Onnuri.", "check": "Periksa pengumuman aplikasi Digital Onnuri untuk tingkat diskon dan sisa jatah."}, {"id": "hotline", "cat": "tips", "chip": "Darurat dan bantuan", "title": "Siapa yang dihubungi di Korea: 1330 untuk bantuan wisata, 119, 112, dan 1345", "sub": "Telepon 1330 untuk bantuan wisata berbahasa Inggris 24 jam sehari. Polisi 112, pemadam kebakaran dan ambulans 119, serta 1345 untuk pertanyaan imigrasi dan visa.", "date": "17 Des 2026", "minutes": 3, "body": ["Simpan nomor-nomor ini sebelum berangkat. Di Korea, Hotline Wisata Korea 1330 adalah saluran bantuan 24 jam, 365 hari yang dikelola Korea Tourism Organization. Petugas menjawab dalam bahasa Inggris (tekan 2 di menu), Jepang, Mandarin, Korea, dan beberapa bahasa lain, serta membantu soal tempat wisata, transportasi, akomodasi, belanja, dan festival — bahkan menghubungkan Anda dengan layanan lain.", "Telepon 1330 dari telepon mana pun di Korea (tanpa kode area); dari luar negeri, telepon +82-2-1330. Tarif panggilan lokal berlaku.", "Untuk darurat: polisi 112, pemadam kebakaran dan ambulans 119. Untuk darurat medis, 1339 membantu menghubungkan Anda dengan rumah sakit terdekat; hotline 1330 juga bisa mentransfer Anda ke 119 atau 1345.", "1345 adalah Pusat Kontak Imigrasi, dengan konseling multibahasa tentang visa dan tinggal di Korea. Jamnya hari kerja pukul 09.00–22.00 (setelah pukul 18.00 dalam bahasa Korea, Inggris, dan Mandarin); telepon 1345 dari mana saja di Korea.", "Kalau Anda tidak yakin harus menelepon siapa, mulailah dengan 1330. Kalau butuh juru bahasa di klinik atau toko, hotline 1330 bisa membantu lewat telepon."], "info": [{"k": "Bantuan wisata", "v": "1330 · 24 jam, 7 hari (bahasa Inggris: tekan 2) · dari luar negeri +82-2-1330"}, {"k": "Darurat", "v": "Polisi 112 · Pemadam kebakaran dan ambulans 119 · Medis 1339"}, {"k": "Imigrasi", "v": "1345 · hari kerja 09:00–22:00"}, {"k": "Tips", "v": "Kalau tidak yakin harus menelepon siapa, 1330 bisa menghubungkan Anda."}], "tip": "Tambahkan 112, 119, dan 1330 ke kontak ponsel Anda pada hari pertama. Staf hotel juga bisa menelepon 1330 untuk Anda bila butuh juru bahasa.", "check": "Menu 1330 dan jam 1345 berasal dari pengumuman resmi Korea Tourism Organization dan Layanan Imigrasi yang diperiksa pada Desember 2026. Keduanya bisa berubah."}, {"id": "winter", "cat": "tips", "chip": "Saran musiman", "title": "Musim dingin di Busan: matahari terbenam lebih awal, angin laut, dan apa yang perlu dibawa", "sub": "Matahari terbenam sekitar pukul 17.13 pada pertengahan Desember dan hanya sekitar pukul 17.50 pada akhir Januari. Pagi dimulai sekitar pukul 07.25–07.32.", "date": "17 Des 2026", "minutes": 3, "body": ["Musim dingin Busan lebih sejuk dibanding sebagian besar wilayah Korea, tetapi siangnya pendek. Pada 17 Desember matahari terbit pukul 07.25 dan terbenam pukul 17.13; pada 31 Desember matahari terbenam pukul 17.21, dan pada akhir Januari mendekati pukul 17.50. Rencanakan wisata luar ruang pada tengah hari, dan selesaikan jalan-jalan tepi pantai sebelum gelap.", "Angin dari laut membuat pesisir terasa jauh lebih dingin daripada suhu perkiraan. Syal, sarung tangan, topi rajut, dan mantel hangat membuat perbedaan nyata, terutama di acara malam seperti drone show Gwangalli atau acara matahari terbit di pantai.", "Penghangat tangan dijual di hampir semua minimarket. Untuk pantai berpasir dan jalur papan kayu, pakai sepatu dengan pijakan baik — hindari sepatu bot bersol licin.", "Istirahat di dalam ruangan mudah ditemukan: Museum Maritim Nasional, Busan Cinema Center, dan banyak kafe serta kedai odeng di kota menyediakan tempat hangat untuk menyegarkan diri.", "Dan ingat, lampu festival musim dingin menyala tepat setelah matahari terbenam — di Busan pada Desember sekitar pukul 17.15, jadi malam cahaya dimulai lebih awal dari yang Anda kira."], "info": [{"k": "Matahari terbenam di Busan", "v": "17 Des: 17:13 · 31 Des: 17:21 · 15 Jan: 17:34 · akhir Jan: sekitar 17:50"}, {"k": "Matahari terbit", "v": "Sekitar 07:25–07:32 (Des–Jan)"}, {"k": "Bawa", "v": "Mantel hangat, syal, sarung tangan, topi rajut, penghangat tangan, sepatu dengan pijakan"}, {"k": "Waktu ke luar ruang", "v": "Akhir pagi hingga pertengahan sore"}], "tip": "Untuk lampu kamelia Millak atau lampu Haeundae, datanglah tepat saat matahari terbenam: Anda mendapat sisa cahaya terakhir dan lampu menyala tak lama kemudian.", "check": "Waktu terbit dan terbenam adalah untuk Busan pada tanggal tersebut (timeanddate.com dan sunrise-sunset.org, diperiksa 17 Desember 2026). Waktunya bergeser sedikit setiap tahun."}];
+
+        const CAT_LABEL = {"travel": "Wisata dan Jalan Santai", "festival": "Festival dan Acara", "tips": "Tips Wisata Korea"};
+    const CAT_STYLE = { travel: "blue", festival: "warm", tips: "mint" };
+
+    const THUMBS = {
+      travel: '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="33" cy="14" r="7" fill="#ffc94d"/><path d="M0 32q8-6 16 0t16 0 16 0v16H0z" fill="#7fd2f0"/><path d="M0 38q8-5 16 0t16 0 16 0v10H0z" fill="#2f9fd4"/><path d="M10 28h14l-3 5H13z" fill="#fff"/></svg>',
+      festival: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l3.6 8.4L36 18l-8.4 3.6L24 30l-3.6-8.4L12 18l8.4-3.6z" fill="#ffc94d"/><rect x="14" y="30" width="20" height="12" rx="3" fill="#ef7355"/><rect x="20" y="33" width="8" height="6" rx="2" fill="#fff"/></svg>',
+      tips: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="11" width="30" height="26" rx="5" fill="#3cb98f"/><circle cx="24" cy="24" r="9" fill="#fff"/><path d="M24 17l3.4 6.6L24 31l-3.4-7.4z" fill="#2f9fd4"/><circle cx="24" cy="24" r="2.2" fill="#ffc94d"/></svg>'
+    };
+
+    /* ==========================================================
+       Rendering
+       ========================================================== */
+    const byId = Object.fromEntries(ARTICLES.map((a) => [a.id, a]));
+
+    function esc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function cardHTML(a) {
+      return (
+        '<button class="card" type="button" data-open="' + a.id + '">' +
+          '<span class="thumb ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' + THUMBS[a.cat] + '</span>' +
+          '<span class="card-main">' +
+            '<span class="chip ' + (a.cat === "festival" ? "warm" : a.cat === "tips" ? "sun" : "") + '">' + a.chip + '</span>' +
+            '<span class="card-title">' + a.title + '</span>' +
+            '<span class="card-sub">' + a.sub + '</span>' +
+            '<span class="read"><em>Baca</em> →</span>' +
+          '</span>' +
+        '</button>'
+      );
+    }
+
+    function renderLists() {
+      ["travel", "festival", "tips"].forEach((cat) => {
+        const box = document.getElementById("list-" + cat);
+        if (!box) return;
+        box.innerHTML = ARTICLES.filter((a) => a.cat === cat).map(cardHTML).join("");
+      });
+    }
+
+    /* ==========================================================
+       Reader
+       ========================================================== */
+    const reader = document.getElementById("reader");
+    const readerInner = document.getElementById("readerInner");
+    let lastFocus = null;
+
+    function artHTML(a) {
+      const info = a.info && a.info.length
+        ? '<div class="info-box"><h3>Tips kunjungan</h3><dl>' +
+          a.info.map((it) => "<dt>" + it.k + "</dt><dd>" + it.v + "</dd>").join("") +
+          "</dl></div>"
+        : "";
+      const check = a.check ? '<div class="check-note"><span aria-hidden="true">🔎</span><span><b>Periksa lagi</b> ' + a.check + "</span></div>" : "";
+      const tip = a.tip ? '<div class="tip-box"><strong>Satu hal lagi</strong> ' + a.tip + "</div>" : "";
+      const body = a.body.map((p, i) => '<p' + (i === 0 ? ' class="lead-p"' : "") + ">" + p + "</p>").join("");
+      const photos = a.photos && a.photos.length
+        ? '<div class="photo-gallery">' +
+          a.photos.map((p) => '<figure>' +
+            '<img src="' + p.src + '" alt="' + p.alt + '" loading="lazy" decoding="async">' +
+            '<figcaption>' + p.cap + "</figcaption></figure>").join("") +
+          "</div>"
+        : "";
+      const moreList = ARTICLES.filter((x) => x.cat === a.cat && x.id !== a.id).slice(0, 3);
+      const more = moreList.length
+        ? '<div class="reader-more"><h3>Lainnya di bagian ini</h3>' +
+          moreList.map((x) => '<button class="more-btn" type="button" data-open="' + x.id + '">' + x.title + " →</button>").join("") +
+          "</div>"
+        : "";
+      return (
+        '<div class="reader-art ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' +
+          '<svg viewBox="0 0 900 120" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">' +
+            '<circle cx="800" cy="32" r="24" fill="#ffcf5c" opacity="0.88"/>' +
+            '<circle cx="800" cy="32" r="34" fill="#ffe6a8" opacity="0.45"/>' +
+            '<path d="M0 74q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#bfe9fb"/>' +
+            '<path d="M0 88q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#8fd6f2" opacity="0.9"/>' +
+            '<path d="M0 102q30-10 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#5cc0e6" opacity="0.7"/>' +
+          "</svg>" +
+        "</div>" +
+        '<p class="reader-kicker">' + CAT_LABEL[a.cat] + " · " + a.chip + "</p>" +
+        '<h1 id="readerTitle">' + a.title + "</h1>" +
+        '<div class="reader-meta"><span>Blue Wave Korea</span><span>' + a.date + "</span><span>Sekitar " + a.minutes + " menit baca</span></div>" +
+        '<div class="body">' + body + photos + check + info + tip + "</div>" +
+        more +
+        '<div class="reader-foot">Tanggal, harga, dan jam buka bisa berubah — mohon periksa dengan penyelenggara sebelum berangkat.<br />© 2026 Blue Wave Korea · Dilarang menyalin atau memakai untuk pelatihan AI.</div>'
+      );
+    }
+
+    function openArticle(id) {
+      const a = byId[id];
+      if (!a) return;
+      lastFocus = document.activeElement;
+      readerInner.innerHTML = artHTML(a);
+      reader.classList.add("open");
+      document.body.classList.add("locked");
+      reader.scrollTop = 0;
+      document.getElementById("btnBack").focus({ preventScroll: true });
+    }
+
+    function closeArticle() {
+      reader.classList.remove("open");
+      document.body.classList.remove("locked");
+      if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+    }
+
+    document.addEventListener("click", (e) => {
+      const opener = e.target.closest("[data-open]");
+      if (opener) {
+        openArticle(opener.getAttribute("data-open"));
+        return;
+      }
+      if (e.target.closest("#btnBack")) closeArticle();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && reader.classList.contains("open")) closeArticle();
+    });
+
+    /* ==========================================================
+       Tabs
+       ========================================================== */
+    const tabs = Array.from(document.querySelectorAll(".tab"));
+    /* Move the screen to the top of the chosen section (its heading). */
+    function scrollToSection(sec, behavior) {
+      const el = document.getElementById("sec-" + sec);
+      if (!el) return;
+      /* offsetTop is used so the fade-in animation (translateY) cannot shift it. */
+      let top = 0;
+      let node = el;
+      while (node) { top += node.offsetTop; node = node.offsetParent; }
+      window.scrollTo({ top: Math.max(0, top - 8), behavior: behavior || "smooth" });
+    }
+    /* fromTab: only a real tap on a bottom tab scrolls to the section.
+       Restoring the last tab on load keeps the screen where it was (top). */
+    function showSection(sec, fromTab) {
+      tabs.forEach((t) => {
+        const on = t.dataset.sec === sec;
+        t.classList.toggle("active", on);
+        if (on) t.setAttribute("aria-current", "page");
+        else t.removeAttribute("aria-current");
+      });
+      document.querySelectorAll(".section").forEach((s) => {
+        s.classList.toggle("active", s.id === "sec-" + sec);
+      });
+      if (fromTab) scrollToSection(sec);
+      else window.scrollTo({ top: 0, behavior: "auto" });
+      try { sessionStorage.setItem("bwk-tab", sec); } catch (err) {}
+    }
+    tabs.forEach((t) => t.addEventListener("click", () => showSection(t.dataset.sec, true)));
+
+    /* ==========================================================
+       Screen name in the address (#audio, #folktales, ?tab=audio)
+       So a link from another site opens that screen straight away.
+       ========================================================== */
+    const SEC_ALIAS = {
+      audio: "audio", folktales: "audio", "folktales-audio": "audio",
+      travel: "travel", festival: "festival", festivals: "festival", tips: "tips",
+    };
+    function sectionFromAddress() {
+      let key = "";
+      try {
+        key = decodeURIComponent((location.hash || "").replace(/^#!?\/?/, "")).trim();
+      } catch (err) { key = (location.hash || "").replace(/^#/, "").trim(); }
+      if (!key) {
+        try { key = (new URLSearchParams(location.search).get("tab") || "").trim(); } catch (err) { key = ""; }
+      }
+      const sec = SEC_ALIAS[key] || SEC_ALIAS[key.toLowerCase()];
+      return sec && document.getElementById("sec-" + sec) ? sec : "";
+    }
+
+    document.getElementById("btnTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    /* ==========================================================
+       Text size
+       ========================================================== */
+    const fontBtns = Array.from(document.querySelectorAll(".font-btn"));
+    function applyFont(mode) {
+      if (mode !== "b" && mode !== "xl") mode = "m";
+      document.documentElement.dataset.font = mode;
+      fontBtns.forEach((b) => b.classList.toggle("on", b.dataset.font === mode));
+      try { localStorage.setItem("bwk-font", mode); } catch (err) {}
+    }
+    fontBtns.forEach((b) => b.addEventListener("click", () => applyFont(b.dataset.font)));
+
+    /* ==========================================================
+       Bedtime audio room — story list + single player
+       (one story selected at a time; transcript stays collapsed)
+       ========================================================== */
+    (function () {
+      const audio = document.getElementById("storyAudio");
+      if (!audio) return;
+      const L = { play: "▶ Putar", pause: "⏸ Jeda", again: "▶ Putar lagi", muteOn: "Nyalakan suara", muteOff: "Bisukan suara" };
+      const slots = Array.from(document.querySelectorAll(".story-slot[data-src]"));
+      const panels = Array.from(document.querySelectorAll(".story-panel"));
+      const box = document.getElementById("playerBox");
+      const label = document.getElementById("playerLabel");
+      const seekBar = document.getElementById("seekBar");
+      const curTime = document.getElementById("curTime");
+      const durTime = document.getElementById("durTime");
+      const btnPlay = document.getElementById("btnPlay");
+      const btnBack5 = document.getElementById("btnBack5");
+      const btnFwd5 = document.getElementById("btnFwd5");
+      const volBar = document.getElementById("volBar");
+      const btnMute = document.getElementById("btnMute");
+      const volTxt = document.getElementById("volTxt");
+      const volNote = document.getElementById("volNote");
+      const details = document.getElementById("transcriptBox");
+      let dragging = false;
+      let selected = audio.getAttribute("src") || "";
+
+      function fmt(sec) {
+        if (!isFinite(sec) || sec < 0) return "0:00";
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        return m + ":" + String(s).padStart(2, "0");
+      }
+
+      function selectStory(slot) {
+        const src = slot.dataset.src;
+        if (!src || src === selected) return;
+        const kicker = slot.dataset.kicker || "";
+        try { audio.pause(); } catch (err) {}
+        slots.forEach((s) => {
+          const on = s === slot;
+          s.classList.toggle("is-current", on);
+          if (on) s.setAttribute("aria-current", "true"); else s.removeAttribute("aria-current");
+        });
+        const id = slot.dataset.story;
+        panels.forEach((p) => {
+          if (p.dataset.story === id) p.removeAttribute("hidden");
+          else p.setAttribute("hidden", "");
+        });
+        if (details) details.open = false;
+        if (label) label.textContent = "▶ " + kicker;
+        if (box && kicker) box.setAttribute("aria-label", kicker);
+        selected = src;
+        audio.src = src;
+        audio.load();
+        seekBar.max = 0;
+        seekBar.value = 0;
+        curTime.textContent = "0:00";
+        durTime.textContent = "0:00";
+        btnPlay.textContent = L.play;
+        applyVolume();
+      }
+
+      slots.forEach((s) => s.addEventListener("click", () => selectStory(s)));
+
+      btnPlay.addEventListener("click", () => {
+        if (audio.paused) {
+          const p = audio.play();
+          if (p && p.catch) p.catch(() => {});
+        } else {
+          audio.pause();
+        }
+      });
+      btnBack5.addEventListener("click", () => {
+        audio.currentTime = Math.max(0, audio.currentTime - 5);
+      });
+      btnFwd5.addEventListener("click", () => {
+        const max = isFinite(audio.duration) ? audio.duration : (Number(seekBar.max) || 0);
+        audio.currentTime = Math.min(max, audio.currentTime + 5);
+      });
+      audio.addEventListener("play", () => { btnPlay.textContent = L.pause; });
+      audio.addEventListener("pause", () => { btnPlay.textContent = L.play; });
+      audio.addEventListener("ended", () => { btnPlay.textContent = L.again; });
+      audio.addEventListener("loadedmetadata", () => {
+        if (isFinite(audio.duration) && audio.duration > 0) {
+          seekBar.max = audio.duration;
+          durTime.textContent = fmt(audio.duration);
+        }
+        applyVolume();
+      });
+      audio.addEventListener("timeupdate", () => {
+        if (!dragging) {
+          seekBar.value = audio.currentTime;
+          curTime.textContent = fmt(audio.currentTime);
+        }
+      });
+      seekBar.addEventListener("input", () => {
+        dragging = true;
+        curTime.textContent = fmt(Number(seekBar.value));
+      });
+      seekBar.addEventListener("change", () => {
+        audio.currentTime = Number(seekBar.value);
+        dragging = false;
+      });
+
+      /* ---- volume (remembered for the next visit and the next day) ---- */
+      const VOL_KEY = "bwk-vol";
+      let volPct = 100;
+      let lastVolPct = 100;
+      let muted = false;
+      let canSetVolume = true;
+
+      try {
+        const raw = localStorage.getItem(VOL_KEY);
+        const saved = raw === null ? NaN : Number(raw);
+        if (isFinite(saved) && saved >= 0 && saved <= 100) {
+          volPct = Math.round(saved);
+          if (volPct > 0) lastVolPct = volPct;
+        }
+      } catch (err) {}
+
+      /* Some phones (e.g. iPhone Safari) keep audio.volume read-only. */
+      try {
+        const before = audio.volume;
+        audio.volume = 0.5;
+        canSetVolume = Math.abs(audio.volume - 0.5) < 0.01;
+        audio.volume = before;
+      } catch (err) {
+        canSetVolume = false;
+      }
+      if (!canSetVolume) {
+        if (volBar) volBar.disabled = true;
+        if (volNote) volNote.hidden = false;
+      }
+
+      function applyVolume() {
+        if (canSetVolume) {
+          try { audio.volume = volPct / 100; } catch (err) {}
+        }
+        try { audio.muted = muted; } catch (err) {}
+      }
+
+      function paintVolume() {
+        if (volBar) volBar.value = String(volPct);
+        if (volTxt) volTxt.textContent = volPct + "%";
+        if (!btnMute) return;
+        const silent = muted || volPct === 0;
+        btnMute.textContent = silent ? "🔇" : (volPct < 50 ? "🔈" : "🔊");
+        btnMute.setAttribute("aria-label", silent ? L.muteOn : L.muteOff);
+      }
+
+      if (volBar) {
+        volBar.addEventListener("input", () => {
+          volPct = Math.max(0, Math.min(100, Number(volBar.value) || 0));
+          if (volPct > 0) {
+            lastVolPct = volPct;
+            if (muted) muted = false;
+          }
+          applyVolume();
+          paintVolume();
+          try { localStorage.setItem(VOL_KEY, String(volPct)); } catch (err) {}
+        });
+      }
+      if (btnMute) {
+        btnMute.addEventListener("click", () => {
+          if (muted || volPct === 0) {
+            muted = false;
+            if (volPct === 0) volPct = lastVolPct || 100;
+          } else {
+            muted = true;
+          }
+          applyVolume();
+          paintVolume();
+          if (!muted) {
+            try { localStorage.setItem(VOL_KEY, String(volPct)); } catch (err) {}
+          }
+        });
+      }
+      applyVolume();
+      paintVolume();
+    })();
+
+    /* ==========================================================
+       Start
+       ========================================================== */
+    renderLists();
+
+    /* Highlight today's date (only when the matching calendar is on the page) */
+    (function markToday() {
+      const now = new Date();
+      const y = String(now.getFullYear());
+      const m = String(now.getMonth() + 1);
+      const cal = document.querySelector('.cal[data-year="' + y + '"][data-month="' + m + '"]');
+      if (!cal) return;
+      const want = String(now.getDate());
+      Array.from(cal.querySelectorAll(".day")).forEach((cell) => {
+        if (cell.textContent.trim() === want) cell.classList.add("today");
+      });
+    })();
+
+    let wantSec = "";
+    try {
+      applyFont(localStorage.getItem("bwk-font") || "m");
+      wantSec = sectionFromAddress();
+      const savedTab = sessionStorage.getItem("bwk-tab");
+      if (wantSec) {
+        /* A screen name in the address: open that screen and move to its heading.
+           Scroll position is set by us, not restored by the browser afterwards. */
+        try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (err) {}
+        showSection(wantSec);
+        scrollToSection(wantSec, "auto");
+      } else if (savedTab && document.getElementById("sec-" + savedTab)) showSection(savedTab);
+      else applyFont(localStorage.getItem("bwk-font") || "m");
+    } catch (err) {
+      applyFont("m");
+    }
+
+    /* Photos may load late and push the layout down; line the heading up once more. */
+    if (wantSec) {
+      window.addEventListener("load", () => scrollToSection(wantSec, "auto"));
+      window.addEventListener("load", () => setTimeout(() => scrollToSection(wantSec, "auto"), 250));
+    }
+
+    /* Moving to an address such as #audio inside the page opens that screen too. */
+    window.addEventListener("hashchange", () => {
+      const sec = sectionFromAddress();
+      if (sec) {
+        showSection(sec);
+        scrollToSection(sec, "smooth");
+      }
+    });
+  </script>
+</body>
+</html>
