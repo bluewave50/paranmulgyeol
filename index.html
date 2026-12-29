@@ -375,25 +375,17 @@
     .font-btn.on { background: var(--sky); border-color: var(--sky); color: #fff; }
     .reader-inner { max-width: 720px; margin: 0 auto; padding: 18px 18px 0; }
     /* 2026-12-30 윤경자 님 지적 반영: 상단 그림·사진을 빈 여백 없는 꽉 찬 프레임으로 */
-    .reader-art { margin: 0 0 16px; display: flex; flex-direction: column; align-items: center; gap: 7px; }
-    .reader-art.photo { display: block; }
-    .reader-art.photo img {
+    /* 2026-12-30 성진·경자 님 의견 반영: 수채화 삽화도 실사 사진과 똑같이 본문 폭 100% 16:9 틀·캡션 왼쪽 정렬로 통일 */
+    .reader-art { margin: 0 0 16px; display: block; }
+    .reader-art img {
       display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 380px;
       object-fit: cover; object-position: 50% 50%;
       border-radius: 20px; background: var(--paper-2);
       border: 1px solid var(--line); box-shadow: var(--shadow);
     }
-    .reader-art.illust { width: min(100%, 420px); }
-    .reader-art.illust img {
-      display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover;
-      border-radius: 20px; background: var(--card);
-      border: 1px solid var(--line); box-shadow: var(--shadow);
-    }
-    .reader-art figcaption { font-size: 12.5px; font-weight: 700; color: var(--ink-2); text-align: center; }
-    .reader-art.photo figcaption { text-align: left; margin: 7px 3px 0; }
+    .reader-art figcaption { font-size: 12.5px; font-weight: 700; color: var(--ink-2); text-align: left; margin: 7px 3px 0; }
     @media (max-width: 520px) {
-      .reader-art.photo img { border-radius: 16px; max-height: none; }
-      .reader-art.illust { width: min(100%, 440px); }
+      .reader-art img { border-radius: 16px; max-height: none; }
     }
     .reader-kicker { font-size: 13px; font-weight: 800; color: var(--coral-deep); margin: 0 0 6px; }
     .reader h1 {
@@ -1296,7 +1288,12 @@
     const ART_SRC = (a) => isPhotoArt(a) ? a.photo.src : "assets/images/illust-2026-12/" + a.id + ".jpg";
     const CARD_SRC = (a) => isPhotoArt(a) ? (a.photo.cardSrc || a.photo.src) : ART_SRC(a);
     const ART_ALT_OF = (a) => isPhotoArt(a) ? a.photo.alt : (ART_ALT[a.id] || "");
-    const ART_POS_ATTR = (a) => (isPhotoArt(a) && a.photo.pos) ? ' style="object-position:' + a.photo.pos + '"' : "";
+    /* 16:9 틀로 자를 때 윗부분(불꽃·해파리)이 잘리지 않게 위쪽을 조금 더 보여 줄 삽화 (2026-12-30) */
+    const ILLUST_POS = { "haeundae-light": "50% 40%", "geoje-fireworks": "50% 40%" };
+    const ART_POS_ATTR = (a) => {
+      if (isPhotoArt(a)) return a.photo.pos ? ' style="object-position:' + a.photo.pos + '"' : "";
+      return ILLUST_POS[a.id] ? ' style="object-position:' + ILLUST_POS[a.id] + '"' : "";
+    };
     const CARD_POS_ATTR = (a) => {
       if (!isPhotoArt(a)) return "";
       const p = a.photo.cardPos || a.photo.pos;
