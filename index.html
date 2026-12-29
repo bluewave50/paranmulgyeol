@@ -374,22 +374,27 @@
     }
     .font-btn.on { background: var(--sky); border-color: var(--sky); color: #fff; }
     .reader-inner { max-width: 720px; margin: 0 auto; padding: 18px 18px 0; }
-    .reader-art {
-      border-radius: 20px; margin: 0 0 16px; padding: 14px 14px 10px;
-      display: flex; flex-direction: column; align-items: center; gap: 7px;
-      background: linear-gradient(160deg, #e3f6ff, #fff5e0); border: 1px solid var(--line);
+    /* 2026-12-30 윤경자 님 지적 반영: 상단 그림·사진을 빈 여백 없는 꽉 찬 프레임으로 */
+    .reader-art { margin: 0 0 16px; display: flex; flex-direction: column; align-items: center; gap: 7px; }
+    .reader-art.photo { display: block; }
+    .reader-art.photo img {
+      display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 380px;
+      object-fit: cover; object-position: 50% 50%;
+      border-radius: 20px; background: var(--paper-2);
+      border: 1px solid var(--line); box-shadow: var(--shadow);
     }
-    .reader-art.warm { background: linear-gradient(160deg, #ffe9e0, #fff6e2); }
-    .reader-art.mint { background: linear-gradient(160deg, #e4f6ef, #f2fbfc); }
-    .reader-art img {
-      display: block; width: 210px; height: 210px; object-fit: cover;
-      border-radius: 15px; background: var(--card); box-shadow: var(--shadow);
+    .reader-art.illust { width: min(100%, 420px); }
+    .reader-art.illust img {
+      display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover;
+      border-radius: 20px; background: var(--card);
+      border: 1px solid var(--line); box-shadow: var(--shadow);
     }
-    .reader-art figcaption { font-size: 12.5px; font-weight: 700; color: var(--ink-2); }
+    .reader-art figcaption { font-size: 12.5px; font-weight: 700; color: var(--ink-2); text-align: center; }
+    .reader-art.photo figcaption { text-align: left; margin: 7px 3px 0; }
     @media (prefers-color-scheme: dark) { .reader-art figcaption { color: #41525d; } }
     @media (max-width: 520px) {
-      .reader-art { padding: 11px 11px 8px; }
-      .reader-art img { width: 176px; height: 176px; border-radius: 13px; }
+      .reader-art.photo img { border-radius: 16px; max-height: none; }
+      .reader-art.illust { width: min(100%, 440px); }
     }
     .reader-kicker { font-size: 13px; font-weight: 800; color: var(--coral-deep); margin: 0 0 6px; }
     .reader h1 {
@@ -482,7 +487,7 @@
     <h2 class="pick-title">이번 주 눈여겨볼 소식 <span class="line"></span></h2>
     <div class="pick-grid">
       <button class="pick" type="button" data-open="lucce">
-        <span class="p-art" aria-hidden="true"><img src="assets/images/illust-2026-12/lucce.jpg" alt="" width="52" height="52" loading="lazy" decoding="async"></span>
+        <span class="p-art" aria-hidden="true"><img src="assets/images/millak-2026-12/camellia-tunnel.jpg" alt="" width="52" height="52" loading="lazy" decoding="async"></span>
         <span class="p-body">
           <span class="p-kicker">집 앞에서, 1월 10일까지</span>
           <span class="p-strong">민락수변공원에 동백꽃 빛 조형물이 켜졌어요</span>
@@ -774,6 +779,13 @@
           "지금은 '제3회 밀락 루체 페스타'가 열려 2027년 1월 10일까지 공원 전체에 동백꽃을 주제로 한 빛 조형물이 켜집니다. 해가 진 뒤 광안대교 불빛과 겹쳐 보이는 풍경이 참 좋습니다.",
           "바닷바람이 차니 목도리와 장갑을 챙기시고, 미끄럽지 않은 신발을 신으세요. 공원은 2023년 7월부터 금주 구역이어서 술은 가지고 들어갈 수 없습니다.",
         ],
+        photo: { src: "assets/images/millak-2026-12/gwangandaegyo-santa-millak.jpg", alt: "민락수변공원 바닷가에서 바라본 겨울 불빛으로 물든 광안대교", pos: "50% 55%" },
+        photos: [
+          { src: "assets/images/millak-2026-12/warm-canopy-walk.jpg", alt: "부드러운 빛의 캐노피와 바닥 조명이 이어지는 민락수변공원 야간 산책로", cap: "해가 진 뒤 산책로. 캐노피와 바닥 조명이 길을 환하게 밝혀 줍니다." },
+          { src: "assets/images/millak-2026-12/millak-winter-market.jpg", alt: "산책로 옆에 늘어선 밀락윈터마켓 부스와 겨울 조형물", cap: "산책로 옆에 늘어선 밀락윈터마켓 부스. 매일 17시부터 23시 30분까지 엽니다." },
+          { src: "assets/images/millak-2026-12/camellia-character-house.jpg", alt: "반짝이는 동백꽃 모양 집과 동백꽃 캐릭터 조형물", cap: "동백꽃 모양 집과 동백꽃 캐릭터 조형물." },
+          { src: "assets/images/millak-2026-12/blossom-swing-photo-zone.jpg", alt: "분홍 동백나무와 꽃 그네가 있는 포토존", cap: "분홍 동백나무와 꽃 그네가 있는 포토존." },
+        ],
         info: [
           { k: "가는 길", v: "2호선 광안역 3번 출구에서 걸어서 20분 / 버스 41·83-1·210번 '민락수변공원' 하차" },
           { k: "화장실", v: "공원 안에 장애인 화장실이 있습니다" },
@@ -884,6 +896,7 @@
           "부스는 매일 17시에 열어 23시 30분에 닫습니다. 월요일부터 목요일에는 온기쉼터로 열려 방문객 누구나 들어가 몸을 녹일 수 있고, 금요일부터 일요일에는 셀러 판매부스로 바뀝니다.",
           "광안리 백사장까지 이어 걸으면 10분쯤입니다. 두 곳을 함께 둘러보시면 좋습니다.",
         ],
+        photo: { src: "assets/images/millak-2026-12/camellia-tunnel.jpg", alt: "동백꽃 모양 조명이 반복되는 빛 터널 아치가 이어진 민락수변공원 산책로", pos: "50% 50%" },
         photos: [
           { src: "assets/images/millak-2026-12/lucce-gate.jpg", alt: "'밀락루체페스타 - 동백개화전'이라고 밝혀진 공원 입구의 빛 아치", cap: "공원 입구의 '밀락루체페스타 - 동백개화전' 아치. 아치를 지나면 빛으로 된 길이 이어집니다." },
           { src: "assets/images/millak-2026-12/camellia-tunnel-blue.jpg", alt: "빨간 동백꽃 화환으로 덮인 아치와 그 안의 파란 빛 터널", cap: "빨간 동백꽃 화환을 두른 아치. 안으로 들어서면 파란 빛 터널이 이어지고 끝에는 초록 빛이 기다립니다." },
@@ -933,9 +946,9 @@
           "12월 28일부터 30일까지는 17시부터 22시까지, 31일에는 17시부터 다음 날 오전 1시까지 광복로 입구에서 시티스폿까지 차 없는 거리로 운영됩니다.",
           "1월 9일(토)과 23일(토)에는 시민 참여 점등식(17시~17시 30분)과 겨울빛 콘서트(18시~18시 30분)가 시티스폿 메인 트리 앞에서 열릴 예정입니다.",
         ],
+        photo: { src: "assets/images/nampo-2026-12/main-media-tree.jpg", alt: "광복로 시티스폿의 꼭대기 별 장식과 초록 장식으로 덮인 대형 미디어 트리", pos: "50% 32%", cardSrc: "assets/images/nampo-2026-12/gwangbok-arch.jpg", cardPos: "50% 100%" },
         photos: [
           { src: "assets/images/nampo-2026-12/gwangbok-arch.jpg", alt: "'2026 광복로 겨울빛 트리축제'라고 적힌 빨간 리본 장식의 입구 아치", cap: "'2026 광복로 겨울빛 트리축제' 입구 아치. 해 지기 전 낮에 담았습니다." },
-          { src: "assets/images/nampo-2026-12/main-media-tree.jpg", alt: "광복로 시티스폿의 꼭대기 별 장식과 초록 장식으로 덮인 대형 미디어 트리", cap: "광복로 시티스폿의 대형 미디어 트리." },
         ],
         info: [
           { k: "기간", v: "2026.12.4 ~ 2027.1.31" },
@@ -1248,7 +1261,6 @@
     ];
 
     const CAT_LABEL = { travel: "여행 · 산책", festival: "지역 행사", welfare: "복지 · 혜택" };
-    const CAT_STYLE = { travel: "blue", festival: "warm", welfare: "mint" };
 
     /* ==========================================================
        화면 그리기
@@ -1280,7 +1292,17 @@
       transit65: "역에 들어오는 지하철과 개찰구의 카드를 그린 수채화 삽화",
       energy: "따뜻한 난로와 담요, 차 한 잔이 놓인 겨울 방을 그린 수채화 삽화"
     };
-    const ART_SRC = (a) => "assets/images/illust-2026-12/" + a.id + ".jpg";
+    /* 실제 사진이 어울리는 글은 가족이 직접 찍은 사진을, 나머지는 수채화 삽화를 씁니다. (2026-12-30) */
+    const isPhotoArt = (a) => !!(a.photo && a.photo.src);
+    const ART_SRC = (a) => isPhotoArt(a) ? a.photo.src : "assets/images/illust-2026-12/" + a.id + ".jpg";
+    const CARD_SRC = (a) => isPhotoArt(a) ? (a.photo.cardSrc || a.photo.src) : ART_SRC(a);
+    const ART_ALT_OF = (a) => isPhotoArt(a) ? a.photo.alt : (ART_ALT[a.id] || "");
+    const ART_POS_ATTR = (a) => (isPhotoArt(a) && a.photo.pos) ? ' style="object-position:' + a.photo.pos + '"' : "";
+    const CARD_POS_ATTR = (a) => {
+      if (!isPhotoArt(a)) return "";
+      const p = a.photo.cardPos || a.photo.pos;
+      return p ? ' style="object-position:' + p + '"' : "";
+    };
 
     function cardHTML(a) {
       return (
@@ -1291,7 +1313,7 @@
             '<span class="card-sub">' + a.sub + '</span>' +
             '<span class="read"><em>글 읽기</em> →</span>' +
           '</span>' +
-          '<span class="card-art"><img src="' + ART_SRC(a) + '" alt="" width="92" height="92" loading="lazy" decoding="async"></span>' +
+          '<span class="card-art"><img src="' + CARD_SRC(a) + '" alt="" width="92" height="92" loading="lazy" decoding="async"' + CARD_POS_ATTR(a) + '></span>' +
         '</button>'
       );
     }
@@ -1334,9 +1356,9 @@
           "</div>"
         : "";
       return (
-        '<figure class="reader-art ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' +
-          '<img src="' + ART_SRC(a) + '" alt="' + (ART_ALT[a.id] || '') + '" width="210" height="210" decoding="async">' +
-          '<figcaption>삽화: 파란 물결 편집부</figcaption>' +
+        '<figure class="reader-art ' + (isPhotoArt(a) ? "photo" : "illust") + '">' +
+          '<img src="' + ART_SRC(a) + '" alt="' + ART_ALT_OF(a) + '"' + ART_POS_ATTR(a) + ' decoding="async">' +
+          '<figcaption>' + (isPhotoArt(a) ? "사진: 파란 물결 편집부" : "삽화: 파란 물결 편집부") + '</figcaption>' +
         '</figure>' +
         '<p class="reader-kicker">' + CAT_LABEL[a.cat] + " · " + a.chip + "</p>" +
         '<h1 id="readerTitle">' + a.title + "</h1>" +
