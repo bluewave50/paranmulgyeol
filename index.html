@@ -139,7 +139,11 @@
       box-shadow: var(--shadow-soft); cursor: pointer;
     }
     .pick.blue { border-left-color: var(--sky); }
-    .pick .p-emoji { font-size: 24px; line-height: 1.2; }
+    .pick .p-art {
+      flex: 0 0 52px; width: 52px; height: 52px; border-radius: 13px;
+      overflow: hidden; background: var(--paper-2); border: 1px solid var(--line);
+    }
+    .pick .p-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
     .pick .p-body { display: block; }
     .pick .p-kicker { display: block; font-size: 12.5px; font-weight: 800; color: var(--coral-deep); margin-bottom: 2px; }
     .pick.blue .p-kicker { color: var(--sky-deep); }
@@ -169,13 +173,15 @@
     }
     .card:active { transform: scale(0.99); }
     @media (hover: hover) { .card:hover { box-shadow: var(--shadow); } }
-    .thumb {
-      flex: 0 0 54px; width: 54px; height: 54px; border-radius: 15px;
-      background: var(--sky-tint); display: grid; place-items: center;
+    .card-art {
+      flex: 0 0 92px; width: 92px; height: 92px; border-radius: 16px;
+      overflow: hidden; background: var(--paper-2); border: 1px solid var(--line);
+      box-shadow: var(--shadow-soft);
     }
-    .thumb.warm { background: var(--coral-tint); }
-    .thumb.mint { background: var(--mint); }
-    .thumb svg { width: 34px; height: 34px; }
+    .card-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    @media (max-width: 520px) {
+      .card-art { flex-basis: 72px; width: 72px; height: 72px; border-radius: 13px; }
+    }
     .card-main { min-width: 0; flex: 1; }
     .chip {
       display: inline-block; background: var(--sky-tint); color: var(--sky-deep);
@@ -369,12 +375,21 @@
     .font-btn.on { background: var(--sky); border-color: var(--sky); color: #fff; }
     .reader-inner { max-width: 720px; margin: 0 auto; padding: 18px 18px 0; }
     .reader-art {
-      border-radius: 20px; height: 120px; margin-bottom: 16px; position: relative; overflow: hidden;
-      background: linear-gradient(160deg, #e3f6ff, #fff5e0);
+      border-radius: 20px; margin: 0 0 16px; padding: 14px 14px 10px;
+      display: flex; flex-direction: column; align-items: center; gap: 7px;
+      background: linear-gradient(160deg, #e3f6ff, #fff5e0); border: 1px solid var(--line);
     }
     .reader-art.warm { background: linear-gradient(160deg, #ffe9e0, #fff6e2); }
     .reader-art.mint { background: linear-gradient(160deg, #e4f6ef, #f2fbfc); }
-    .reader-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .reader-art img {
+      display: block; width: 210px; height: 210px; object-fit: cover;
+      border-radius: 15px; background: var(--card); box-shadow: var(--shadow);
+    }
+    .reader-art figcaption { font-size: 12.5px; font-weight: 700; color: var(--ink-2); }
+    @media (max-width: 520px) {
+      .reader-art { padding: 11px 11px 8px; }
+      .reader-art img { width: 176px; height: 176px; border-radius: 13px; }
+    }
     .reader-kicker { font-size: 13px; font-weight: 800; color: var(--coral-deep); margin: 0 0 6px; }
     .reader h1 {
       font-family: "Jua", "Pretendard", sans-serif; font-weight: 400;
@@ -466,14 +481,14 @@
     <h2 class="pick-title">이번 주 눈여겨볼 소식 <span class="line"></span></h2>
     <div class="pick-grid">
       <button class="pick" type="button" data-open="lucce">
-        <span class="p-emoji" aria-hidden="true">🏮</span>
+        <span class="p-art" aria-hidden="true"><img src="assets/images/illust-2026-12/lucce.jpg" alt="" width="52" height="52" loading="lazy" decoding="async"></span>
         <span class="p-body">
           <span class="p-kicker">집 앞에서, 1월 10일까지</span>
           <span class="p-strong">민락수변공원에 동백꽃 빛 조형물이 켜졌어요</span>
         </span>
       </button>
       <button class="pick blue" type="button" data-open="drone">
-        <span class="p-emoji" aria-hidden="true">✨</span>
+        <span class="p-art" aria-hidden="true"><img src="assets/images/illust-2026-12/drone.jpg" alt="" width="52" height="52" loading="lazy" decoding="async"></span>
         <span class="p-body">
           <span class="p-kicker">12월 31일 목요일 밤 11시 50분</span>
           <span class="p-strong">광안리 드론쇼, 3,000대가 그리는 '2027 카운트다운'</span>
@@ -1187,13 +1202,13 @@
         check: "할인율과 남은 한도는 디지털온누리 앱 공지에서 확인해 주세요.",
       },
       {
-        id: "transit65", cat: "welfare", chip: "어르신 교통",
+        id: "transit65", cat: "welfare", chip: "65세 이상 교통",
         title: "만 65세, 부산 지하철은 돈을 내지 않습니다",
-        sub: "부산은행에서 어르신 교통카드를 돈을 내지 않고 만들 수 있어요. 다만 버스는 요금을 내야 합니다.",
+        sub: "부산은행에서 65세 이상 교통카드를 돈을 내지 않고 만들 수 있어요. 다만 버스는 요금을 내야 합니다.",
         date: "2026. 12. 17.", minutes: 3,
         body: [
-          "만 65세 이상이면 부산 도시철도 1~4호선을 돈을 내지 않고 탈 수 있습니다. 역에서 신분증을 발매기에 대고 우대승차권을 뽑아도 되고, 어르신 교통카드로 개찰구를 그냥 지나가도 됩니다.",
-          "어르신 교통카드는 부산은행 영업점에서 돈을 받지 않고 만들어 줍니다. 신분증과 주민등록 초본을 챙기시고, 카드는 신청하고 14일쯤 뒤에 받습니다.",
+          "만 65세 이상이면 부산 도시철도 1~4호선을 돈을 내지 않고 탈 수 있습니다. 역에서 신분증을 발매기에 대고 우대승차권을 뽑아도 되고, 65세 이상 교통카드로 개찰구를 그냥 지나가도 됩니다.",
+          "65세 이상 교통카드는 부산은행 영업점에서 돈을 받지 않고 만들어 줍니다. 신분증과 주민등록 초본을 챙기시고, 카드는 신청하고 14일쯤 뒤에 받습니다.",
           "주민등록이 부산에 있어야 합니다. 다른 지역에 사시면 그 지역 안내를 따라야 합니다.",
           "꼭 알아 두실 것은, 요금 없이 타는 것은 지하철뿐이라는 점입니다. 일반버스, 좌석버스, 마을버스, 김해·양산 버스, 부산-김해경전철은 돈을 내야 합니다. 카드에 돈을 채워 두시면 버스도 그 카드로 타실 수 있습니다.",
           "지하철을 요금 없이 타고 버스로 갈아타면 환승 할인은 받지 못합니다. 버스끼리 갈아탈 때만 환승 할인이 됩니다.",
@@ -1210,11 +1225,11 @@
       {
         id: "energy", cat: "welfare", chip: "신청 마감 12월 31일",
         title: "겨울 난방비, 에너지바우처를 12월 31일까지 신청하세요",
-        sub: "기초생활수급 세대 가운데 어르신이 계시면 1인 세대 29만 원대부터 받을 수 있습니다.",
+        sub: "기초생활수급 세대 가운데 만 65세 이상이 계시면 1인 세대 29만 원대부터 받을 수 있습니다.",
         date: "2026. 12. 17.", minutes: 4,
         body: [
           "에너지바우처는 난방비를 덜어 주는 제도입니다. 2026년 신청은 12월 31일까지이고, 동절기 사용은 2027년 5월 31일까지입니다.",
-          "받을 수 있는 분은 두 가지를 함께 채워야 합니다. 생계·의료·주거·교육 급여 중 하나를 받고, 세대원 가운데 만 65세 이상 어르신이나 장애인, 임산부, 중증질환자, 한부모가족, 다자녀 세대 등이 있어야 합니다.",
+          "받을 수 있는 분은 두 가지를 함께 채워야 합니다. 생계·의료·주거·교육 급여 중 하나를 받고, 세대원 가운데 만 65세 이상인 분이나 장애인, 임산부, 중증질환자, 한부모가족, 다자녀 세대 등이 있어야 합니다.",
           "금액은 세대원 수에 따라 다릅니다. 1인 세대 295,200원, 2인 세대 407,500원, 3인 세대 532,700원, 4인 이상 세대 701,300원입니다.",
           "동절기에는 전기, 도시가스, 지역난방, 등유, LPG, 연탄에 쓸 수 있습니다. 고지서에서 자동으로 빼 주는 방식과 국민행복카드로 직접 내는 방식 가운데 하나를 고르시면 됩니다.",
           "신청은 주민등록지 동 행정복지센터에 가시거나 복지로 누리집에서 하시면 됩니다. 거동이 불편하시면 가족이 대신 하거나 담당 공무원이 직권으로 신청할 수도 있습니다.",
@@ -1234,27 +1249,48 @@
     const CAT_LABEL = { travel: "여행 · 산책", festival: "지역 행사", welfare: "복지 · 혜택" };
     const CAT_STYLE = { travel: "blue", festival: "warm", welfare: "mint" };
 
-    const THUMBS = {
-      travel: '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="33" cy="14" r="7" fill="#ffc94d"/><path d="M0 32q8-6 16 0t16 0 16 0v16H0z" fill="#7fd2f0"/><path d="M0 38q8-5 16 0t16 0 16 0v10H0z" fill="#2f9fd4"/><path d="M10 28h14l-3 5H13z" fill="#fff"/></svg>',
-      festival: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l3.6 8.4L36 18l-8.4 3.6L24 30l-3.6-8.4L12 18l8.4-3.6z" fill="#ffc94d"/><rect x="14" y="30" width="20" height="12" rx="3" fill="#ef7355"/><rect x="20" y="33" width="8" height="6" rx="2" fill="#fff"/></svg>',
-      welfare: '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="18" width="28" height="22" rx="4" fill="#3cb98f"/><rect x="10" y="18" width="28" height="7" rx="3" fill="#2f9fd4"/><path d="M24 18v22" stroke="#fff" stroke-width="3"/><path d="M24 18c-6 0-9-3-9-6s4-4 6-2 3 8 3 8zM24 18c6 0 9-3 9-6s-4-4-6-2-3 8-3 8z" fill="#fff"/></svg>'
-    };
-
     /* ==========================================================
        화면 그리기
        ========================================================== */
     const byId = Object.fromEntries(ARTICLES.map((a) => [a.id, a]));
 
+    /* 글마다 맞춘 수채화 삽화 (2026-12-30, 파란 물결 편집부 제작) */
+    const ART_ALT = {
+      millak: "동백꽃 모양 가로등이 켜진 민락수변공원 산책로와 멀리 보이는 광안대교를 그린 수채화 삽화",
+      dongbaek: "동백꽃이 핀 해운대 동백섬 산책로와 등대를 그린 수채화 삽화",
+      beachtrain: "바다 옆 철길을 달리는 하늘색 해변열차를 그린 수채화 삽화",
+      taejongdae: "태종대 바다 절벽과 등대, 멀리 오륙도를 그린 수채화 삽화",
+      maritime: "배 모형과 수족관이 있는 국립해양박물관 실내를 그린 수채화 삽화",
+      lucce: "동백꽃 빛 조형물과 빛 터널이 있는 밀락 루체 페스타를 그린 수채화 삽화",
+      "haeundae-light": "해운대 백사장의 고래와 해파리 빛 조형물을 그린 수채화 삽화",
+      gwangbok: "광복로 거리의 별을 이고 선 크리스마스 트리를 그린 수채화 삽화",
+      drone: "광안리 밤하늘에 드론 불빛이 별 모양으로 빛나는 드론쇼를 그린 수채화 삽화",
+      xmas: "크리스마스트리와 목조 가판대가 있는 크리스마스 빌리지를 그린 수채화 삽화",
+      "other-lights": "온천천 물길과 다리에 겨울 불빛이 이어지는 빛축제를 그린 수채화 삽화",
+      "changwon-snow": "눈이 내리는 창동 겨울 거리를 그린 수채화 삽화",
+      "geoje-fireworks": "장승포항 밤하늘에 불꽃이 피어오르는 송년불꽃축제를 그린 수채화 삽화",
+      "goseong-light": "동외광장의 성탄트리와 빛 조형물을 그린 수채화 삽화",
+      "newyear-busan": "북항 바다 위로 해가 떠오르는 새해 해맞이를 그린 수채화 삽화",
+      "newyear-gyeongnam": "바다가 보이는 언덕 공원에 해가 떠오르는 모습을 그린 수채화 삽화",
+      "haman-persimmon": "햇볕에 말리는 곶감과 감나무가 있는 함안 곶감축제를 그린 수채화 삽화",
+      "polar-bear": "겨울 바닷가 백사장에서 파도와 함께 노는 사람들을 그린 수채화 삽화",
+      dongbaekjeon: "동네 가게 앞에서 파란 카드를 든 손과 동전을 그린 수채화 삽화",
+      onnuri: "전통시장 골목과 상품권이 놓인 나무 탁자를 그린 수채화 삽화",
+      transit65: "역에 들어오는 지하철과 개찰구의 카드를 그린 수채화 삽화",
+      energy: "따뜻한 난로와 담요, 차 한 잔이 놓인 겨울 방을 그린 수채화 삽화"
+    };
+    const ART_SRC = (a) => "assets/images/illust-2026-12/" + a.id + ".jpg";
+
     function cardHTML(a) {
       return (
         '<button class="card" type="button" data-open="' + a.id + '">' +
-          '<span class="thumb ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' + THUMBS[a.cat] + '</span>' +
           '<span class="card-main">' +
             '<span class="chip ' + (a.cat === "festival" ? "warm" : a.cat === "welfare" ? "sun" : "") + '">' + a.chip + '</span>' +
             '<span class="card-title">' + a.title + '</span>' +
             '<span class="card-sub">' + a.sub + '</span>' +
             '<span class="read"><em>글 읽기</em> →</span>' +
           '</span>' +
+          '<span class="card-art"><img src="' + ART_SRC(a) + '" alt="" width="92" height="92" loading="lazy" decoding="async"></span>' +
         '</button>'
       );
     }
@@ -1297,15 +1333,10 @@
           "</div>"
         : "";
       return (
-        '<div class="reader-art ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' +
-          '<svg viewBox="0 0 900 120" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">' +
-            '<circle cx="800" cy="32" r="24" fill="#ffcf5c" opacity="0.88"/>' +
-            '<circle cx="800" cy="32" r="34" fill="#ffe6a8" opacity="0.45"/>' +
-            '<path d="M0 74q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#bfe9fb"/>' +
-            '<path d="M0 88q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#8fd6f2" opacity="0.9"/>' +
-            '<path d="M0 102q30-10 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V120H0z" fill="#5cc0e6" opacity="0.7"/>' +
-          "</svg>" +
-        "</div>" +
+        '<figure class="reader-art ' + (CAT_STYLE[a.cat] === "warm" ? "warm" : CAT_STYLE[a.cat] === "mint" ? "mint" : "") + '">' +
+          '<img src="' + ART_SRC(a) + '" alt="' + (ART_ALT[a.id] || '') + '" width="210" height="210" decoding="async">' +
+          '<figcaption>삽화: 파란 물결 편집부</figcaption>' +
+        '</figure>' +
         '<p class="reader-kicker">' + CAT_LABEL[a.cat] + " · " + a.chip + "</p>" +
         '<h1 id="readerTitle">' + a.title + "</h1>" +
         '<div class="reader-meta"><span>발행처: 파란 물결</span><span>' + a.date + "</span><span>읽는 데 약 " + a.minutes + "분</span></div>" +
