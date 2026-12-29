@@ -376,16 +376,17 @@
     .reader-inner { max-width: 720px; margin: 0 auto; padding: 18px 18px 0; }
     /* 2026-12-30 윤경자 님 지적 반영: 상단 그림·사진을 빈 여백 없는 꽉 찬 프레임으로 */
     /* 2026-12-30 성진·경자 님 의견 반영: 수채화 삽화도 실사 사진과 똑같이 본문 폭 100% 16:9 틀·캡션 왼쪽 정렬로 통일 */
+    /* 2026-12-30 윤경자 님 추가 의견 반영: 가로(본문 폭 100%)는 그대로 두고 세로 높이만 기존의 5분의 3 수준(데스크톱 380→235px, 모바일 199→135px)으로 슬림하게 */
     .reader-art { margin: 0 0 16px; display: block; }
     .reader-art img {
-      display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 380px;
+      display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 235px;
       object-fit: cover; object-position: 50% 50%;
       border-radius: 20px; background: var(--paper-2);
       border: 1px solid var(--line); box-shadow: var(--shadow);
     }
     .reader-art figcaption { font-size: 12.5px; font-weight: 700; color: var(--ink-2); text-align: left; margin: 7px 3px 0; }
     @media (max-width: 520px) {
-      .reader-art img { border-radius: 16px; max-height: none; }
+      .reader-art img { border-radius: 16px; max-height: 135px; }
     }
     .reader-kicker { font-size: 13px; font-weight: 800; color: var(--coral-deep); margin: 0 0 6px; }
     .reader h1 {
@@ -938,7 +939,7 @@
           "12월 28일부터 30일까지는 17시부터 22시까지, 31일에는 17시부터 다음 날 오전 1시까지 광복로 입구에서 시티스폿까지 차 없는 거리로 운영됩니다.",
           "1월 9일(토)과 23일(토)에는 시민 참여 점등식(17시~17시 30분)과 겨울빛 콘서트(18시~18시 30분)가 시티스폿 메인 트리 앞에서 열릴 예정입니다.",
         ],
-        photo: { src: "assets/images/nampo-2026-12/main-media-tree.jpg", alt: "광복로 시티스폿의 꼭대기 별 장식과 초록 장식으로 덮인 대형 미디어 트리", pos: "50% 32%", cardSrc: "assets/images/nampo-2026-12/gwangbok-arch.jpg", cardPos: "50% 100%" },
+        photo: { src: "assets/images/nampo-2026-12/main-media-tree.jpg", alt: "광복로 시티스폿의 꼭대기 별 장식과 초록 장식으로 덮인 대형 미디어 트리", pos: "50% 24%", cardSrc: "assets/images/nampo-2026-12/gwangbok-arch.jpg", cardPos: "50% 100%" },
         photos: [
           { src: "assets/images/nampo-2026-12/gwangbok-arch.jpg", alt: "'2026 광복로 겨울빛 트리축제'라고 적힌 빨간 리본 장식의 입구 아치", cap: "'2026 광복로 겨울빛 트리축제' 입구 아치. 해 지기 전 낮에 담았습니다." },
         ],
@@ -1289,8 +1290,8 @@
     const ART_SRC = (a) => isPhotoArt(a) ? a.photo.src : "assets/images/illust-2026-12/" + a.id + ".jpg";
     const CARD_SRC = (a) => isPhotoArt(a) ? (a.photo.cardSrc || a.photo.src) : ART_SRC(a);
     const ART_ALT_OF = (a) => isPhotoArt(a) ? a.photo.alt : (ART_ALT[a.id] || "");
-    /* 16:9 틀로 자를 때 윗부분(불꽃·해파리)이 잘리지 않게 위쪽을 조금 더 보여 줄 삽화 (2026-12-30) */
-    const ILLUST_POS = { "haeundae-light": "50% 40%", "geoje-fireworks": "50% 40%" };
+    /* 슬림한 틀로 자를 때 윗부분(불꽃·해파리·등대·트리 꼭대기)이 잘리지 않게 위쪽을 조금 더 보여 줄 삽화 (2026-12-30) */
+    const ILLUST_POS = { "haeundae-light": "50% 40%", "geoje-fireworks": "50% 40%", "taejongdae": "50% 42%", "goseong-light": "50% 42%", "xmas": "50% 42%" };
     const ART_POS_ATTR = (a) => {
       if (isPhotoArt(a)) return a.photo.pos ? ' style="object-position:' + a.photo.pos + '"' : "";
       return ILLUST_POS[a.id] ? ' style="object-position:' + ILLUST_POS[a.id] + '"' : "";
