@@ -139,9 +139,9 @@
       box-shadow: var(--shadow-soft); cursor: pointer;
     }
     .pick.blue { border-left-color: var(--sky); }
-    /* 2026-12-31 강대원 님 의견·윤경자 님 승인: 소식 카드 썸네일을 키워 카드 안에서 세로 가운데 정렬 */
+    /* 2026-12-31 윤경자 님 선택 반영: 소식 띠 카드의 왼쪽 썸네일을 조금 더 시원하게(76px)·세로 가운데 정렬 */
     .pick .p-art {
-      flex: 0 0 64px; width: 64px; height: 64px; border-radius: 14px;
+      flex: 0 0 76px; width: 76px; height: 76px; border-radius: 15px;
       overflow: hidden; background: var(--paper-2); border: 1px solid var(--line);
       box-shadow: var(--shadow-soft);
     }
@@ -167,25 +167,26 @@
     @media (min-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } }
 
     .card {
-      display: flex; gap: 13px; align-items: flex-start; text-align: left; width: 100%;
+      display: flex; flex-direction: column; align-items: stretch; gap: 0; text-align: left; width: 100%;
       background: var(--card); border: 1px solid var(--line); border-radius: 20px;
-      padding: 16px; font-family: inherit; font-size: inherit; color: var(--ink);
+      padding: 0; overflow: hidden;
+      font-family: inherit; font-size: inherit; color: var(--ink);
       box-shadow: var(--shadow-soft); cursor: pointer;
       transition: transform 0.12s ease, box-shadow 0.12s ease;
     }
     .card:active { transform: scale(0.99); }
     @media (hover: hover) { .card:hover { box-shadow: var(--shadow); } }
-    /* 2026-12-31 강대원 님 의견·윤경자 님 승인: 글 카드 썸네일을 카드 높이에 맞춰 키우고 세로 가운데 정렬 (PC 124px·모바일 96px, 높이는 카드에 맞춤) */
+    /* 2026-12-31 윤경자 님 선택(위쪽 가로형) 반영: 카드 맨 위에 전체 폭 가로 사진, 그 아래에 배지·제목·설명·글 읽기 */
     .card-art {
-      flex: 0 0 124px; width: 124px; align-self: stretch; height: auto; min-height: 96px;
-      border-radius: 16px; overflow: hidden; background: var(--paper-2);
-      border: 1px solid var(--line); box-shadow: var(--shadow-soft);
+      display: block; flex: none; width: 100%; height: 170px;
+      border: 0; border-radius: 0; border-bottom: 1px solid var(--line);
+      overflow: hidden; background: var(--paper-2); box-shadow: none;
     }
     .card-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
     @media (max-width: 520px) {
-      .card-art { flex-basis: 96px; width: 96px; border-radius: 14px; }
+      .card-art { height: 150px; }
     }
-    .card-main { min-width: 0; flex: 1; }
+    .card-main { min-width: 0; flex: 1; display: block; padding: 14px 17px 16px; }
     .chip {
       display: inline-block; background: var(--sky-tint); color: var(--sky-deep);
       font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 999px; margin-bottom: 6px;
@@ -942,7 +943,7 @@
           "12월 28일부터 30일까지는 17시부터 22시까지, 31일에는 17시부터 다음 날 오전 1시까지 광복로 입구에서 시티스폿까지 차 없는 거리로 운영됩니다.",
           "1월 9일(토)과 23일(토)에는 시민 참여 점등식(17시~17시 30분)과 겨울빛 콘서트(18시~18시 30분)가 시티스폿 메인 트리 앞에서 열릴 예정입니다.",
         ],
-        photo: { src: "assets/images/nampo-2026-12/main-media-tree.jpg", alt: "광복로 시티스폿의 꼭대기 별 장식과 초록 장식으로 덮인 대형 미디어 트리", pos: "50% 24%", cardSrc: "assets/images/nampo-2026-12/gwangbok-arch.jpg", cardPos: "50% 100%" },
+        photo: { src: "assets/images/nampo-2026-12/main-media-tree.jpg", alt: "광복로 시티스폿의 꼭대기 별 장식과 초록 장식으로 덮인 대형 미디어 트리", pos: "50% 24%", cardSrc: "assets/images/nampo-2026-12/gwangbok-arch.jpg", cardPos: "50% 78%" },
         photos: [
           { src: "assets/images/nampo-2026-12/gwangbok-arch.jpg", alt: "'2026 광복로 겨울빛 트리축제'라고 적힌 빨간 리본 장식의 입구 아치", cap: "'2026 광복로 겨울빛 트리축제' 입구 아치. 해 지기 전 낮에 담았습니다." },
         ],
@@ -1308,13 +1309,13 @@
     function cardHTML(a) {
       return (
         '<button class="card" type="button" data-open="' + a.id + '">' +
+          '<span class="card-art"><img src="' + CARD_SRC(a) + '" alt="" width="420" height="170" loading="lazy" decoding="async"' + CARD_POS_ATTR(a) + '></span>' +
           '<span class="card-main">' +
             '<span class="chip ' + (a.cat === "festival" ? "warm" : a.cat === "welfare" ? "sun" : "") + '">' + a.chip + '</span>' +
             '<span class="card-title">' + a.title + '</span>' +
             '<span class="card-sub">' + a.sub + '</span>' +
             '<span class="read"><em>글 읽기</em> →</span>' +
           '</span>' +
-          '<span class="card-art"><img src="' + CARD_SRC(a) + '" alt="" width="92" height="92" loading="lazy" decoding="async"' + CARD_POS_ATTR(a) + '></span>' +
         '</button>'
       );
     }
