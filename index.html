@@ -167,7 +167,7 @@
     @media (min-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } }
 
     .card {
-      display: flex; flex-direction: column; align-items: stretch; gap: 0; text-align: left; width: 100%;
+      display: flex; flex-direction: column; align-items: stretch; gap: 0; text-align: left; width: 100%; height: 100%;
       background: var(--card); border: 1px solid var(--line); border-radius: 20px;
       padding: 0; overflow: hidden;
       font-family: inherit; font-size: inherit; color: var(--ink);
@@ -177,18 +177,19 @@
     .card:active { transform: scale(0.99); }
     @media (hover: hover) { .card:hover { box-shadow: var(--shadow); } }
     /* 2026-12-31 윤경자 님 선택(위쪽 가로형) 반영: 카드 맨 위에 전체 폭 가로 사진, 그 아래에 배지·제목·설명·글 읽기 */
+    /* 2026-12-31 윤경자 님 추가 지적 반영: 사진·삽화·카드 밑선 높이를 모든 카드에서 꼭 같게(사진 칸 고정 높이, 글 칸은 남는 높이를 채움) */
     .card-art {
-      display: block; flex: none; width: 100%; height: 170px;
+      display: block; flex: 0 0 170px; width: 100%; height: 170px;
       border: 0; border-radius: 0; border-bottom: 1px solid var(--line);
       overflow: hidden; background: var(--paper-2); box-shadow: none;
     }
     .card-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
     @media (max-width: 520px) {
-      .card-art { height: 150px; }
+      .card-art { flex: 0 0 150px; height: 150px; }
     }
-    .card-main { min-width: 0; flex: 1; display: block; padding: 14px 17px 16px; }
+    .card-main { min-width: 0; flex: 1 1 auto; display: flex; flex-direction: column; padding: 14px 17px 16px; }
     .chip {
-      display: inline-block; background: var(--sky-tint); color: var(--sky-deep);
+      display: inline-block; align-self: flex-start; background: var(--sky-tint); color: var(--sky-deep);
       font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 999px; margin-bottom: 6px;
     }
     .chip.warm { background: var(--coral-tint); color: var(--coral-deep); }
@@ -204,8 +205,8 @@
       outline: 3px solid var(--sky); outline-offset: 2px;
     }
     .card .read {
-      font-size: 13px; font-weight: 800; color: var(--sky-deep);
-      display: inline-flex; align-items: center; gap: 4px;
+      margin-top: auto; font-size: 13px; font-weight: 800; color: var(--sky-deep);
+      display: inline-flex; align-items: center; gap: 4px; align-self: flex-start;
     }
     .card .read em { font-style: normal; }
 
@@ -1292,7 +1293,7 @@
     /* 실제 사진이 어울리는 글은 가족이 직접 찍은 사진을, 나머지는 수채화 삽화를 씁니다. (2026-12-30) */
     const isPhotoArt = (a) => !!(a.photo && a.photo.src);
     const ART_SRC = (a) => isPhotoArt(a) ? a.photo.src : "assets/images/illust-2026-12/" + a.id + ".jpg";
-    const CARD_SRC = (a) => isPhotoArt(a) ? (a.photo.cardSrc || a.photo.src) : ART_SRC(a);
+    const CARD_SRC = (a) => isPhotoArt(a) ? (a.photo.cardSrc || a.photo.src) : "assets/images/illust-2026-12/card/" + a.id + ".jpg";
     const ART_ALT_OF = (a) => isPhotoArt(a) ? a.photo.alt : (ART_ALT[a.id] || "");
     /* 슬림한 틀로 자를 때 윗부분(불꽃·해파리·등대·트리 꼭대기)이 잘리지 않게 위쪽을 조금 더 보여 줄 삽화, 해변열차는 아래쪽 열차가 잘리지 않게 아랫부분을 더 보여 줌 (2026-12-30·31) */
     const ILLUST_POS = { "haeundae-light": "50% 40%", "geoje-fireworks": "50% 40%", "taejongdae": "50% 42%", "goseong-light": "50% 42%", "xmas": "50% 42%", "beachtrain": "50% 62%" };
